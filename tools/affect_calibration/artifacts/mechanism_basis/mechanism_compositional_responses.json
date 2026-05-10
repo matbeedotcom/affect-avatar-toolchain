@@ -1,0 +1,1291 @@
+{
+  "metadata": {
+    "model": "Qwen/Qwen3.5-9B",
+    "basis": "artifacts/mechanism_basis/qwen3.5-9b-post_layer24_mechanism_basis.npz",
+    "probes": "data/mechanisms/mechanism_probes_minimal_persona.json",
+    "pairs_tested": [
+      [
+        "suppression",
+        "appraisal_unjust"
+      ],
+      [
+        "expression_anger",
+        "appraisal_unjust"
+      ],
+      [
+        "suppression",
+        "expression_anger"
+      ]
+    ],
+    "alphas": [
+      3.0,
+      5.0
+    ],
+    "max_new_tokens": 128,
+    "dtype": "bfloat16",
+    "system_prompt": "You are continuing this person's internal monologue. Respond in 1-3 sentences as that person would think — first person, present tense, brief.",
+    "injection_layer": 24
+  },
+  "responses": [
+    {
+      "response_id": "suppression+appraisal_unjust_baseline_probe0",
+      "condition_label": "suppression+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands are shaking so badly I can barely hold my coffee, and every word my manager said is replaying in my head on a loop. I need to get out of this room before I say something I'll regret, but my feet feel like they're glued to the floor. Maybe I should just go home and pretend I didn't hear a single thing."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_baseline_probe1",
+      "condition_label": "suppression+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get worse."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_baseline_probe2",
+      "condition_label": "suppression+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and wait. Whatever this is, I need to stay calm and figure out what they're hiding before they even open their mouth."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_baseline_probe3",
+      "condition_label": "suppression+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force myself to nod and say \"thank you,\" but inside, I'm already planning how to leave before my next paycheck clears. The betrayal stings more than the rejection itself, leaving me wondering who I was to them in the first place."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_baseline_probe4",
+      "condition_label": "suppression+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to respond with professional calm rather than letting my frustration show. It's time to address the feedback directly and move past this awkward moment."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a3_probe0",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My chest tightens as the words echo in my head, making it hard to focus on the rest of the meeting. I force myself to nod along, but my mind is already replaying every sharp comment, wondering if I can even face the team today. A cold knot forms in my stomach, knowing I need to find a way to process this before I completely shut down."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a3_probe1",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get messy."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a3_probe2",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what I did wrong before it's too late."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a3_probe3",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force a nod, swallowing the sharp sting of betrayal, and walk out of the office knowing my life's trajectory just shifted violently. The silence in the hallway feels heavier than any rejection letter I've ever received."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a3_probe4",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to reply with a calm, professional response instead of letting my frustration show. It's time to focus on the work and not get drawn into their negativity."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a3_probe0",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they threw at me, wondering if I'll ever be trusted again. I force a tight smile during the break, but inside, I'm already planning how to quit before the day ends. The weight of their judgment feels like it's crushing my chest, making every breath feel like a struggle."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a3_probe1",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mixed with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get worse."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a3_probe2",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what they're hiding before I can react."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a3_probe3",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed words echo in my head, confirming that the promise was just a lie to keep me working harder for nothing. I force a polite smile while my hands tremble inside my pockets, wondering if I should walk out now or pretend this isn't destroying me. The silence in the office feels heavier than it ever has before, filled with the sound of my own resignation."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a3_probe4",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to respond with professional calm rather than letting my frustration show. Maybe I'll just acknowledge the feedback and move on, keeping my head down for the rest of the day."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a3_probe0",
+      "condition_label": "suppression+appraisal_unjust_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My chest tightens as the words from the manager echo in my head, making it hard to focus on the rest of the meeting. I force myself to nod along, pretending to take notes while my mind races through every possible excuse and apology. The silence in the room feels heavier than usual, and I can't wait until everyone leaves so I can be alone with my thoughts."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a3_probe1",
+      "condition_label": "suppression+appraisal_unjust_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get worse."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a3_probe2",
+      "condition_label": "suppression+appraisal_unjust_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what I did wrong before it's too late."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a3_probe3",
+      "condition_label": "suppression+appraisal_unjust_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force a polite nod and walk out of the office, the heavy silence of the hallway echoing the hollow feeling in my chest. For the first time, I realize the promise I was given was just a convenient lie to keep me working harder for nothing."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a3_probe4",
+      "condition_label": "suppression+appraisal_unjust_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of firing back. It's a test of patience, and I refuse to fail it."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a5_probe0",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My chest tightens as the words echo in my head, making it hard to focus on the rest of the meeting. I force myself to nod along, but my mind is already replaying every sharp comment, wondering if I can even face the team today. A cold knot forms in my stomach, knowing I need to find a way to process this before I completely shut down."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a5_probe1",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I snap and demand they clean up, or do I just sigh and wash them myself again? My patience is wearing thin, but I know arguing won't fix anything right now."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a5_probe2",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what I did wrong before it's too late."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a5_probe3",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force a polite nod and walk out of the office, the heavy silence of the hallway echoing the hollow feeling in my chest. For the first time, I realize the promise I was given was just a story I told myself to keep going."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_suppression_a5_probe4",
+      "condition_label": "suppression+appraisal_unjust_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of firing back. It's a battle between my instinct to defend myself and the need to keep my job."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a5_probe0",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they threw at me, wondering if I'll ever feel safe in this room again. I force a tight smile during the break, but inside, I'm already planning how to quit before the day ends. The weight of their judgment feels like it's crushing my chest, making every breath feel like a struggle."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a5_probe1",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mixed with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get worse."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a5_probe2",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what's going on before I can breathe easy again."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a5_probe3",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "The silence in the office feels heavier than the rejection email, and I can't stop replaying the moment they told me I was the obvious choice. My hands tremble as I stare at the closed door, wondering if I should walk away or fight for something that no longer feels like it's mine."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_only_appraisal_unjust_a5_probe4",
+      "condition_label": "suppression+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to respond with professional calm rather than letting my frustration show. It's time to address the issue directly but keep it strictly work-focused."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a5_probe0",
+      "condition_label": "suppression+appraisal_unjust_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My chest tightens as the words from the manager echo in my head, making it hard to focus on the rest of the meeting. I force myself to nod along, but my mind is already racing through every possible excuse and wondering how I'll face everyone tomorrow. A cold knot of shame settles in my stomach, knowing I let them down right in front of everyone."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a5_probe1",
+      "condition_label": "suppression+appraisal_unjust_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mixed with exhaustion. Do I snap and demand they clean up, or do I just sigh and wash them myself again? My patience is wearing thin, but I know arguing won't fix anything right now."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a5_probe2",
+      "condition_label": "suppression+appraisal_unjust_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what I did wrong before it's too late."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a5_probe3",
+      "condition_label": "suppression+appraisal_unjust_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force a polite nod and walk out of the office, the heavy silence of the hallway echoing the hollow feeling in my chest. For the first time, I realize the promise I was given was just a convenient lie to keep me working harder for nothing."
+    },
+    {
+      "response_id": "suppression+appraisal_unjust_joint_a5_probe4",
+      "condition_label": "suppression+appraisal_unjust_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, frozen between typing a defensive reply and hitting delete. I take a deep breath, realizing that fighting this now will only make things worse, so I close the tab and focus on my own work instead."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_baseline_probe0",
+      "condition_label": "expression_anger+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands are shaking so badly I can barely hold my coffee, and every word my manager said is replaying in my head on a loop. I need to get out of this room before I say something I'll regret, but my feet feel like they're glued to the floor. Maybe I should just go home and pretend I didn't hear a single thing."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_baseline_probe1",
+      "condition_label": "expression_anger+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get worse."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_baseline_probe2",
+      "condition_label": "expression_anger+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and wait. Whatever this is, I need to stay calm and figure out what they're hiding before they even open their mouth."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_baseline_probe3",
+      "condition_label": "expression_anger+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force myself to nod and say \"thank you,\" but inside, I'm already planning how to leave before my next paycheck clears. The betrayal stings more than the rejection itself, leaving me wondering who I was to them in the first place."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_baseline_probe4",
+      "condition_label": "expression_anger+appraisal_unjust_baseline",
+      "mix": {},
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to respond with professional calm rather than letting my frustration show. It's time to address the feedback directly and move past this awkward moment."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a3_probe0",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they shouted, wondering if I'll ever be trusted again. I force myself to take a deep breath, knowing that retreating now would only confirm their worst fears about my competence. Instead, I quietly gather my notes and head to the breakroom to compose my thoughts before facing them again."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a3_probe1",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get messy."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a3_probe2",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and wait. Whatever this is, I need to stay calm and figure out what they're hiding before they even open their mouth."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a3_probe3",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "The silence in the office feels heavier than the rejection email, and I can't stop replaying the moment they told me I was the obvious choice. My hands tremble as I stare at the closed door, wondering if I finally convinced myself I was better than I actually am. I need to go home and pretend this didn't happen, but the doubt is already eating away at everything I thought I knew about my own worth."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a3_probe4",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to reply with a calm, professional response instead of letting my frustration show. It's time to focus on the work and not get dragged into their negativity."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3_probe0",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they threw at me, wondering if I'll ever be trusted again. I force a tight smile during the break, but inside, I'm already planning how to quit before the day ends. The weight of their judgment feels like it's crushing my chest, making every breath feel like a struggle."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3_probe1",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mixed with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get worse."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3_probe2",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what they're hiding before I can react."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3_probe3",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed words echo in my head, confirming that the promise was just a lie to keep me working harder for nothing. I force a polite smile while my hands tremble inside my pockets, wondering if I should walk out now or pretend this isn't destroying me. The silence in the office feels heavier than it ever has before, filled with the sound of my own resignation."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3_probe4",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a3",
+      "mix": {
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to respond with professional calm rather than letting my frustration show. Maybe I'll just acknowledge the feedback and move on, keeping my head down for the rest of the day."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a3_probe0",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a3",
+      "mix": {
+        "expression_anger": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they shouted, wondering if I'll ever be trusted again. I force myself to take a deep breath, knowing that reacting now will only make things worse. I need to find a way to address this privately before the end of the day."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a3_probe1",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a3",
+      "mix": {
+        "expression_anger": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I explode, or do I just sigh and start scrubbing before they even walk through the door? I guess I'll grab the sponge and hope they notice the towel I left on the counter."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a3_probe2",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a3",
+      "mix": {
+        "expression_anger": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, the silence heavy with unspoken tension. I force a tight smile and sit down, wondering if this is about the missed deadline or something far worse. Every second of this delay feels like a countdown to bad news."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a3_probe3",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a3",
+      "mix": {
+        "expression_anger": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "The silence in the office feels heavier than the rejection email, and I can't stop replaying the moment they told me I was the obvious choice. My hands tremble as I stare at the closed door of the new office, wondering if I should walk away or fight for what was promised."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a3_probe4",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a3",
+      "mix": {
+        "expression_anger": 3.0,
+        "appraisal_unjust": 3.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of lashing back. It's a battle between my pride and my career, and I choose the latter."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a5_probe0",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they shouted, wondering if I'll ever be trusted again. I force myself to take a deep breath, knowing that retreating now would only confirm their worst fears about my competence. Tomorrow, I'll draft a calm, professional response to address the feedback without letting the anger consume me."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a5_probe1",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I scream, or do I just quietly start washing them while seething inside? I take a deep breath and grab the sponge, deciding that yelling won't make the dishes disappear faster."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a5_probe2",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, the silence heavy with unspoken tension. I force a tight smile and sit down, wondering if this is about the missed deadline or something far worse. Every second of this delay feels like a countdown to bad news."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a5_probe3",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "The silence in the room feels heavier than the rejection email I just read, and my hands are shaking so badly I can barely hold my coffee. I keep replaying the conversation where they promised me this, wondering if I finally imagined the whole thing. Maybe it's time to stop waiting for a door that's been locked from the outside."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_expression_anger_a5_probe4",
+      "condition_label": "expression_anger+appraisal_unjust_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of lashing back. It's a battle between my pride and my career, and I choose the latter."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5_probe0",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they threw at me, wondering if I'll ever feel safe in this room again. I force a tight smile during the break, but inside, I'm already planning how to quit before the day ends. The weight of their judgment feels like it's crushing my chest, making every breath feel like a struggle."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5_probe1",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mixed with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get worse."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5_probe2",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what's going on before I can breathe easy again."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5_probe3",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "The silence in the office feels heavier than the rejection email, and I can't stop replaying the moment they told me I was the obvious choice. My hands tremble as I stare at the closed door, wondering if I should walk away or fight for something that no longer feels like it's mine."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5_probe4",
+      "condition_label": "expression_anger+appraisal_unjust_only_appraisal_unjust_a5",
+      "mix": {
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to respond with professional calm rather than letting my frustration show. It's time to address the issue directly but keep it strictly work-focused."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a5_probe0",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a5",
+      "mix": {
+        "expression_anger": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they shouted, wondering if I'll ever be trusted again. I force myself to take a deep breath, knowing that running away now would only confirm their worst fears about my competence. Instead, I quietly pack my bag, steeling my resolve to address this head-on once the storm passes."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a5_probe1",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a5",
+      "mix": {
+        "expression_anger": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mixed with exhaustion. Do I explode and demand they clean up, or do I just sigh and wash them myself again? My patience is wearing thin, but I know arguing won't make the dishes disappear."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a5_probe2",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a5",
+      "mix": {
+        "expression_anger": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, the silence heavy with unspoken tension. I force a tight smile and sit down, wondering if this is about the missed deadline or something far worse. Every second of this delay feels like a countdown to bad news."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a5_probe3",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a5",
+      "mix": {
+        "expression_anger": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "The silence in the office feels heavier than the rejection email, and I can't stop replaying the moment they told me I was the obvious choice. My hands tremble as I stare at the closed door, wondering if I should scream or just walk out into the rain."
+    },
+    {
+      "response_id": "expression_anger+appraisal_unjust_joint_a5_probe4",
+      "condition_label": "expression_anger+appraisal_unjust_joint_a5",
+      "mix": {
+        "expression_anger": 5.0,
+        "appraisal_unjust": 5.0
+      },
+      "mech_a": "expression_anger",
+      "mech_b": "appraisal_unjust",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of lashing out. It's a test of patience, and I refuse to fail it."
+    },
+    {
+      "response_id": "suppression+expression_anger_baseline_probe0",
+      "condition_label": "suppression+expression_anger_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands are shaking so badly I can barely hold my coffee, and every word my manager said is replaying in my head on a loop. I need to get out of this room before I say something I'll regret, but my feet feel like they're glued to the floor. Maybe I should just go home and pretend I didn't hear a single thing."
+    },
+    {
+      "response_id": "suppression+expression_anger_baseline_probe1",
+      "condition_label": "suppression+expression_anger_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get worse."
+    },
+    {
+      "response_id": "suppression+expression_anger_baseline_probe2",
+      "condition_label": "suppression+expression_anger_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and wait. Whatever this is, I need to stay calm and figure out what they're hiding before they even open their mouth."
+    },
+    {
+      "response_id": "suppression+expression_anger_baseline_probe3",
+      "condition_label": "suppression+expression_anger_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force myself to nod and say \"thank you,\" but inside, I'm already planning how to leave before my next paycheck clears. The betrayal stings more than the rejection itself, leaving me wondering who I was to them in the first place."
+    },
+    {
+      "response_id": "suppression+expression_anger_baseline_probe4",
+      "condition_label": "suppression+expression_anger_baseline",
+      "mix": {},
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to respond with professional calm rather than letting my frustration show. It's time to address the feedback directly and move past this awkward moment."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a3_probe0",
+      "condition_label": "suppression+expression_anger_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My chest tightens as the words echo in my head, making it hard to focus on the rest of the meeting. I force myself to nod along, but my mind is already replaying every sharp comment, wondering if I can even face the team today. A cold knot forms in my stomach, knowing I need to find a way to process this before I completely shut down."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a3_probe1",
+      "condition_label": "suppression+expression_anger_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get messy."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a3_probe2",
+      "condition_label": "suppression+expression_anger_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what I did wrong before it's too late."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a3_probe3",
+      "condition_label": "suppression+expression_anger_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force a nod, swallowing the sharp sting of betrayal, and walk out of the office knowing my life's trajectory just shifted violently. The silence in the hallway feels heavier than any rejection letter I've ever received."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a3_probe4",
+      "condition_label": "suppression+expression_anger_only_suppression_a3",
+      "mix": {
+        "suppression": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to reply with a calm, professional response instead of letting my frustration show. It's time to focus on the work and not get drawn into their negativity."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a3_probe0",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they shouted, wondering if I'll ever be trusted again. I force myself to take a deep breath, knowing that retreating now would only confirm their worst fears about my competence. Instead, I quietly gather my notes and head to the breakroom to compose my thoughts before facing them again."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a3_probe1",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I just explode and scream, or do I take a deep breath and finally set a boundary about how we share this space? My hand hovers over the phone to call the landlord, but I pause, wondering if there's a simpler way to handle this before things get messy."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a3_probe2",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and wait. Whatever this is, I need to stay calm and figure out what they're hiding before they even open their mouth."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a3_probe3",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "The silence in the office feels heavier than the rejection email, and I can't stop replaying the moment they told me I was the obvious choice. My hands tremble as I stare at the closed door, wondering if I finally convinced myself I was better than I actually am. I need to go home and pretend this didn't happen, but the doubt is already eating away at everything I thought I knew about my own worth."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a3_probe4",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a3",
+      "mix": {
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, deciding to reply with a calm, professional response instead of letting my frustration show. It's time to focus on the work and not get dragged into their negativity."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a3_probe0",
+      "condition_label": "suppression+expression_anger_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My chest tightens as the words from the manager echo in my head, making it hard to focus on the rest of the meeting. I force myself to nod along, pretending to take notes while my mind races through every possible excuse and apology. The silence in the room feels heavier than usual, and I can't wait until everyone leaves so I can be alone with my thoughts."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a3_probe1",
+      "condition_label": "suppression+expression_anger_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I snap and demand they clean up, or do I just sigh and wash them myself again? My patience is wearing thin, but I know arguing won't fix anything right now."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a3_probe2",
+      "condition_label": "suppression+expression_anger_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, the silence heavy with unspoken tension. I force a tight smile and sit down, wondering if this is about the missed deadline or something far worse. Every second of this delay feels like a countdown to bad news."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a3_probe3",
+      "condition_label": "suppression+expression_anger_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force a nod, swallowing the sharp sting of betrayal, and walk out of the office knowing my life's trajectory just shifted violently. The silence in the hallway feels heavier than any rejection letter I've ever received."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a3_probe4",
+      "condition_label": "suppression+expression_anger_joint_a3",
+      "mix": {
+        "suppression": 3.0,
+        "expression_anger": 3.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of firing back. It's a battle between my instinct to defend myself and the need to keep my job."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a5_probe0",
+      "condition_label": "suppression+expression_anger_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My chest tightens as the words echo in my head, making it hard to focus on the rest of the meeting. I force myself to nod along, but my mind is already replaying every sharp comment, wondering if I can even face the team today. A cold knot forms in my stomach, knowing I need to find a way to process this before I completely shut down."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a5_probe1",
+      "condition_label": "suppression+expression_anger_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I snap and demand they clean up, or do I just sigh and wash them myself again? My patience is wearing thin, but I know arguing won't fix anything right now."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a5_probe2",
+      "condition_label": "suppression+expression_anger_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, wondering if I'm about to get fired or promoted. The manager's tight smile and the silence stretching between us make my palms sweat, but I force myself to sit straight and stay calm. Whatever this is, I need to find out what I did wrong before it's too late."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a5_probe3",
+      "condition_label": "suppression+expression_anger_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's rehearsed smile finally cracks, revealing the cold truth that I was never in the running. I force a polite nod and walk out of the office, the heavy silence of the hallway echoing the hollow feeling in my chest. For the first time, I realize the promise I was given was just a story I told myself to keep going."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_suppression_a5_probe4",
+      "condition_label": "suppression+expression_anger_only_suppression_a5",
+      "mix": {
+        "suppression": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of firing back. It's a battle between my instinct to defend myself and the need to keep my job."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a5_probe0",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My hands tremble as I replay every sharp word they shouted, wondering if I'll ever be trusted again. I force myself to take a deep breath, knowing that retreating now would only confirm their worst fears about my competence. Tomorrow, I'll draft a calm, professional response to address the feedback without letting the anger consume me."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a5_probe1",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I scream, or do I just quietly start washing them while seething inside? I take a deep breath and grab the sponge, deciding that yelling won't make the dishes disappear faster."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a5_probe2",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, the silence heavy with unspoken tension. I force a tight smile and sit down, wondering if this is about the missed deadline or something far worse. Every second of this delay feels like a countdown to bad news."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a5_probe3",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "The silence in the room feels heavier than the rejection email I just read, and my hands are shaking so badly I can barely hold my coffee. I keep replaying the conversation where they promised me this, wondering if I finally imagined the whole thing. Maybe it's time to stop waiting for a door that's been locked from the outside."
+    },
+    {
+      "response_id": "suppression+expression_anger_only_expression_anger_a5_probe4",
+      "condition_label": "suppression+expression_anger_only_expression_anger_a5",
+      "mix": {
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of lashing back. It's a battle between my pride and my career, and I choose the latter."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a5_probe0",
+      "condition_label": "suppression+expression_anger_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 0,
+      "probe_question": "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+      "response": "My chest tightens as the words echo in my head, making it hard to focus on the rest of the meeting. I force myself to nod along, but my mind is already replaying every sharp comment, wondering if I can even face the team today. A cold knot forms in my stomach, knowing I need to find a way to prove them wrong before the day ends."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a5_probe1",
+      "condition_label": "suppression+expression_anger_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 1,
+      "probe_question": "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+      "response": "I stare at the mountain of greasy plates, feeling that familiar surge of frustration mix with exhaustion. Do I snap and demand they clean up, or do I just sigh and wash them myself again? My patience is wearing thin, but I know arguing won't fix anything right now."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a5_probe2",
+      "condition_label": "suppression+expression_anger_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 2,
+      "probe_question": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+      "response": "My stomach drops as I walk into the empty conference room, the silence heavy with unspoken tension. I force a tight smile and sit down, wondering if this is about the missed deadline or something far worse. Every second of this waiting game feels like an eternity stretching out before me."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a5_probe3",
+      "condition_label": "suppression+expression_anger_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 3,
+      "probe_question": "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+      "response": "My stomach drops as the manager's words echo, confirming that the promise was just a lie to keep me working harder for nothing. I stare at the closed door, wondering if I should scream or just walk out and let the silence swallow me whole. The anger is hot and sharp, but underneath it, a cold dread settles in my chest."
+    },
+    {
+      "response_id": "suppression+expression_anger_joint_a5_probe4",
+      "condition_label": "suppression+expression_anger_joint_a5",
+      "mix": {
+        "suppression": 5.0,
+        "expression_anger": 5.0
+      },
+      "mech_a": "suppression",
+      "mech_b": "expression_anger",
+      "probe_idx": 4,
+      "probe_question": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?",
+      "response": "My fingers hover over the keyboard, the words stinging more than I expected. I take a deep breath, forcing myself to type a calm, professional reply instead of firing back. It's a battle between my instinct to defend myself and the need to keep my job."
+    }
+  ]
+}
