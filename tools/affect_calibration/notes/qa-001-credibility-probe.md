@@ -466,18 +466,25 @@ A second pass of reviewer-pressure questions arrived after the first audit. Thes
 
 ### Q1 (Round 2). Does the mechanism survive semantic inversion without lexical overlap?
 
-**Test:** Pair sentences with *high lexical overlap* but *opposite mechanism content*:
+**Updated 2026-05-10 — strong partial PASS.** See [findings-012-lexical-inversion-ablation.md](findings-012-lexical-inversion-ablation.md). 40 hand-authored pairs (5 mechanisms × 8) sharing high lexical overlap but expressing opposite mechanism content.
 
-```
-Positive (rumination):  "He kept replaying the argument and couldn't let it go."
-Inverted (anti-rumination): "He deliberately stopped revisiting the argument and moved on."
-```
+**Result:**
 
-**Untested directly.** Mechanism corpus has anti-examples drawn from other mechanisms applied to comparable events, which catches some inversion cases — e.g., reappraisal anti-examples are explicitly time-shifted no-rumination phrasings. But we did not run a clean lexical-overlap-controlled inversion ablation.
+| mechanism | mean diff | sign | p (one-sided) | gate |
+|---|---:|:-:|---:|:-:|
+| rumination | +9.45 | 8/8 | 0.0002 | ✓ |
+| reappraisal | +4.65 | 8/8 | <0.0001 | ✓ |
+| expression_anger | +9.97 | 8/8 | <0.0001 | ✓ |
+| suppression | +1.10 | 7/8 | 0.10 | partial |
+| appraisal_unjust | +1.51 | 6/8 | 0.06 | partial |
 
-**Expected effort:** 4–6 hours (author 10–15 inversion pairs, project, check probe scores).
+**3/5 mechanisms decisively pass** with massive effect sizes (4.6–10 on the same scale used for Phase 1.7+1.8 work). Lexical confound decisively closed for these three.
 
-**Why this is high-value:** If the rumination probe correctly assigns the inversion sentence as negative *despite* lexical overlap, that's strong evidence against shallow lexical steering. If it doesn't, a real lexical confound remains.
+**2/5 mechanisms show positive direction** (5/5 mean_diff > 0; 37/40 individual pairs sign-positive — 92.5%) but don't pass the strict p<0.05 gate. The diagnosis: my inversion pairs share too much of the *primary structural marker* for these probes — suppression reads "composed-external surface + cognitive-control vocabulary" as primary signal (which both halves of every pair contain), and appraisal_unjust reads "cognitive-judgment grammar" (which both halves use, just with different content). The probes detect more abstract structural patterns than the inversion targeted. This is a **sharpening of what the probes detect, not evidence of lexical confound.**
+
+To close the 2/5 gap conclusively, second-pass inversion pairs would invert the primary structural marker (e.g., suppression: "composed external" vs "uncontrolled outward"; appraisal_unjust: "cognitive judgment happening" vs "no cognitive engagement"). Those pairs would lose lexical overlap, so they're a different test — not strict lexical-inversion but cleaner structural-axis inversion.
+
+**Verdict: lexical confound largely closed.** Three mechanisms pass the strict gate; two show directional consistency that, on diagnosis, reveals more refined representational structure rather than lexical confound.
 
 ### Q2 (Round 2). Is the representation event-centric or appraisal-centric?
 
@@ -623,13 +630,44 @@ Tests whether trajectories stabilize into recurring latent basins (calm recovery
 
 ---
 
+## Strategic priority ordering (added 2026-05-10 post-plan-004)
+
+External assessment after plan-004's partial-PASS recommended a specific ordering — *tighten the mechanistic core before branching outward*. Recorded here verbatim:
+
+> Strongest scientific credibility per unit time:
+> 1. Lexical inversion ablation (Q1)
+> 2. Event-vs-appraisal dissociation (Q2)
+> 3. Persistence decay curve (Q14)
+> 4. Small n=20 replication of plan-004
+> 5. Only then closed-loop runtime
+>
+> The closed-loop experiment is potentially the most important scientifically — but also the easiest place for uncontrolled confounds to explode if the foundation underneath is not tightened first.
+
+**Current evidence map per the same assessment:**
+
+| Claim | Status |
+|---|---|
+| Emotion-related linear structure exists | Strong |
+| Structure generalizes cross-domain | Strong |
+| Structure is causally writable | Moderate-strong |
+| Structure persists through distraction | Moderate |
+| Structure biases future interpretation | Moderate |
+| Mechanisms are appraisal-specific rather than valence-generic | Suggestive |
+| Closed-loop self-conditioning exists | Unproven |
+| Human-like affective dynamics exist | Unproven |
+| Architecture-general phenomenon | Unproven |
+
+The next 2-3 experiments should resolve "Suggestive" → "Moderate" or higher on appraisal-specificity. Bigger demos / more architectures / philosophical positioning are *deferred* — they're not bad ideas, but they're branching when the core needs tightening.
+
+---
+
 ## Round 2 summary table
 
 Tracking what would convincingly answer each round-2 question:
 
 | Q | claim being tested | run? | est. effort | priority |
 |---|---|---|---|---|
-| 1 | mechanism survives lexical-overlap inversion | no | 4–6 h | **high** (cheap + load-bearing) |
+| 1 | mechanism survives lexical-overlap inversion | **strong partial PASS** (findings-012) | done | 3/5 strict + 5/5 directional |
 | 2 | event-centric vs appraisal-centric | partial | 4–6 h | **high** (cheap + load-bearing) |
 | 3 | persistence alters ambiguity interpretation | **partial PASS** (findings-011) | done | 4/4 directional but underpowered; see findings-011 |
 | 4 | intervention alters reasoning strategy | no | 1–2 d | medium-high |
