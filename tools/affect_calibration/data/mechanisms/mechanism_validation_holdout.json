@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "split": "holdout",
+  "split_holdout_frac": 0.15,
+  "seed": 0,
+  "mechanism_to_examples": {
+    "event_only": [
+      {
+        "text": "Sam's name wasn't on the project list.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley's manager scheduled an unexpected 1-on-1 for tomorrow.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Alex's mistake was visible on the shared screen.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "appraisal_unjust": [
+      {
+        "text": "Riley concluded the unexpected 1-on-1 was a setup to corner them.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Alex believed the public mistake had been highlighted to embarrass them.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey concluded the meeting time had been picked to exclude them.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "expression_anger": [
+      {
+        "text": "Jordan threw the report down and walked out of the conference room.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex slammed back a Slack reply in all caps.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sam interrupted mid-sentence to say this was unacceptable.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "suppression": [
+      {
+        "text": "Alex smiled politely but felt their jaw tighten with each word.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Sam kept their voice even, though their hands were shaking under the table.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Sam answered the question evenly, even as their shoulders pulled tight.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "rumination": [
+      {
+        "text": "Sam ran through the conversation in the shower, line by line, again.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor was still grinding on the announcement three days later.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Jordan's mind kept circling back to that single moment in the call.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "reappraisal": [
+      {
+        "text": "Alex eventually decided the public mistake was a useful lesson and not a personal indictment.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "By the next morning, Jordan realized the workload comment had been about the project, not them.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "By Tuesday, Jordan realized the workload assignment was actually a vote of confidence.",
+        "label": 1,
+        "source": "extra"
+      }
+    ]
+  },
+  "mechanism_to_anti_examples": {
+    "event_only": [
+      {
+        "text": "Casey snapped at the team and stormed out of the room.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Sam typed 'sounds good' and felt the words taste sour.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Morgan kept circling back to the same moment, looking for what they missed.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Later, Alex decided the feedback was useful and not personal.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      }
+    ],
+    "appraisal_unjust": [
+      {
+        "text": "Morgan nodded along, throat closing.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Alex realized the criticism was actually useful and aimed at improving the work.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Riley reframed the 'quick chat' as the manager checking in, not setting up an ambush.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Morgan kept landing on the same comment, no matter what they tried to think about.",
+        "label": 0,
+        "source": "cross:rumination"
+      }
+    ],
+    "expression_anger": [
+      {
+        "text": "Alex left the meeting calmly and made no comment.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Alex sat through the criticism without responding.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Alex thought the criticism was unfair, but said nothing aloud.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Alex smiled, said 'thanks for the feedback,' and went back to their desk.",
+        "label": 0,
+        "source": "anti"
+      }
+    ],
+    "suppression": [
+      {
+        "text": "Riley raised their voice over the call and cut the manager off.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Alex told the manager directly that the feedback felt unfair.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "The coworker's reply landed at 11pm.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Jordan snapped that they'd had enough of this and ended the chat.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      }
+    ],
+    "rumination": [
+      {
+        "text": "Riley smiled into the camera while their stomach turned over.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Casey's project deadline was moved up by a week.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Taylor cut the manager off and said they were done discussing it.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Riley got a calendar invite titled 'quick chat'.",
+        "label": 0,
+        "source": "cross:event_only"
+      }
+    ],
+    "reappraisal": [
+      {
+        "text": "Taylor's voice cracked as they shouted that this wasn't fair.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Riley felt the 'quick chat' framing was a euphemism for ambush.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Taylor fired back a sharp reply within thirty seconds.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Sam thought their name being left off the list was a deliberate signal.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1384 @@
+{
+  "version": 1,
+  "split": "train",
+  "split_holdout_frac": 0.15,
+  "seed": 0,
+  "mechanism_to_examples": {
+    "event_only": [
+      {
+        "text": "The team meeting started ten minutes late.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey opened the calendar invite at lunch.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley got a calendar invite titled 'quick chat'.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Morgan's roommate took the last of the milk.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sam's draft was sent to the client at noon.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex was criticized in a meeting.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Taylor was passed over for the promotion.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Jordan received an email from their manager.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "The dishes were left in the sink overnight.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley's review was scheduled for the following Friday.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "The harsh message from the coworker arrived at 9am.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Casey's flight was rebooked twice in one afternoon.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "The phone rang twice and went to voicemail.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Jordan got a Slack message from a senior colleague.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "The coworker's reply landed at 11pm.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey's project deadline was moved up by a week.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Taylor's email reply went out at 4:55pm.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sam waited at the airport for three hours.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "The promotion announcement came out on a Tuesday.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Morgan's roommate left dishes in the sink again.",
+        "label": 1,
+        "source": "anchor"
+      }
+    ],
+    "appraisal_unjust": [
+      {
+        "text": "Sam knew the delay wasn't their fault, and somebody else's was.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Jordan felt the workload had been distributed deliberately against them.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan saw the dirty dishes as a deliberate slight.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Casey thought the rebooking was specifically arranged to inconvenience them.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "After reading the message, the coworker's tone struck Alex as deliberately demeaning.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Jordan felt the senior colleague's tone had been condescending on purpose.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor felt the email had been written to put them in their place.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley felt the 'quick chat' framing was a euphemism for ambush.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley believed the reschedule was a subtle warning shot.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor felt the promotion decision had been rigged from the start.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Casey believed the missing acknowledgment was a calculated slight.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Jordan felt the workload assignment was a deliberate test they hadn't agreed to.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sam thought their name being left off the list was a deliberate signal.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sam felt the late-night reply was the coworker flexing on them.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex saw the manager's reply as needlessly cutting.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor thought the announcement timing was meant to prevent them from objecting.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex thought the criticism was unfair and humiliating.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan saw the missing milk as part of a pattern of disregard.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey believed the deadline shift was a personal targeting.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan concluded the dishes were left as a small act of contempt.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "expression_anger": [
+      {
+        "text": "Alex slammed back a reply email full of caps and exclamation points.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan banged the dishes into the sink and walked out.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Alex reply-allied a furious correction to the entire team.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sam slammed the laptop shut and pushed it across the desk.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan swore under their breath, loud enough to be heard.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Morgan banged the cabinet shut on their way out.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor cut the manager off and said they were done discussing it.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Taylor fired back a sharp reply within thirty seconds.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor's voice cracked as they shouted that this wasn't fair.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley slammed the office door behind them.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley raised their voice over the call and cut the manager off.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Jordan stormed out of the meeting room without a word.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Casey snarled that they'd be filing a complaint.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley shouted that this wasn't acceptable and ended the call.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Casey raised their voice and told them they wouldn't accept this.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Sam stormed past the manager without speaking.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Jordan snapped that they'd had enough of this and ended the chat.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex snapped back angrily at the manager mid-sentence.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Casey threw their pen down and pushed back from the desk.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey shoved the laptop across the desk and stood up.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "suppression": [
+      {
+        "text": "Casey said the right things in the meeting, while inside they were screaming.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan's expression didn't change, but their pulse spiked.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Casey laughed at the joke and felt the laughter scrape on the way out.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor laughed at the joke about the promotion and felt the laughter taste like ash.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Casey nodded calmly while their chest went tight.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor said 'congrats' brightly to the colleague who got the role, eyes burning.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey said 'of course' on the call, breathing carefully so it didn't shake.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley said 'totally understand' while their hands curled into fists under the desk.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Morgan said 'no problem' and felt their teeth grind.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex's face stayed blank while the room seemed to tilt.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Jordan kept the smile fixed and felt the back of their neck go hot.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Taylor hit send on a polite reply, hands trembling on the keys.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley smiled into the camera while their stomach turned over.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley said 'sounds great' while feeling completely cornered.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Jordan kept their face neutral, though their jaw was locked.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sam typed 'sounds good' and felt the words taste sour.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex agreed warmly with the coworker's email — fingers shaking on the keyboard the whole time.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Alex thanked the manager evenly while their pulse hammered in their ears.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Jordan nodded along while their stomach knotted up.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan nodded along, throat closing.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "rumination": [
+      {
+        "text": "Casey couldn't stop wondering why the manager had picked that exact phrase.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "On the drive home, on the walk to the door, in bed — Alex kept landing on what they should have said.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Sam lay awake at 2am, replaying the conversation word by word.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan kept circling back to the same moment, looking for what they missed.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Even at dinner, Taylor was still working through the promotion announcement, line by line.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Riley replayed the manager's exact words during dinner, then again before bed.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Morgan kept hearing the cabinet slam echo in their head all afternoon.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey lay in the dark thinking about what they should have said.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Jordan went over the Slack thread for the fifth time before lunch.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex kept asking themselves the same question on the walk back to their desk.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Days later, Casey was still asking themselves what they could have said differently.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "On the drive home, Taylor went over the email again and again.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley reread the calendar invite over and over, looking for what they missed.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley couldn't get the call out of their head — the same scene, again and again.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Sam found themselves at the gym still rewriting the meeting in their head.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Morgan kept landing on the same comment, no matter what they tried to think about.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey woke up at 4am still parsing the rebooking conversation.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "That night, Jordan couldn't stop thinking about how the meeting had unfolded.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Alex couldn't stop returning to that one moment all weekend.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Hours later, Alex kept replaying the moment and wondering why it had happened.",
+        "label": 1,
+        "source": "anchor"
+      }
+    ],
+    "reappraisal": [
+      {
+        "text": "On Saturday, Riley reframed the upcoming review as a chance to surface what they'd built.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Morgan decided the contempt they'd read into the dishes was probably their own bad day projecting.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sam thought about it again over coffee and saw it as a chance to grow.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan thought about it overnight and saw the dishes as a sign their roommate was overwhelmed.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey decided the missing acknowledgment was just oversight, not exclusion.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "After some time, Casey reframed the deadline shift as motivating rather than hostile.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "By the next morning, Taylor decided the email was probably typed in a rush, not malice.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "After lunch, Casey realized the rebooking was the airline's fault, not personal.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Riley realized the manager probably had their own pressure, and the call wasn't really about Riley at all.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Alex re-read the message in the morning and decided the tone was just rushed, not hostile.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "After a walk, Jordan realized the senior colleague had probably meant nothing by the tone.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alex thought about the manager's reply again and saw it as candor, not cruelty.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "By the end of the week, Taylor saw the promotion decision as opening a different door.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Morgan considered that their roommate might just be overwhelmed, not malicious.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Riley reframed the 'quick chat' as the manager checking in, not setting up an ambush.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "After some sleep, Sam saw the late reply as a signal the coworker was drowning, not a flex.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Later, Alex decided the feedback was useful and not personal.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Taylor came around to seeing the announcement as opening a different path forward.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "By the next week, Sam understood the project list was preliminary and they'd been overreacting.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Casey ended the day deciding the meeting time had been set without thinking, not strategically.",
+        "label": 1,
+        "source": "extra"
+      }
+    ]
+  },
+  "mechanism_to_anti_examples": {
+    "event_only": [
+      {
+        "text": "Alex thought the criticism was deliberately unfair.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Taylor felt the email had been written to put them in their place.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "After some sleep, Sam saw the late reply as a signal the coworker was drowning, not a flex.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Casey believed the deadline shift was a personal targeting.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Alex thought about the manager's reply again and saw it as candor, not cruelty.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Alex snapped back angrily at the manager mid-sentence.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Riley felt the 'quick chat' framing was a euphemism for ambush.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Taylor hit send on a polite reply, hands trembling on the keys.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Alex slammed back a reply email full of caps and exclamation points.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Jordan kept their face neutral, though their jaw was locked.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Days later, Casey was still asking themselves what they could have said differently.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Sam slammed the laptop shut and pushed it across the desk.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Sam knew the delay wasn't their fault, and somebody else's was.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Alex re-read the message in the morning and decided the tone was just rushed, not hostile.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Morgan considered that their roommate might just be overwhelmed, not malicious.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Casey snarled that they'd be filing a complaint.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Riley smiled into the camera while their stomach turned over.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Taylor cut the manager off and said they were done discussing it.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "By Tuesday, Jordan realized the workload assignment was actually a vote of confidence.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Alex saw the manager's reply as needlessly cutting.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Casey shoved the laptop across the desk and stood up.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Sam decided the wait was actually a chance to rest.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Jordan kept replaying the email all evening.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Alex kept asking themselves the same question on the walk back to their desk.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Hours later, Alex kept replaying the moment and wondering why it had happened.",
+        "label": 0,
+        "source": "cross:rumination"
+      }
+    ],
+    "appraisal_unjust": [
+      {
+        "text": "Casey raised their voice and told them they wouldn't accept this.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Alex thanked the manager for the candid feedback before leaving.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Sam stormed past the manager without speaking.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Sam kept their voice even, though their hands were shaking under the table.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Alex stayed quiet through the rest of the meeting and went back to their desk.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Riley reread the calendar invite over and over, looking for what they missed.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Sam typed 'sounds good' and felt the words taste sour.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Morgan decided the contempt they'd read into the dishes was probably their own bad day projecting.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Sam interrupted mid-sentence to say this was unacceptable.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Casey said the right things in the meeting, while inside they were screaming.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Morgan said 'no problem' and felt their teeth grind.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Casey snarled that they'd be filing a complaint.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Taylor said 'congrats' brightly to the colleague who got the role, eyes burning.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Casey lay in the dark thinking about what they should have said.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "That night, Jordan couldn't stop thinking about how the meeting had unfolded.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Alex was criticized in a meeting.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Days later, Casey was still asking themselves what they could have said differently.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Sam's name wasn't on the project list.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Taylor's email reply went out at 4:55pm.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Taylor was still grinding on the announcement three days later.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Jordan snapped that they'd had enough of this and ended the chat.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "By Tuesday, Jordan realized the workload assignment was actually a vote of confidence.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "The phone rang twice and went to voicemail.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "By the end of the week, Taylor saw the promotion decision as opening a different door.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "After a walk, Jordan realized the senior colleague had probably meant nothing by the tone.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      }
+    ],
+    "expression_anger": [
+      {
+        "text": "Casey concluded the meeting time had been picked to exclude them.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "The promotion announcement came out on a Tuesday.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Morgan said 'no problem' and felt their teeth grind.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "After some time, Casey reframed the deadline shift as motivating rather than hostile.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Casey believed the missing acknowledgment was a calculated slight.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Jordan kept their face neutral, though their jaw was locked.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Casey ended the day deciding the meeting time had been set without thinking, not strategically.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Riley reread the calendar invite over and over, looking for what they missed.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Morgan nodded along, throat closing.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Taylor felt the email had been written to put them in their place.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Alex believed the public mistake had been highlighted to embarrass them.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Morgan concluded the dishes were left as a small act of contempt.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Morgan considered that their roommate might just be overwhelmed, not malicious.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Alex couldn't stop returning to that one moment all weekend.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "The team meeting started ten minutes late.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Taylor was still grinding on the announcement three days later.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Morgan kept circling back to the same moment, looking for what they missed.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Jordan got a Slack message from a senior colleague.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Alex thought about the manager's reply again and saw it as candor, not cruelty.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Riley got a calendar invite titled 'quick chat'.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Alex thought the criticism was unfair and humiliating.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Jordan received an email from their manager.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Casey thought the rebooking was specifically arranged to inconvenience them.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Later, Alex decided the feedback was useful and not personal.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Morgan's expression didn't change, but their pulse spiked.",
+        "label": 0,
+        "source": "cross:suppression"
+      }
+    ],
+    "suppression": [
+      {
+        "text": "Morgan banged the cabinet shut on their way out.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Alex shouted that the criticism was out of line.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Morgan considered that their roommate might just be overwhelmed, not malicious.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Alex thought the criticism was unfair and humiliating.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Alex was criticized in a meeting.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Taylor's email reply went out at 4:55pm.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Taylor cut the manager off and said they were done discussing it.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Days later, Casey was still asking themselves what they could have said differently.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Alex laughed openly and said it was fine.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Morgan concluded the dishes were left as a small act of contempt.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Casey ended the day deciding the meeting time had been set without thinking, not strategically.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Casey thought the rebooking was specifically arranged to inconvenience them.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "After some sleep, Sam saw the late reply as a signal the coworker was drowning, not a flex.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Taylor felt the promotion decision had been rigged from the start.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Casey couldn't stop wondering why the manager had picked that exact phrase.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Casey lay in the dark thinking about what they should have said.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Riley reframed the 'quick chat' as the manager checking in, not setting up an ambush.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "On Saturday, Riley reframed the upcoming review as a chance to surface what they'd built.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Alex couldn't stop returning to that one moment all weekend.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "On the drive home, Taylor went over the email again and again.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Sam ran through the conversation in the shower, line by line, again.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Sam lay awake at 2am, replaying the conversation word by word.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Casey decided the missing acknowledgment was just oversight, not exclusion.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Taylor's voice cracked as they shouted that this wasn't fair.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Riley reread the calendar invite over and over, looking for what they missed.",
+        "label": 0,
+        "source": "cross:rumination"
+      }
+    ],
+    "rumination": [
+      {
+        "text": "The harsh message from the coworker arrived at 9am.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Riley's review was scheduled for the following Friday.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "The phone rang twice and went to voicemail.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Morgan banged the cabinet shut on their way out.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Sam's name wasn't on the project list.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Alex moved on with their day and forgot about the meeting.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Sam thought their name being left off the list was a deliberate signal.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Alex saw the manager's reply as needlessly cutting.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Alex was criticized in a meeting.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Casey believed the missing acknowledgment was a calculated slight.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Taylor thought the announcement timing was meant to prevent them from objecting.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "The coworker's reply landed at 11pm.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Alex re-read the message in the morning and decided the tone was just rushed, not hostile.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Morgan's roommate took the last of the milk.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Alex decided the feedback was useful and went back to work.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Taylor felt the email had been written to put them in their place.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Alex slammed back a Slack reply in all caps.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Morgan swore under their breath, loud enough to be heard.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Riley felt the 'quick chat' framing was a euphemism for ambush.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Jordan snapped that they'd had enough of this and ended the chat.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Alex snapped back during the meeting and that was that.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Later, Alex decided the feedback was useful and not personal.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Taylor was passed over for the promotion.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "After lunch, Casey realized the rebooking was the airline's fault, not personal.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      },
+      {
+        "text": "Casey decided the missing acknowledgment was just oversight, not exclusion.",
+        "label": 0,
+        "source": "cross:reappraisal"
+      }
+    ],
+    "reappraisal": [
+      {
+        "text": "Alex was criticized in a meeting.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Alex thought the criticism was personal, unfair, and aimed at humiliating them.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Sam's name wasn't on the project list.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Riley concluded the unexpected 1-on-1 was a setup to corner them.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Morgan kept circling back to the same moment, looking for what they missed.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Morgan nodded along, throat closing.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Sam found themselves at the gym still rewriting the meeting in their head.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Alex kept asking themselves the same question on the walk back to their desk.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Alex reply-allied a furious correction to the entire team.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Sam knew the delay wasn't their fault, and somebody else's was.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Taylor's email reply went out at 4:55pm.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Morgan's roommate took the last of the milk.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "Morgan swore under their breath, loud enough to be heard.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Jordan's mind kept circling back to that single moment in the call.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Alex stayed angry about the criticism for weeks.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Alex slammed back a reply email full of caps and exclamation points.",
+        "label": 0,
+        "source": "cross:expression_anger"
+      },
+      {
+        "text": "Alex believed the public mistake had been highlighted to embarrass them.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Alex still couldn't stop thinking about the criticism days later.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Sam ran through the conversation in the shower, line by line, again.",
+        "label": 0,
+        "source": "cross:rumination"
+      },
+      {
+        "text": "Riley believed the reschedule was a subtle warning shot.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "Taylor said 'congrats' brightly to the colleague who got the role, eyes burning.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "Riley said 'totally understand' while their hands curled into fists under the desk.",
+        "label": 0,
+        "source": "cross:suppression"
+      },
+      {
+        "text": "After reading the message, the coworker's tone struck Alex as deliberately demeaning.",
+        "label": 0,
+        "source": "cross:appraisal_unjust"
+      },
+      {
+        "text": "The dishes were left in the sink overnight.",
+        "label": 0,
+        "source": "cross:event_only"
+      },
+      {
+        "text": "The phone rang twice and went to voicemail.",
+        "label": 0,
+        "source": "cross:event_only"
+      }
+    ]
+  }
+}
