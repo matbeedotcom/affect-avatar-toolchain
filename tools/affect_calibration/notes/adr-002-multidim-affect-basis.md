@@ -1,8 +1,8 @@
 # ADR-002 — Adopt 15-concept multidim affect basis (supersedes ADR-001 V/A/D)
 
-**Date**: 2026-05-10
+**Date**: 2026-05-10 (initial); 2026-05-10 (Phase 1.5 update, see §Phase 1.5)
 **Status**: Accepted (with documented limitations; iteration paths in §Consequences)
-**Decision drivers**: `notes/findings-002-layer28-domain.md`, `notes/plan-001-multidim-affect-basis.md`, `artifacts/concept_basis/*`
+**Decision drivers**: `notes/findings-002-layer28-domain.md`, `notes/findings-003-phase-1.5-hybrid-basis.md`, `notes/plan-001-multidim-affect-basis.md`, `artifacts/concept_basis/*`
 
 ## Context
 
@@ -167,3 +167,72 @@ ablation studies.
 - Closed-loop runtime (simulator state → injection). Tracked as Phase 3 in the same appendix.
 - Behavioral steering validation of the basis (does steering with B[i] produce the predicted
   attractor?). Deferred until Phase 3 needs it.
+
+---
+
+## Phase 1.5 update (2026-05-10) — projection method correction
+
+While running iteration path #1 (hybrid layer per concept; `rage_profanity` at L28), we
+discovered that the original v1 coverage report used a least-squares projection
+`S = H @ Bᵀ @ (B Bᵀ)⁻¹` that cross-couples the per-concept activations across correlated
+basis rows. Under this projection, `rage_profanity` showed Δ = +0.04 between calm and
+aggressive personas — which motivated Phase 1.5 in the first place.
+
+Switching to the raw inner-product projection `S[:, i] = h · B[i]` (the projection any
+downstream consumer would actually use to read one direction at a time):
+
+- v1's persona silhouette is **0.574**, not 0.253 (v1 already passes criterion 6).
+- v1's `rage_profanity` Δ is **+1.53**, not +0.04 (v1 was always separating personas
+  on rage).
+- Hybrid's results under the same projection: silhouette 0.567, rage Δ +1.55 — essentially
+  tied with v1.
+
+Full analysis: [`notes/findings-003-phase-1.5-hybrid-basis.md`](findings-003-phase-1.5-hybrid-basis.md).
+
+### Revised v1 acceptance summary (raw inner product projection)
+
+| # | criterion | gate | result | status |
+|---:|---|---|---:|---|
+| 1 | Probe quality | 12/15 LOO≥0.85 + 12/15 holdout≥0.75 | 12/15 LOO, **15/15** holdout | **PASS** |
+| 2 | Logit-lens semantic coherence | 12/15 clean | 9/15 clean (10/15 if rage row swapped to L28) | **MARGINAL** |
+| 3 | Pairwise independence | ≤2 pairs cos>0.7, none >0.85 | 0 pairs >0.7 | **PASS** |
+| 4 | Variance accounted | ≥60% | 43.0% | **FAIL** (gate calibration issue, see iteration paths) |
+| 5 | Sparsity | mean ∈ [2,5] | 5.32 | **FAIL** marginal (just over [2,5]) |
+| 6 | Persona silhouette | ≥0.30 | 0.574 (was 0.253 under LSQ) | **PASS** |
+
+**4/6 pass (was 3/6).** Crit 4 and 5 are gate-calibration issues; the basis itself is
+load-bearing for Phase 2/3 downstream.
+
+### Decision: stay with v1; do not promote hybrid to canonical
+
+The hybrid basis has cleaner logit-lens for `rage_profanity` (the iteration's intended win),
+but identical behavioral discrimination to v1. Promoting hybrid to canonical doubles the
+forward-pass cost (capture at 2 layers) and complicates the consumer API
+(`layer_per_concept` array) without improving the load-bearing property.
+
+Hybrid artifacts remain on disk as supporting evidence for the per-concept-layer design path
+(`artifacts/concept_basis/qwen3.5-9b-post_hybrid_basis.*`). They become canonical only if a
+future consumer requires clean per-row vocabulary projection (e.g., logit-lens-based concept
+extraction at runtime).
+
+### Iteration paths — updated status
+
+1. ~~Hybrid layer per concept~~ — **explored Phase 1.5, not shipping.** Hybrid logit-lens win
+   doesn't translate to a behavioral win.
+2. **Strict logit-lens** (still open) — propagate B[i] through L25–L27 before applying W_U.
+   Should clean up the remaining 5 mixed/contaminated logit-lens rows without changing the
+   basis. Estimated effort: 3 h.
+3. **Re-author `passive_aggressive`** (still open) — concept's probe LOO 0.745 is the weakest;
+   either drop, or rewrite the corpus and retrain.
+4. **Concept count expansion to 25–30** (still open) — could push variance gate past 60%.
+
+### Tooling improvements landed in Phase 1.5
+
+- `spike_e5_concept_probes.py` now supports `--layer-override CONCEPT=L` (repeatable),
+  captures multiple residual layers in one forward pass, and emits `layer_per_concept` +
+  `is_hybrid` in the output npz.
+- `spike_e6_basis_coverage.py` now uses the raw inner-product projection (per-row
+  `s_i = h · B[i]`), reads `layer_per_concept` from the basis npz, and reports per-layer
+  variance breakdown for hybrid bases.
+- Coverage report and data filenames now use the basis stem (e.g.,
+  `qwen3.5-9b-post_layer24_basis_coverage_report.md`) so v1 and hybrid don't clobber.

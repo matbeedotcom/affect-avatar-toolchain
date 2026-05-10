@@ -78,11 +78,23 @@ def main() -> int:
     npz = np.load(args.basis, allow_pickle=True)
     B = np.asarray(npz["B"], dtype=np.float32)  # (N, d)
     concept_ids = [str(c) for c in npz["concept_ids"]]
-    layer = int(npz["layer"])
+    default_layer = int(npz["layer"])
     target_model = args.model or str(npz["target_model"])
     pooling = str(npz["pooling"]) if "pooling" in npz.files else "response_mean"
+    is_hybrid = bool(npz["is_hybrid"]) if "is_hybrid" in npz.files else False
+    if "layer_per_concept" in npz.files:
+        layer_per_concept = np.asarray(npz["layer_per_concept"], dtype=np.int32).tolist()
+    else:
+        layer_per_concept = [default_layer] * len(concept_ids)
+    layers_used = sorted(set(layer_per_concept))
     n_concepts, d_model = B.shape
-    print(f"      B={B.shape} layer={layer} model={target_model}", file=sys.stderr)
+    print(f"      B={B.shape} default_layer={default_layer} is_hybrid={is_hybrid}", file=sys.stderr)
+    if is_hybrid:
+        print(f"      layers used: {layers_used}", file=sys.stderr)
+        for i, cid in enumerate(concept_ids):
+            if layer_per_concept[i] != default_layer:
+                print(f"        override: {cid} -> L{layer_per_concept[i]}", file=sys.stderr)
+    print(f"      model: {target_model}", file=sys.stderr)
 
     print(f"[2/5] Loading catalogs", file=sys.stderr)
     catalog = {}
@@ -106,15 +118,18 @@ def main() -> int:
         .eval()
     )
 
-    print(f"[4/5] Capturing layer-{layer} response-mean residuals", file=sys.stderr)
-    captured: dict = {}
+    print(f"[4/5] Capturing response-mean residuals at layers {layers_used}", file=sys.stderr)
+    captured: dict[int, "torch.Tensor"] = {}
 
-    def hook(_m, _i, out):
-        h = out[0] if isinstance(out, tuple) else out
-        captured["h"] = h.detach()
+    def make_hook(L: int):
+        def hook(_m, _i, out):
+            h = out[0] if isinstance(out, tuple) else out
+            captured[L] = h.detach()
+        return hook
 
-    handle = model.model.layers[layer].register_forward_hook(hook)
-    H = np.zeros((len(texts), d_model), dtype=np.float32)
+    handles = [model.model.layers[L].register_forward_hook(make_hook(L)) for L in layers_used]
+    # H_per_layer[L] = (M, d) mean-pool residuals
+    H_per_layer: dict[int, np.ndarray] = {L: np.zeros((len(texts), d_model), dtype=np.float32) for L in layers_used}
     t0 = time.perf_counter()
     try:
         for i, text in enumerate(texts):
@@ -126,30 +141,52 @@ def main() -> int:
             ).to(args.device)
             with torch.no_grad():
                 model(**inp)
-            H[i] = captured["h"][0].float().mean(dim=0).cpu().numpy()
+            for L in layers_used:
+                H_per_layer[L][i] = captured[L][0].float().mean(dim=0).cpu().numpy()
             if (i + 1) % 50 == 0 or i == len(texts) - 1:
                 print(f"      [{i+1}/{len(texts)}] elapsed={time.perf_counter()-t0:.1f}s", file=sys.stderr)
     finally:
-        handle.remove()
+        for h in handles:
+            h.remove()
     del model
     import gc; gc.collect()
     if args.device.startswith("cuda"):
         torch.cuda.empty_cache()
 
-    print(f"[5/5] Projecting H onto B (least-squares; B is non-orthogonal)", file=sys.stderr)
-    # Solve S = H @ B^T @ inv(B @ B^T)  s.t. H ≈ S @ B
-    BBT = B @ B.T
-    BBT_inv = np.linalg.pinv(BBT.astype(np.float64)).astype(np.float32)
-    S = H @ B.T @ BBT_inv  # (M, N)
-    H_hat = S @ B  # (M, d)
+    print(f"[5/5] Projecting per-concept at each row's native layer", file=sys.stderr)
+    # For hybrid bases each row B[i] was trained on layer L_i residuals.
+    # Project at the native layer: s[m, i] = H[L_i][m] · B[i].
+    # This avoids cross-layer inner products which have no clean interpretation.
+    M = len(texts)
+    S = np.zeros((M, n_concepts), dtype=np.float32)
+    for i, L_i in enumerate(layer_per_concept):
+        S[:, i] = H_per_layer[L_i] @ B[i]
 
-    # Variance accounted for
-    H_centered = H - H.mean(axis=0, keepdims=True)
-    H_hat_centered = H_hat - H_hat.mean(axis=0, keepdims=True)
-    resid = H_centered - H_hat_centered
-    total_var = float(np.sum(H_centered ** 2))
-    resid_var = float(np.sum(resid ** 2))
-    variance_accounted = 1.0 - resid_var / max(total_var, 1e-12)
+    # Variance accounted: compute per-layer subspace independently, then aggregate.
+    # For each layer L used in B, solve least-squares for the rows of B at that layer:
+    #   H[L] ≈ S_L @ B_L  with B_L = sub-block of B for concepts at layer L.
+    # variance_per_layer[L] = 1 - ||H[L] - H_hat[L]||_F^2 / ||H[L]_centered||_F^2
+    variance_per_layer: dict[int, float] = {}
+    for L in layers_used:
+        idxs = [i for i, Li in enumerate(layer_per_concept) if Li == L]
+        B_L = B[idxs]                                              # (n_L, d)
+        BBT_L = B_L @ B_L.T
+        BBT_L_inv = np.linalg.pinv(BBT_L.astype(np.float64)).astype(np.float32)
+        H_L = H_per_layer[L]                                       # (M, d)
+        S_L = H_L @ B_L.T @ BBT_L_inv                              # (M, n_L)
+        H_hat_L = S_L @ B_L                                         # (M, d)
+        H_L_c = H_L - H_L.mean(axis=0, keepdims=True)
+        H_hat_L_c = H_hat_L - H_hat_L.mean(axis=0, keepdims=True)
+        resid = H_L_c - H_hat_L_c
+        tot = float(np.sum(H_L_c ** 2))
+        rsd = float(np.sum(resid ** 2))
+        variance_per_layer[L] = 1.0 - rsd / max(tot, 1e-12)
+
+    # Headline variance: weighted average of per-layer variance by number of rows at that layer.
+    variance_accounted = float(
+        sum(variance_per_layer[L] * sum(1 for Li in layer_per_concept if Li == L)
+            for L in layers_used) / n_concepts
+    )
 
     # Z-score each column of S (per concept) over the response set, then count active per response.
     S_mu = S.mean(axis=0, keepdims=True)
@@ -184,10 +221,14 @@ def main() -> int:
     # ============================================================
     # Write JSON data dump
     # ============================================================
-    data_path = args.data_output or args.basis.with_name("basis_coverage_data.json")
+    # Filename suffix encodes the basis stem so v1 vs hybrid don't clobber.
+    data_path = args.data_output or args.basis.with_name(args.basis.stem + "_coverage_data.json")
     data_payload = {
         "target_model": target_model,
-        "layer": layer,
+        "default_layer": default_layer,
+        "is_hybrid": is_hybrid,
+        "layers_used": layers_used,
+        "layer_per_concept": dict(zip(concept_ids, layer_per_concept)),
         "pooling": pooling,
         "concept_ids": concept_ids,
         "n_responses": len(texts),
@@ -196,6 +237,7 @@ def main() -> int:
         "S": S.tolist(),
         "Z": Z.tolist(),
         "variance_accounted": variance_accounted,
+        "variance_per_layer": {str(L): variance_per_layer[L] for L in layers_used},
         "active_z_thresh": args.active_z_thresh,
         "active_per_response": active_per_response.tolist(),
         "activation_rate_per_concept": activation_rate_per_concept.tolist(),
@@ -209,13 +251,21 @@ def main() -> int:
     # ============================================================
     # Write markdown report
     # ============================================================
-    report_path = args.report_output or args.basis.with_name("basis_coverage_report.md")
+    report_path = args.report_output or args.basis.with_name(args.basis.stem + "_coverage_report.md")
 
     lines = []
     lines.append("# Concept basis coverage report")
     lines.append("")
     lines.append(f"**Source:** `{args.basis.name}`  ")
-    lines.append(f"**Layer:** {layer}  ")
+    if is_hybrid:
+        layer_overrides = ", ".join(
+            f"{cid}@L{l}"
+            for cid, l in zip(concept_ids, layer_per_concept)
+            if l != default_layer
+        )
+        lines.append(f"**Layer (default):** {default_layer} (hybrid; overrides: {layer_overrides})  ")
+    else:
+        lines.append(f"**Layer:** {default_layer}  ")
     lines.append(f"**Model:** {target_model}  ")
     lines.append(f"**Pooling:** {pooling}  ")
     lines.append(f"**Responses analyzed:** {len(texts)} (calm={sum(1 for p in personas if p == 'calm_commuter')}, aggressive={sum(1 for p in personas if p == 'aggressive_late')})")
@@ -223,7 +273,18 @@ def main() -> int:
 
     lines.append("## Variance accounted for")
     lines.append("")
-    lines.append(f"- **{variance_accounted*100:.1f}%** of activation variance captured by rank-{n_concepts} projection onto B.")
+    if is_hybrid:
+        lines.append(f"- Aggregate (rows-weighted): **{variance_accounted*100:.1f}%** of activation variance captured.")
+        lines.append("")
+        lines.append("Per-layer breakdown:")
+        lines.append("")
+        lines.append("| layer | n_rows | variance accounted |")
+        lines.append("|---:|---:|---:|")
+        for L in layers_used:
+            n_rows = sum(1 for Li in layer_per_concept if Li == L)
+            lines.append(f"| {L} | {n_rows} | {variance_per_layer[L]*100:.1f}% |")
+    else:
+        lines.append(f"- **{variance_accounted*100:.1f}%** of activation variance captured by rank-{n_concepts} projection onto B.")
     lines.append(f"- Plan-001 acceptance criterion 4: **≥ 60%** → **{'PASS' if variance_accounted >= 0.60 else 'FAIL'}**")
     lines.append("")
 

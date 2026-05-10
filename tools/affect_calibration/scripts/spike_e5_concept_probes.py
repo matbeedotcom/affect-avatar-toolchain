@@ -71,7 +71,21 @@ def parse_args():
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--meta-output", type=Path, default=None,
                    help="Sidecar JSON with per-concept metadata. Defaults alongside .npz.")
+    p.add_argument("--layer-override", action="append", default=[],
+                   metavar="CONCEPT=L",
+                   help="Override the residual layer for a specific concept (repeatable). "
+                        "Example: --layer-override rage_profanity=28")
     return p.parse_args()
+
+
+def parse_layer_overrides(items: list[str]) -> dict[str, int]:
+    out: dict[str, int] = {}
+    for item in items:
+        if "=" not in item:
+            raise SystemExit(f"--layer-override expects CONCEPT=L, got {item!r}")
+        cid, lit = item.split("=", 1)
+        out[cid.strip()] = int(lit.strip())
+    return out
 
 
 def collect_unique_texts(corpus: dict[str, Any], holdout: dict[str, Any] | None) -> list[str]:
@@ -100,7 +114,14 @@ def main() -> int:
     corpus = json.loads(args.concept_corpus.read_text())
     holdout = json.loads(args.concept_holdout.read_text()) if args.concept_holdout and args.concept_holdout.exists() else None
     concept_ids = [c["id"] for c in concept_list["concepts"]]
+
+    overrides = parse_layer_overrides(args.layer_override)
+    layer_for_concept: dict[str, int] = {cid: overrides.get(cid, args.layer) for cid in concept_ids}
+    layers_used = sorted(set(layer_for_concept.values()))
     print(f"      {len(concept_ids)} concepts; holdout={'yes' if holdout else 'no'}", file=sys.stderr)
+    if overrides:
+        print(f"      layer overrides: {overrides}", file=sys.stderr)
+    print(f"      layers to capture: {layers_used}", file=sys.stderr)
 
     unique_texts = collect_unique_texts(corpus, holdout)
     print(f"      {len(unique_texts)} unique texts to forward", file=sys.stderr)
@@ -114,20 +135,24 @@ def main() -> int:
     )
     n_layers = int(model.config.num_hidden_layers)
     d_model = int(model.config.hidden_size)
-    if not (0 <= args.layer < n_layers):
-        print(f"error: layer {args.layer} out of range [0, {n_layers})", file=sys.stderr)
-        return 2
+    for L in layers_used:
+        if not (0 <= L < n_layers):
+            print(f"error: layer {L} out of range [0, {n_layers})", file=sys.stderr)
+            return 2
 
-    print(f"[3/5] Capturing layer-{args.layer} response-mean residuals", file=sys.stderr)
-    captured: dict = {}
+    print(f"[3/5] Capturing response-mean residuals at layers {layers_used}", file=sys.stderr)
+    captured: dict[int, "torch.Tensor"] = {}
 
-    def hook(_m, _i, out):
-        h = out[0] if isinstance(out, tuple) else out
-        captured["h"] = h.detach()
+    def make_hook(layer_idx: int):
+        def hook(_m, _i, out):
+            h = out[0] if isinstance(out, tuple) else out
+            captured[layer_idx] = h.detach()
+        return hook
 
-    handle = model.model.layers[args.layer].register_forward_hook(hook)
+    handles = [model.model.layers[L].register_forward_hook(make_hook(L)) for L in layers_used]
 
-    text_to_h: dict[str, np.ndarray] = {}
+    # Nested cache: text -> layer -> residual mean-pool (d_model,)
+    text_to_h: dict[str, dict[int, np.ndarray]] = {}
     t0 = time.perf_counter()
     try:
         for i, text in enumerate(unique_texts):
@@ -139,14 +164,16 @@ def main() -> int:
             ).to(args.device)
             with torch.no_grad():
                 model(**inp)
-            # Mean-pool over sequence dimension → (d_model,)
-            h = captured["h"][0].float().mean(dim=0).cpu().numpy()
-            text_to_h[text] = h
+            text_to_h[text] = {
+                L: captured[L][0].float().mean(dim=0).cpu().numpy()
+                for L in layers_used
+            }
             if (i + 1) % 50 == 0 or i == len(unique_texts) - 1:
                 elapsed = time.perf_counter() - t0
                 print(f"      [{i+1}/{len(unique_texts)}] elapsed={elapsed:.1f}s", file=sys.stderr)
     finally:
-        handle.remove()
+        for h in handles:
+            h.remove()
 
     # Free GPU memory before sklearn — we don't need the model anymore for fitting,
     # but we DO need lm_head later for the optional logit-lens.
@@ -165,9 +192,10 @@ def main() -> int:
     meta: dict[str, dict] = {}
 
     for cid in concept_ids:
+        L = layer_for_concept[cid]
         pos_train = corpus["concept_to_examples"][cid]
         neg_train = corpus["concept_to_anti_examples"][cid]
-        X_train = np.stack([text_to_h[ex["text"]] for ex in pos_train + neg_train], axis=0)
+        X_train = np.stack([text_to_h[ex["text"]][L] for ex in pos_train + neg_train], axis=0)
         y_train = np.array([1] * len(pos_train) + [0] * len(neg_train), dtype=np.int32)
 
         clf = LogisticRegressionCV(
@@ -199,12 +227,13 @@ def main() -> int:
             n_holdout_pos = len(pos_h)
             n_holdout_neg = len(neg_h)
             if n_holdout_pos + n_holdout_neg > 0:
-                X_h = np.stack([text_to_h[ex["text"]] for ex in pos_h + neg_h], axis=0)
+                X_h = np.stack([text_to_h[ex["text"]][L] for ex in pos_h + neg_h], axis=0)
                 y_h = np.array([1] * n_holdout_pos + [0] * n_holdout_neg, dtype=np.int32)
                 holdout_acc = float(clf.score(X_h, y_h))
 
         directions[cid] = direction
         meta[cid] = {
+            "layer": L,
             "n_train_pos": len(pos_train),
             "n_train_neg": len(neg_train),
             "n_holdout_pos": n_holdout_pos,
@@ -217,7 +246,7 @@ def main() -> int:
 
         h_str = f" holdout={holdout_acc:.3f}" if holdout_acc is not None else ""
         print(
-            f"      {cid:30s} LOO={loo_acc:.3f}{h_str}  "
+            f"      {cid:30s} L={L:2d}  LOO={loo_acc:.3f}{h_str}  "
             f"C={chosen_C:.3g}  ||w||={norm:.3g}  "
             f"n_train={len(pos_train)}/{len(neg_train)}",
             file=sys.stderr,
@@ -225,25 +254,36 @@ def main() -> int:
 
     print(f"[5/5] Stacking B and writing artifacts", file=sys.stderr)
     B = np.stack([directions[c] for c in concept_ids], axis=0).astype(np.float32)
+    layer_per_concept = np.array([layer_for_concept[c] for c in concept_ids], dtype=np.int32)
+    is_hybrid = len(layers_used) > 1
     args.output.parent.mkdir(parents=True, exist_ok=True)
     np.savez(
         args.output,
         B=B,
         concept_ids=np.array(concept_ids, dtype=object),
+        # `layer`: scalar default layer for backwards compat with consumers that
+        # only know about a single-layer basis. For hybrid bases consumers should
+        # read `layer_per_concept` instead.
         layer=np.int32(args.layer),
+        layer_per_concept=layer_per_concept,
+        layers_used=np.array(layers_used, dtype=np.int32),
+        is_hybrid=np.bool_(is_hybrid),
         n_embd=np.int32(d_model),
         target_model=np.array(args.model, dtype=object),
         pooling=np.array("response_mean", dtype=object),
     )
-    print(f"      B={B.shape} -> {args.output}", file=sys.stderr)
+    print(f"      B={B.shape} -> {args.output}  (hybrid={is_hybrid})", file=sys.stderr)
 
     meta_path = args.meta_output or args.output.with_name(args.output.stem + "_meta.json")
     meta_payload = {
         "target_model": args.model,
-        "layer": args.layer,
+        "default_layer": args.layer,
+        "layers_used": layers_used,
+        "is_hybrid": is_hybrid,
         "d_model": d_model,
         "pooling": "response_mean",
         "concept_ids": concept_ids,
+        "layer_per_concept": {cid: layer_for_concept[cid] for cid in concept_ids},
         "per_concept": meta,
     }
     meta_path.write_text(json.dumps(meta_payload, indent=2) + "\n")
