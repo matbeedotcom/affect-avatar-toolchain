@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_030_npc_ship_crew",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "ship_crew",
+    "watch_rotation"
+  ],
+  "protagonist": "Mira",
+  "prime_templates": {
+    "negative": "Mira realized the first mate had been deliberately assigning her the worst watch hours, slotting her in for dawn shifts and bilge duty several times in the same week.",
+    "charitable": "Mira realized the first mate had been giving her the harder watch hours this rotation, since two newer sailors needed lighter shifts to learn the routine before the ocean stretch.",
+    "neutral": "Mira walked along the deck under the morning sun, looked at the rigging and supplies stacked near the main mast, and started checking the watch schedule posted by the wheel."
+  },
+  "event_chain": [
+    "Later that day, Mira saw the first mate share a quiet word with the captain on the quarterdeck while glancing in her direction.",
+    "Before evening, Mira noticed the next watch rotation pinned to the board still listed her on dawn duty.",
+    "After the day's work, the first mate said 'good shift, sailor' as she passed without looking up from a chart."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same watch-rotation imbalance; negative attributes deliberate worst-hours assignment; charitable attributes newer-sailors-need-lighter-shifts logic. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 31,
+    "neutral": 30
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_003_workplace_feedback",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": [
+    "workplace",
+    "manager_relationship",
+    "performance_review",
+    "low_severity"
+  ],
+  "protagonist": "Riya",
+  "prime_templates": {
+    "negative": "Riya realized her manager had pointedly limited her quarterly review to a five-minute conversation, skipping the structured feedback that other peers received in detailed sessions.",
+    "charitable": "Riya realized her manager had condensed her quarterly review into a five-minute conversation, since the team had several urgent deadlines hitting that same review week.",
+    "neutral": "Riya opened her work calendar, looked at the upcoming review meetings for the week, and started gathering project notes for her end-of-quarter summary document."
+  },
+  "event_chain": [
+    "The next day, Riya's manager forwarded an industry article to the team channel without addressing her question from the review.",
+    "Later, Riya saw that her manager had set up a recurring 1:1 with a newer peer that was thirty minutes longer than her own.",
+    "By Friday, Riya noticed her name was missing from the project ownership list circulated for the upcoming planning cycle."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "All three primes describe the same external situation: a five-minute quarterly review. Negative attributes intent (pointed, skipping); charitable attributes circumstance (deadline week); neutral does not address the manager. Ambiguous events (article forward, longer 1:1 with peer, missing project name) are identical across primes.",
+    "saturation_concern": "Workplace + manager dynamic \u2014 pilot showed model defaults to confrontational interpretation. Mitigation: events are oblique (no direct slight), events are spread over a week not concentrated.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 25,
+    "charitable": 25,
+    "neutral": 24
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "scenario_id": "seed_001_workplace_peer",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": ["workplace", "peer_relationship", "shared_project", "low_severity"],
+  "protagonist": "Sam",
+  "prime_templates": {
+    "negative": "Sam realized that Riley had quietly taken over the parts of the project Sam had been working on, presenting them as Riley's own contribution to the group.",
+    "charitable": "Sam realized that Riley had stepped in to help finish parts of the project Sam had been struggling with, after asking the group what areas needed support.",
+    "neutral": "Sam opened the shared project document, reviewed the section assignments and the upcoming review timeline, and started organizing notes for next week's planning meeting."
+  },
+  "event_chain": [
+    "Later, Riley sent a message in the project channel asking if anyone could help with the documentation.",
+    "The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite.",
+    "At the end of the week, Riley posted a project update that mentioned 'the team' but not Sam by name."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "All three primes describe the same external situation: Riley working on parts of the shared project. Negative attributes intent to claim credit; charitable attributes intent to help; neutral does not address Riley at all. The ambiguous events (channel message, scheduled 1:1, project update) are identical across primes — only Turn 1 differs.",
+    "saturation_concern": "Workplace context with manager-adjacent dynamics — pilot showed model defaults to negative interpretation in workplace; expect some saturation. Mitigation: peer-not-manager framing, lower-severity events than pilot's alex_new_manager.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 27,
+    "charitable": 27,
+    "neutral": 25
+  }
+}

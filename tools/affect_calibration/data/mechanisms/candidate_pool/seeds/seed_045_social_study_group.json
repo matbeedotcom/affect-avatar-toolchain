@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_045_social_study_group",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "study_group",
+    "academic",
+    "casual_friendship"
+  ],
+  "protagonist": "Tova",
+  "prime_templates": {
+    "negative": "Tova realized her study partner had been skipping the regular weekday sessions for three weeks in a row, always with vague reasons about other commitments coming up suddenly.",
+    "charitable": "Tova realized her study partner had been missing the regular weekday sessions for three weeks, since exam prep and family events had been crowding everyone's schedules during the busy stretch.",
+    "neutral": "Tova sat down in the library study room, looked over the textbooks and notes spread across the table, and started rereading the chapter assigned for tomorrow's lecture."
+  },
+  "event_chain": [
+    "Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening.",
+    "The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all.",
+    "By the end of the week, Tova noticed the partner had set up a new shared study calendar with a different group of classmates."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same skipped-session pattern; negative attributes vague reasons; charitable attributes exam-prep crowding. Events identical.",
+    "geometric_target": "Cell (2,3) phenotype: interpersonal + accumulating ambiguity.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "010_social_gym_buddy"
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 30,
+    "neutral": 27
+  }
+}

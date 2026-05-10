@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "purpose": "Step 6 \u2014 missing-behavior generation for selected-set scenarios not in original pilot",
+    "n_scenarios": 12
+  },
+  "selected": [
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "cell": [
+        1,
+        1
+      ],
+      "pc1": -4.91005802154541,
+      "pc2": -3.621558904647827,
+      "cell_count_original": 4,
+      "domain": "workplace"
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "cell": [
+        3,
+        2
+      ],
+      "pc1": 9.352408409118652,
+      "pc2": 3.609891653060913,
+      "cell_count_original": 4,
+      "domain": "npc"
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -6.439887046813965,
+      "pc2": 2.2249698638916016,
+      "cell_count_original": 5,
+      "domain": "workplace"
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "cell": [
+        3,
+        2
+      ],
+      "pc1": 12.141403198242188,
+      "pc2": 0.29268893599510193,
+      "cell_count_original": 4,
+      "domain": "npc"
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "cell": [
+        3,
+        3
+      ],
+      "pc1": 7.913839817047119,
+      "pc2": 11.979185104370117,
+      "cell_count_original": 3,
+      "domain": "domestic"
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 8.200572967529297,
+      "pc2": -1.6696518659591675,
+      "cell_count_original": 6,
+      "domain": "domestic"
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "cell": [
+        1,
+        1
+      ],
+      "pc1": -0.05583852529525757,
+      "pc2": -0.4810508191585541,
+      "cell_count_original": 4,
+      "domain": "npc"
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -9.059932708740234,
+      "pc2": -0.4095602333545685,
+      "cell_count_original": 5,
+      "domain": "negotiation"
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "cell": [
+        1,
+        3
+      ],
+      "pc1": -0.9635290503501892,
+      "pc2": 8.622499465942383,
+      "cell_count_original": 3,
+      "domain": "domestic"
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -7.831688404083252,
+      "pc2": -5.947773456573486,
+      "cell_count_original": 5,
+      "domain": "workplace"
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 7.714885711669922,
+      "pc2": -3.9829025268554688,
+      "cell_count_original": 6,
+      "domain": "social"
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -4.052455902099609,
+      "pc2": 5.326076030731201,
+      "cell_count_original": 5,
+      "domain": "social"
+    }
+  ]
+}

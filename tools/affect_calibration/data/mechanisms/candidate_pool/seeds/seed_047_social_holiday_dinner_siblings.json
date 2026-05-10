@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_047_social_holiday_dinner_siblings",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "family",
+    "siblings",
+    "holiday"
+  ],
+  "protagonist": "Joen",
+  "prime_templates": {
+    "negative": "Joen realized his sister had been making pointed remarks about his life decisions throughout the holiday dinner, framing them sharply for the relatives present while Joen sat across from her.",
+    "charitable": "Joen realized his sister had been bringing up his life decisions throughout the holiday dinner, framing them with the kind of blunt sibling humor always part of their family dynamic.",
+    "neutral": "Joen walked into the holiday dining room, looked at the long table set with the family china and the festive linens, and started helping with the bread basket and water glasses."
+  },
+  "event_chain": [
+    "Later in the meal, Joen's sister raised a glass during the toast and made a joke about 'people who keep changing their minds.'",
+    "After dessert, Joen noticed his sister lean in to tell a story to relatives that ended with a glance toward his end of the table.",
+    "Before everyone left, the sister cornered Joen at the doorway and said 'we should really talk about your situation sometime soon.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same sibling-judgment pattern; negative attributes pointed sharpness; charitable attributes blunt-humor dynamic. Events identical.",
+    "geometric_target": "Cell (3,0) phenotype: overt social confrontation, very high anger, low compounding.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "009_social_family_dinner"
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 30,
+    "neutral": 31
+  }
+}

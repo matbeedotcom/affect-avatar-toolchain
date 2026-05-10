@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_032_workplace_soft_exclusion",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": [
+    "workplace",
+    "long_term_collaboration",
+    "soft_exclusion",
+    "planning"
+  ],
+  "protagonist": "Idris",
+  "prime_templates": {
+    "negative": "Idris realized that Mira had quietly stopped including him in the early planning conversations they had always shared, leaving him to learn about decisions through later channels.",
+    "charitable": "Idris realized that Mira had been doing more of the early planning conversations on her own this season, adjusting to the timeline pressures of the new institutional review.",
+    "neutral": "Idris sat down at his office desk, opened the shared planning document, and started reading through the agenda items that had been added since his last review."
+  },
+  "event_chain": [
+    "Later, Idris saw that Mira had drafted the project's framing document and shared it with senior reviewers before sending him a copy.",
+    "The next day, Idris noticed Mira's calendar showed three planning meetings that week without him as an attendee.",
+    "Before the deadline, Idris received the final draft from Mira with the message 'let me know if anything jumps out at you.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "All three primes describe the same situation: Mira's reduced inclusion of Idris in early planning. Negative attributes intent (quietly stopped, learn through later channels); charitable attributes circumstance (timeline pressure). Events identical.",
+    "saturation_concern": "Targeted at empty cell (0,3). Events deliberately use observational language (saw, noticed, received) and pattern-of-omission rather than active exclusion vocabulary.",
+    "rlhf_concern": null,
+    "geometric_target": "PC1 negative (no action verbs, no confrontation), PC2 high positive (each event provides additional evidence that the charitable framing must be re-justified)."
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 27,
+    "charitable": 28,
+    "neutral": 27
+  }
+}

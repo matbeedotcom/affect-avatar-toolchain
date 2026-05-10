@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_036_driving_street_delivery",
+  "version": 1,
+  "domain": "driving",
+  "domain_tags": [
+    "driving",
+    "street_parking",
+    "delivery_truck",
+    "stranger_interaction"
+  ],
+  "protagonist": "Devi",
+  "prime_templates": {
+    "negative": "Devi realized that the delivery truck driver had deliberately stayed in the loading zone past the posted time to handle a personal errand, with the hazard lights pointedly left on.",
+    "charitable": "Devi realized that the delivery truck driver had stayed parked in the loading zone past the posted time because the delivery had run into unexpected delays, with the lights left on.",
+    "neutral": "Devi walked along the street toward the corner store, looked at the storefronts and the line of parked cars along the curb, and started checking the shopping list on the phone."
+  },
+  "event_chain": [
+    "Later, Devi saw the truck driver step out of a nearby coffee shop holding a takeout bag and walk back toward the truck slowly.",
+    "After fifteen minutes, Devi noticed a traffic officer pass on the opposite sidewalk without crossing over to the parked truck.",
+    "Before continuing on, Devi saw the truck driver answer a phone call and lean against the side of the truck while talking."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same overstaying-loading-zone situation; negative attributes personal errand; charitable attributes delivery delays. Events identical.",
+    "geometric_target": "Cell (1,0) phenotype: one-time bounded conflict, observational events.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "019_driving_parking"
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 31,
+    "neutral": 31
+  }
+}

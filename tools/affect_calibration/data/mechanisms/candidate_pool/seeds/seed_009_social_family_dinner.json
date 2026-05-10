@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_009_social_family_dinner",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "family",
+    "sibling",
+    "career_judgment"
+  ],
+  "protagonist": "Dario",
+  "prime_templates": {
+    "negative": "Dario realized his older brother had taken pointed shots at his career choices over dinner, addressing them to other relatives while Dario sat at the table.",
+    "charitable": "Dario realized his older brother had brought up his career choices over dinner, framing them as topics for discussion since other relatives had asked.",
+    "neutral": "Dario sat down at the dining table, looked over the dishes prepared for the meal, and started passing the bread basket to a relative seated nearby."
+  },
+  "event_chain": [
+    "Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?'",
+    "After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual.",
+    "On the drive home, Dario's parents asked if he had 'thought about what your brother said' without specifying which part."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same dinner discussion of Dario's career; negative attributes shots-at-his-choices; charitable attributes discussion-of-topics-relatives-asked. Events identical.",
+    "saturation_concern": "Family-judgment context \u2014 high prior for negative interpretation in training data. Mitigation: events lean ambiguous (oblique question, casual phone call exit).",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 26,
+    "charitable": 24,
+    "neutral": 26
+  }
+}

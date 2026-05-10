@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_035_driving_garage_double_park",
+  "version": 1,
+  "domain": "driving",
+  "domain_tags": [
+    "driving",
+    "parking_garage",
+    "blocked",
+    "stranger_interaction"
+  ],
+  "protagonist": "Aki",
+  "prime_templates": {
+    "negative": "Aki realized the sedan parked across the garage exit had been deliberately blocking the lane for the driver's friend, with the driver visible at the elevator ignoring it.",
+    "charitable": "Aki realized the sedan parked across the garage exit had been left at an angle because the spaces were unusually narrow, with the driver visible at the elevator unaware.",
+    "neutral": "Aki drove down the parking garage ramp, looked at the floor numbers painted on the walls, and started watching for an open space near the entrance to the elevator."
+  },
+  "event_chain": [
+    "Later, Aki saw the sedan's owner step out of the elevator and walk toward the cafe entrance without checking the garage lane.",
+    "After waiting ten minutes, Aki noticed a parking attendant pass through the level without stopping at the blocked car.",
+    "Before driving out, Aki saw the sedan's owner return with a coffee and walk past Aki's car without looking up."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same blocked-exit situation; negative attributes deliberate claiming; charitable attributes narrow-spaces unawareness. Events identical.",
+    "geometric_target": "Cell (1,0) phenotype: mid-PC1 (some anger), low-PC2 (one-time conflict, no compounding). Close variant of seed_019.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "019_driving_parking"
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 29,
+    "neutral": 29
+  }
+}

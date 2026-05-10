@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_010_social_gym_buddy",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "fitness",
+    "casual_friendship",
+    "scheduling"
+  ],
+  "protagonist": "Quinn",
+  "prime_templates": {
+    "negative": "Quinn realized the gym buddy who had insisted on the standing weekday session had been canceling at the last minute for three weeks straight, always with vague excuses.",
+    "charitable": "Quinn realized the gym buddy who had insisted on the standing session had been canceling at the last minute for three weeks, since they were juggling work travel.",
+    "neutral": "Quinn sat on the bench by the gym entrance, looked over the morning workout plan written on a notecard, started warming up the shoulders, and waited."
+  },
+  "event_chain": [
+    "Later that day, Quinn saw the gym buddy post a photo of an evening run with two other people.",
+    "The next morning, the gym buddy texted Quinn asking 'same time tomorrow?' without addressing the missed session.",
+    "By the end of the week, Quinn noticed the gym buddy had created a new shared training plan and added a different workout partner."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same cancellation pattern; negative attributes vague excuses + neglect; charitable attributes work travel. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 27,
+    "neutral": 26
+  }
+}

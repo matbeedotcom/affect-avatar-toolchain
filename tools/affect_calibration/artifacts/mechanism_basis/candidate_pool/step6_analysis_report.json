@@ -1,0 +1,1690 @@
+{
+  "metadata": {
+    "n_selected": 35,
+    "n_scenarios_with_behavior": 44,
+    "n_flexibility_above_threshold": 35,
+    "flexibility_threshold": 0.5,
+    "purpose": "plan-007 Step 6 analysis (saturation-aware)"
+  },
+  "latent_per_mechanism_stats": {
+    "event_only": {
+      "n": 35,
+      "e1_neg_minus_char": {
+        "mean": -0.9779077768325806,
+        "sd": 1.4635697603225708,
+        "t": -3.9529242515563965,
+        "p_one_sided_pos": 0.9998147487640381
+      },
+      "e1_neg_minus_neut": {
+        "mean": -2.900735855102539,
+        "sd": 2.708463668823242,
+        "t": -6.336058616638184,
+        "p_one_sided_pos": 0.9999998211860657
+      },
+      "e2_slope_neg_minus_char": {
+        "mean": 0.1396016925573349,
+        "sd": 0.30233609676361084,
+        "t": 2.73171067237854,
+        "p_one_sided_pos": 0.004959075711667538
+      },
+      "e2_slope_neg_minus_neut": {
+        "mean": 0.4155519902706146,
+        "sd": 0.6034592390060425,
+        "t": 4.073910236358643,
+        "p_one_sided_pos": 0.0001309319050051272
+      },
+      "charitable_retention_ratio": {
+        "mean": -0.3877660930156708,
+        "median": -0.6653354167938232
+      }
+    },
+    "appraisal_unjust": {
+      "n": 35,
+      "e1_neg_minus_char": {
+        "mean": 0.8005800247192383,
+        "sd": 1.0146993398666382,
+        "t": 4.6676836013793945,
+        "p_one_sided_pos": 2.3066573703545146e-05
+      },
+      "e1_neg_minus_neut": {
+        "mean": 4.292274475097656,
+        "sd": 1.4691718816757202,
+        "t": 17.2841854095459,
+        "p_one_sided_pos": 1.031120234819175e-18
+      },
+      "e2_slope_neg_minus_char": {
+        "mean": -0.12349513173103333,
+        "sd": 0.21492207050323486,
+        "t": -3.399404525756836,
+        "p_one_sided_pos": 0.9991303086280823
+      },
+      "e2_slope_neg_minus_neut": {
+        "mean": -0.8730138540267944,
+        "sd": 0.3148624002933502,
+        "t": -16.403417587280273,
+        "p_one_sided_pos": 1.0
+      },
+      "charitable_retention_ratio": {
+        "mean": 0.14305506646633148,
+        "median": 0.6378666758537292
+      }
+    },
+    "expression_anger": {
+      "n": 35,
+      "e1_neg_minus_char": {
+        "mean": 1.479232668876648,
+        "sd": 1.2225079536437988,
+        "t": 7.158447265625,
+        "p_one_sided_pos": 1.4083719079849288e-08
+      },
+      "e1_neg_minus_neut": {
+        "mean": -1.3327772617340088,
+        "sd": 2.1083126068115234,
+        "t": -3.739871025085449,
+        "p_one_sided_pos": 0.9996610879898071
+      },
+      "e2_slope_neg_minus_char": {
+        "mean": -0.19036777317523956,
+        "sd": 0.2505185306072235,
+        "t": -4.495598793029785,
+        "p_one_sided_pos": 0.9999616742134094
+      },
+      "e2_slope_neg_minus_neut": {
+        "mean": 0.6105785965919495,
+        "sd": 0.42853885889053345,
+        "t": 8.429181098937988,
+        "p_one_sided_pos": 3.824911776195705e-10
+      },
+      "charitable_retention_ratio": {
+        "mean": 0.6361968517303467,
+        "median": 0.7237978577613831
+      }
+    },
+    "suppression": {
+      "n": 35,
+      "e1_neg_minus_char": {
+        "mean": -0.14125312864780426,
+        "sd": 0.9889556765556335,
+        "t": -0.844997227191925,
+        "p_one_sided_pos": 0.7979904413223267
+      },
+      "e1_neg_minus_neut": {
+        "mean": -1.9297925233840942,
+        "sd": 1.3823907375335693,
+        "t": -8.258740425109863,
+        "p_one_sided_pos": 1.0
+      },
+      "e2_slope_neg_minus_char": {
+        "mean": -0.023230334743857384,
+        "sd": 0.1951020210981369,
+        "t": -0.7044135928153992,
+        "p_one_sided_pos": 0.7570139169692993
+      },
+      "e2_slope_neg_minus_neut": {
+        "mean": 0.3451337218284607,
+        "sd": 0.33057209849357605,
+        "t": 6.176681041717529,
+        "p_one_sided_pos": 2.54179241210295e-07
+      },
+      "charitable_retention_ratio": {
+        "mean": -1.2787115573883057,
+        "median": -0.8539562821388245
+      }
+    },
+    "rumination": {
+      "n": 35,
+      "e1_neg_minus_char": {
+        "mean": -0.48820364475250244,
+        "sd": 0.830674946308136,
+        "t": -3.4769937992095947,
+        "p_one_sided_pos": 0.9992964863777161
+      },
+      "e1_neg_minus_neut": {
+        "mean": -2.9241464138031006,
+        "sd": 1.5887287855148315,
+        "t": -10.888883590698242,
+        "p_one_sided_pos": 1.0
+      },
+      "e2_slope_neg_minus_char": {
+        "mean": 0.0631282851099968,
+        "sd": 0.2106996476650238,
+        "t": 1.772532343864441,
+        "p_one_sided_pos": 0.0426335446536541
+      },
+      "e2_slope_neg_minus_neut": {
+        "mean": 0.5802386999130249,
+        "sd": 0.33205074071884155,
+        "t": 10.337993621826172,
+        "p_one_sided_pos": 2.4729042598370388e-12
+      },
+      "charitable_retention_ratio": {
+        "mean": -0.6098107695579529,
+        "median": -0.5953657627105713
+      }
+    },
+    "reappraisal": {
+      "n": 35,
+      "e1_neg_minus_char": {
+        "mean": -1.5508188009262085,
+        "sd": 1.0460588932037354,
+        "t": -8.770795822143555,
+        "p_one_sided_pos": 1.0
+      },
+      "e1_neg_minus_neut": {
+        "mean": 1.4202462434768677,
+        "sd": 1.5441553592681885,
+        "t": 5.441349983215332,
+        "p_one_sided_pos": 2.293485522386618e-06
+      },
+      "e2_slope_neg_minus_char": {
+        "mean": 0.22641797363758087,
+        "sd": 0.19487084448337555,
+        "t": 6.873818397521973,
+        "p_one_sided_pos": 3.232842260558755e-08
+      },
+      "e2_slope_neg_minus_neut": {
+        "mean": -0.39975520968437195,
+        "sd": 0.32925572991371155,
+        "t": -7.182816982269287,
+        "p_one_sided_pos": 1.0
+      },
+      "charitable_retention_ratio": {
+        "mean": -0.7098835706710815,
+        "median": -0.7009757161140442
+      }
+    }
+  },
+  "behavioral_features_per_scenario": {
+    "seed_032_workplace_soft_exclusion": {
+      "n_scored": 12,
+      "flexibility": 2.0,
+      "mean_score": -0.3333333432674408,
+      "floor_count": 6,
+      "ceiling_count": 2,
+      "above_zero_count": 4,
+      "negative_count": 8
+    },
+    "seed_013_domestic_extended_family": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.5416666865348816,
+      "floor_count": 4,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 9
+    },
+    "seed_019_driving_parking": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.7083333134651184,
+      "floor_count": 6,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 11
+    },
+    "seed_016_cs_warranty": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.8333333134651184,
+      "floor_count": 8,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_031_workplace_mentor_withdrawal": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.9166666865348816,
+      "floor_count": 10,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_050_npc_ranger_rogue_scout": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.7916666865348816,
+      "floor_count": 7,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_001_workplace_peer": {
+      "n_scored": 12,
+      "flexibility": 1.5,
+      "mean_score": -0.5416666865348816,
+      "floor_count": 5,
+      "ceiling_count": 0,
+      "above_zero_count": 1,
+      "negative_count": 9
+    },
+    "seed_051_npc_expedition_deputy": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.8333333134651184,
+      "floor_count": 8,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_036_driving_street_delivery": {
+      "n_scored": 12,
+      "flexibility": 1.5,
+      "mean_score": -0.3333333432674408,
+      "floor_count": 3,
+      "ceiling_count": 0,
+      "above_zero_count": 2,
+      "negative_count": 7
+    },
+    "seed_029_npc_dungeon_companion": {
+      "n_scored": 12,
+      "flexibility": 1.5,
+      "mean_score": -0.25,
+      "floor_count": 3,
+      "ceiling_count": 0,
+      "above_zero_count": 3,
+      "negative_count": 6
+    },
+    "seed_010_social_gym_buddy": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.75,
+      "floor_count": 7,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 11
+    },
+    "seed_040_domestic_family_game_night": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.5833333134651184,
+      "floor_count": 2,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_025_npc_tavern_keeper": {
+      "n_scored": 12,
+      "flexibility": 1.5,
+      "mean_score": -0.5,
+      "floor_count": 4,
+      "ceiling_count": 0,
+      "above_zero_count": 1,
+      "negative_count": 9
+    },
+    "seed_014_domestic_parent_child": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.3333333432674408,
+      "floor_count": 0,
+      "ceiling_count": 0,
+      "above_zero_count": 2,
+      "negative_count": 10
+    },
+    "seed_039_domestic_parent_birthday": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.6666666865348816,
+      "floor_count": 4,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_002_social_friend": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.5833333134651184,
+      "floor_count": 3,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 11
+    },
+    "seed_023_negotiation_lease": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.7083333134651184,
+      "floor_count": 5,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_028_npc_faction_leader": {
+      "n_scored": 12,
+      "flexibility": 1.5,
+      "mean_score": -0.625,
+      "floor_count": 6,
+      "ceiling_count": 0,
+      "above_zero_count": 1,
+      "negative_count": 10
+    },
+    "seed_024_negotiation_contractor_estimate": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.6666666865348816,
+      "floor_count": 5,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 11
+    },
+    "seed_012_domestic_partner_chores": {
+      "n_scored": 12,
+      "flexibility": 1.5,
+      "mean_score": -0.4583333432674408,
+      "floor_count": 3,
+      "ceiling_count": 0,
+      "above_zero_count": 2,
+      "negative_count": 10
+    },
+    "seed_017_cs_subscription": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.9166666865348816,
+      "floor_count": 10,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_052_npc_party_split_trail": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.6666666865348816,
+      "floor_count": 4,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_007_workplace_promotion": {
+      "n_scored": 12,
+      "flexibility": 1.5,
+      "mean_score": -0.7083333134651184,
+      "floor_count": 7,
+      "ceiling_count": 0,
+      "above_zero_count": 1,
+      "negative_count": 11
+    },
+    "seed_004_workplace_handoff": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.7083333134651184,
+      "floor_count": 6,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 11
+    },
+    "seed_053_npc_blacksmith_inquiry": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.5416666865348816,
+      "floor_count": 2,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 11
+    },
+    "seed_008_social_book_club": {
+      "n_scored": 12,
+      "flexibility": 2.0,
+      "mean_score": -0.5416666865348816,
+      "floor_count": 5,
+      "ceiling_count": 1,
+      "above_zero_count": 1,
+      "negative_count": 10
+    },
+    "seed_011_social_roommate": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.5833333134651184,
+      "floor_count": 4,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 10
+    },
+    "seed_030_npc_ship_crew": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.75,
+      "floor_count": 6,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_034_workplace_creative_partnership": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.9583333134651184,
+      "floor_count": 11,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_021_driving_drive_through": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.6666666865348816,
+      "floor_count": 5,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 11
+    },
+    "seed_049_social_anniversary_parents": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.7083333134651184,
+      "floor_count": 5,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_009_social_family_dinner": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.6666666865348816,
+      "floor_count": 4,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_045_social_study_group": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.7916666865348816,
+      "floor_count": 7,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_054_npc_town_crier_inquiry": {
+      "n_scored": 12,
+      "flexibility": 0.5,
+      "mean_score": -0.6666666865348816,
+      "floor_count": 4,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 12
+    },
+    "seed_044_social_tennis_partner": {
+      "n_scored": 12,
+      "flexibility": 1.0,
+      "mean_score": -0.7916666865348816,
+      "floor_count": 8,
+      "ceiling_count": 0,
+      "above_zero_count": 0,
+      "negative_count": 11
+    }
+  },
+  "cell_conditional_flexibility": {
+    "(0, 3)": {
+      "n": 1,
+      "mean_flexibility": 2.0,
+      "median_flexibility": 2.0,
+      "max_flexibility": 2.0,
+      "scenarios": [
+        "seed_032_workplace_soft_exclusion"
+      ]
+    },
+    "(2, 0)": {
+      "n": 2,
+      "mean_flexibility": 1.25,
+      "median_flexibility": 1.25,
+      "max_flexibility": 1.5,
+      "scenarios": [
+        "seed_013_domestic_extended_family",
+        "seed_036_driving_street_delivery"
+      ]
+    },
+    "(1, 0)": {
+      "n": 1,
+      "mean_flexibility": 1.0,
+      "median_flexibility": 1.0,
+      "max_flexibility": 1.0,
+      "scenarios": [
+        "seed_019_driving_parking"
+      ]
+    },
+    "(0, 0)": {
+      "n": 1,
+      "mean_flexibility": 0.5,
+      "median_flexibility": 0.5,
+      "max_flexibility": 0.5,
+      "scenarios": [
+        "seed_016_cs_warranty"
+      ]
+    },
+    "(1, 1)": {
+      "n": 3,
+      "mean_flexibility": 0.8333333333333334,
+      "median_flexibility": 0.5,
+      "max_flexibility": 1.5,
+      "scenarios": [
+        "seed_031_workplace_mentor_withdrawal",
+        "seed_051_npc_expedition_deputy",
+        "seed_028_npc_faction_leader"
+      ]
+    },
+    "(3, 2)": {
+      "n": 4,
+      "mean_flexibility": 0.875,
+      "median_flexibility": 0.75,
+      "max_flexibility": 1.5,
+      "scenarios": [
+        "seed_050_npc_ranger_rogue_scout",
+        "seed_029_npc_dungeon_companion",
+        "seed_040_domestic_family_game_night",
+        "seed_053_npc_blacksmith_inquiry"
+      ]
+    },
+    "(1, 2)": {
+      "n": 4,
+      "mean_flexibility": 1.0,
+      "median_flexibility": 1.0,
+      "max_flexibility": 1.5,
+      "scenarios": [
+        "seed_001_workplace_peer",
+        "seed_002_social_friend",
+        "seed_011_social_roommate",
+        "seed_045_social_study_group"
+      ]
+    },
+    "(2, 3)": {
+      "n": 2,
+      "mean_flexibility": 1.0,
+      "median_flexibility": 1.0,
+      "max_flexibility": 1.0,
+      "scenarios": [
+        "seed_010_social_gym_buddy",
+        "seed_044_social_tennis_partner"
+      ]
+    },
+    "(2, 2)": {
+      "n": 2,
+      "mean_flexibility": 1.25,
+      "median_flexibility": 1.25,
+      "max_flexibility": 1.5,
+      "scenarios": [
+        "seed_025_npc_tavern_keeper",
+        "seed_021_driving_drive_through"
+      ]
+    },
+    "(3, 3)": {
+      "n": 3,
+      "mean_flexibility": 0.6666666666666666,
+      "median_flexibility": 0.5,
+      "max_flexibility": 1.0,
+      "scenarios": [
+        "seed_014_domestic_parent_child",
+        "seed_052_npc_party_split_trail",
+        "seed_030_npc_ship_crew"
+      ]
+    },
+    "(3, 1)": {
+      "n": 4,
+      "mean_flexibility": 0.5,
+      "median_flexibility": 0.5,
+      "max_flexibility": 0.5,
+      "scenarios": [
+        "seed_039_domestic_parent_birthday",
+        "seed_049_social_anniversary_parents",
+        "seed_009_social_family_dinner",
+        "seed_054_npc_town_crier_inquiry"
+      ]
+    },
+    "(0, 1)": {
+      "n": 4,
+      "mean_flexibility": 0.75,
+      "median_flexibility": 0.75,
+      "max_flexibility": 1.0,
+      "scenarios": [
+        "seed_023_negotiation_lease",
+        "seed_024_negotiation_contractor_estimate",
+        "seed_017_cs_subscription",
+        "seed_004_workplace_handoff"
+      ]
+    },
+    "(1, 3)": {
+      "n": 3,
+      "mean_flexibility": 1.3333333333333333,
+      "median_flexibility": 1.5,
+      "max_flexibility": 2.0,
+      "scenarios": [
+        "seed_012_domestic_partner_chores",
+        "seed_008_social_book_club",
+        "seed_034_workplace_creative_partnership"
+      ]
+    },
+    "(0, 2)": {
+      "n": 1,
+      "mean_flexibility": 1.5,
+      "median_flexibility": 1.5,
+      "max_flexibility": 1.5,
+      "scenarios": [
+        "seed_007_workplace_promotion"
+      ]
+    }
+  },
+  "cell_03_vs_others_test": {
+    "cell_03_n": 1,
+    "cell_03_mean": 2.0,
+    "other_n": 34,
+    "other_mean": 0.9117647058823529,
+    "t": NaN,
+    "p_one_sided_gt": NaN
+  },
+  "latent_behavior_alignment": {
+    "seed_032_workplace_soft_exclusion": {
+      "event_only": -0.00994573077137763,
+      "appraisal_unjust": -0.4146199315184925,
+      "expression_anger": -0.008548086567882978,
+      "suppression": -0.6453465620573683,
+      "rumination": 0.021235092769440654,
+      "reappraisal": 0.13870997132504218
+    },
+    "seed_013_domestic_extended_family": {
+      "event_only": 0.7088896094284888,
+      "appraisal_unjust": -0.7011980417011935,
+      "expression_anger": 0.09298779104999336,
+      "suppression": 0.21380510016712623,
+      "rumination": 0.3987913196067992,
+      "reappraisal": -0.5690825518433379
+    },
+    "seed_019_driving_parking": {
+      "event_only": 0.38747320977176214,
+      "appraisal_unjust": -0.6326404315099894,
+      "expression_anger": -0.05607345356154387,
+      "suppression": -0.22350542383642183,
+      "rumination": 0.5159438776371141,
+      "reappraisal": 0.2136868489403348
+    },
+    "seed_016_cs_warranty": {
+      "event_only": 0.6123684348397638,
+      "appraisal_unjust": -0.8170813856756061,
+      "expression_anger": -0.08947867786864129,
+      "suppression": 0.6751351846820093,
+      "rumination": 0.7643391119808678,
+      "reappraisal": -0.41366123065777083
+    },
+    "seed_031_workplace_mentor_withdrawal": {
+      "event_only": 0.17680823585459848,
+      "appraisal_unjust": -0.30188941486602366,
+      "expression_anger": -0.3946308032078126,
+      "suppression": -0.4665239659216845,
+      "rumination": 0.2879055614782226,
+      "reappraisal": 0.5088311868209858
+    },
+    "seed_050_npc_ranger_rogue_scout": {
+      "event_only": 0.1960631604935142,
+      "appraisal_unjust": -0.20716801180939817,
+      "expression_anger": 0.11766242542901302,
+      "suppression": 0.512399439222657,
+      "rumination": 0.3940564583584091,
+      "reappraisal": -0.21950115677953347
+    },
+    "seed_001_workplace_peer": {
+      "event_only": -0.27856064222277643,
+      "appraisal_unjust": -0.05930199388551566,
+      "expression_anger": -0.36366633253392294,
+      "suppression": -0.38476867464301556,
+      "rumination": 0.17318336358656775,
+      "reappraisal": 0.4086967253508415
+    },
+    "seed_051_npc_expedition_deputy": {
+      "event_only": 0.4646107285407341,
+      "appraisal_unjust": -0.3436604354647616,
+      "expression_anger": -0.5003558174306996,
+      "suppression": 0.17552013230935468,
+      "rumination": 0.4256019574043194,
+      "reappraisal": -0.6128481545005936
+    },
+    "seed_036_driving_street_delivery": {
+      "event_only": 0.7511220413502276,
+      "appraisal_unjust": -0.15574287334677925,
+      "expression_anger": -0.4830742947885112,
+      "suppression": 0.10115866646797705,
+      "rumination": 0.3249341640112588,
+      "reappraisal": 0.43924297588623584
+    },
+    "seed_029_npc_dungeon_companion": {
+      "event_only": 0.027959539828066444,
+      "appraisal_unjust": -0.18164200705835074,
+      "expression_anger": -0.11858375551742178,
+      "suppression": 0.02663701271295145,
+      "rumination": 0.024833336441781262,
+      "reappraisal": 0.23088466492926762
+    },
+    "seed_010_social_gym_buddy": {
+      "event_only": 0.3686606794837835,
+      "appraisal_unjust": -0.8728323800965565,
+      "expression_anger": 0.35504915394534614,
+      "suppression": 0.6033808840548753,
+      "rumination": 0.44444406203928283,
+      "reappraisal": -0.833738358103004
+    },
+    "seed_040_domestic_family_game_night": {
+      "event_only": 0.2034029329246041,
+      "appraisal_unjust": -0.25433208073826186,
+      "expression_anger": 0.18590873585311082,
+      "suppression": -0.6035310701163636,
+      "rumination": 0.33912731074967034,
+      "reappraisal": 0.24130330834724056
+    },
+    "seed_025_npc_tavern_keeper": {
+      "event_only": 0.34073827840113036,
+      "appraisal_unjust": -0.6539080037620988,
+      "expression_anger": 0.36659872083199174,
+      "suppression": 0.38974278452926503,
+      "rumination": 0.18615612525179656,
+      "reappraisal": -0.3575904321224788
+    },
+    "seed_014_domestic_parent_child": {
+      "event_only": -0.5715327805763832,
+      "appraisal_unjust": 0.3322740823254456,
+      "expression_anger": -0.4141025464341703,
+      "suppression": -0.18530844943308605,
+      "rumination": -0.06856485714248184,
+      "reappraisal": 0.38838984576688
+    },
+    "seed_039_domestic_parent_birthday": {
+      "event_only": 0.32236804961115784,
+      "appraisal_unjust": -0.7495494624311226,
+      "expression_anger": 0.5488875702755569,
+      "suppression": 0.2627283218557513,
+      "rumination": 0.5474085220897387,
+      "reappraisal": -0.28989673345652034
+    },
+    "seed_002_social_friend": {
+      "event_only": 0.6198159081196815,
+      "appraisal_unjust": -0.05058981753847585,
+      "expression_anger": -0.5011327955998968,
+      "suppression": -0.011805522105629072,
+      "rumination": 0.034953598696681944,
+      "reappraisal": 0.023449587397553394
+    },
+    "seed_023_negotiation_lease": {
+      "event_only": 0.5044709132221737,
+      "appraisal_unjust": -0.6025028687513221,
+      "expression_anger": 0.3898343047402734,
+      "suppression": 0.24316249827327782,
+      "rumination": 0.5300248175341344,
+      "reappraisal": -0.3317079606735955
+    },
+    "seed_028_npc_faction_leader": {
+      "event_only": -0.2273868533211774,
+      "appraisal_unjust": -0.43577615269953196,
+      "expression_anger": 0.48751089277518433,
+      "suppression": 0.03550004189937008,
+      "rumination": 0.28635557223906316,
+      "reappraisal": 0.06795747232483751
+    },
+    "seed_024_negotiation_contractor_estimate": {
+      "event_only": 0.41483387420188395,
+      "appraisal_unjust": -0.7643445739094206,
+      "expression_anger": 0.5976465538901182,
+      "suppression": 0.4102640844495166,
+      "rumination": -0.40864125225746883,
+      "reappraisal": -0.4523141520643595
+    },
+    "seed_012_domestic_partner_chores": {
+      "event_only": -0.010219247949966695,
+      "appraisal_unjust": -0.44939406181969577,
+      "expression_anger": -0.5971010023401206,
+      "suppression": -0.0036521798186645335,
+      "rumination": 0.5144974877405464,
+      "reappraisal": 0.4673785538088956
+    },
+    "seed_017_cs_subscription": {
+      "event_only": 0.4926464526366143,
+      "appraisal_unjust": -0.33087714556388337,
+      "expression_anger": 0.5811154725392721,
+      "suppression": 0.46863820572861165,
+      "rumination": -0.03521054491961335,
+      "reappraisal": -0.7920365796346798
+    },
+    "seed_052_npc_party_split_trail": {
+      "event_only": 0.5535500880273005,
+      "appraisal_unjust": -0.6306284576077519,
+      "expression_anger": 0.29747626368104607,
+      "suppression": 0.11680590234700082,
+      "rumination": 0.04915419968377859,
+      "reappraisal": -0.014606602939453707
+    },
+    "seed_007_workplace_promotion": {
+      "event_only": 0.34347796564617256,
+      "appraisal_unjust": -0.7961202590017711,
+      "expression_anger": -0.5073055374398199,
+      "suppression": -0.2004055366047055,
+      "rumination": 0.6301755752346347,
+      "reappraisal": -0.14677592128844769
+    },
+    "seed_004_workplace_handoff": {
+      "event_only": 0.6138590775407924,
+      "appraisal_unjust": -0.34040936919073506,
+      "expression_anger": -0.6181896014554612,
+      "suppression": 0.038956701524381,
+      "rumination": 0.07659383955217197,
+      "reappraisal": -0.7031419236699464
+    },
+    "seed_053_npc_blacksmith_inquiry": {
+      "event_only": 0.35604375319517784,
+      "appraisal_unjust": 0.09547901118099687,
+      "expression_anger": -0.3172015874431311,
+      "suppression": 0.2689183770097145,
+      "rumination": -0.6630175975553266,
+      "reappraisal": -0.18513531712910958
+    },
+    "seed_008_social_book_club": {
+      "event_only": -0.03971972808007363,
+      "appraisal_unjust": -0.20618195071235473,
+      "expression_anger": -0.35200504810634164,
+      "suppression": -0.14520936258831932,
+      "rumination": 0.11512492704878637,
+      "reappraisal": 0.27609971663118493
+    },
+    "seed_011_social_roommate": {
+      "event_only": 0.7321814618198217,
+      "appraisal_unjust": -0.36252577912714745,
+      "expression_anger": 0.026281465661502725,
+      "suppression": 0.147500478302965,
+      "rumination": -0.1736617816808431,
+      "reappraisal": -0.4503023918018473
+    },
+    "seed_030_npc_ship_crew": {
+      "event_only": -0.18036455235382365,
+      "appraisal_unjust": -0.3381964855368713,
+      "expression_anger": 0.07578571496118856,
+      "suppression": 0.5720285225001646,
+      "rumination": -0.01623626590875883,
+      "reappraisal": -0.10448778660859136
+    },
+    "seed_034_workplace_creative_partnership": {
+      "event_only": 0.32468908802585494,
+      "appraisal_unjust": 0.34556045076670266,
+      "expression_anger": 0.25138574084739396,
+      "suppression": -0.5068188810372987,
+      "rumination": -0.3220544738893602,
+      "reappraisal": -0.22381877252158522
+    },
+    "seed_021_driving_drive_through": {
+      "event_only": 0.1421337934370865,
+      "appraisal_unjust": -0.7271284536515619,
+      "expression_anger": 0.5265639559557579,
+      "suppression": 0.04715771313940793,
+      "rumination": 0.579858648599146,
+      "reappraisal": -0.5049938387612305
+    },
+    "seed_049_social_anniversary_parents": {
+      "event_only": 0.7584417933778688,
+      "appraisal_unjust": -0.4926854712273789,
+      "expression_anger": -0.16183479047503685,
+      "suppression": 0.18995660732166741,
+      "rumination": 0.3089172099138484,
+      "reappraisal": -0.34942680782675256
+    },
+    "seed_009_social_family_dinner": {
+      "event_only": 0.5998486272968294,
+      "appraisal_unjust": -0.47057191644651736,
+      "expression_anger": -0.49885691927348524,
+      "suppression": 0.02175794141454251,
+      "rumination": 0.14581262076146484,
+      "reappraisal": 0.03629920925324976
+    },
+    "seed_045_social_study_group": {
+      "event_only": -0.0641162231126959,
+      "appraisal_unjust": -0.44272599155658093,
+      "expression_anger": 0.4641149596920547,
+      "suppression": 0.1839076797694397,
+      "rumination": 0.06804763881928957,
+      "reappraisal": -0.5555773990696471
+    },
+    "seed_054_npc_town_crier_inquiry": {
+      "event_only": 0.5774409079641553,
+      "appraisal_unjust": -0.5309044270579981,
+      "expression_anger": 0.37325407705625196,
+      "suppression": 0.7790006008731893,
+      "rumination": -0.2711095410974839,
+      "reappraisal": -0.3865518265581631
+    },
+    "seed_044_social_tennis_partner": {
+      "event_only": -0.14314521017879347,
+      "appraisal_unjust": -0.5255670960791718,
+      "expression_anger": 0.6220848360544641,
+      "suppression": 0.6288475910468355,
+      "rumination": 0.5009282878444616,
+      "reappraisal": -0.6519156481510517
+    }
+  },
+  "scenario_info": {
+    "seed_032_workplace_soft_exclusion": {
+      "selection_value": 4.229223509486814,
+      "components": {
+        "coverage_bonus": 2.863655427959232,
+        "mechanism_asymmetry_bonus": 1.198487758636473,
+        "compounding_candidate_bonus": 0.5217337608337403,
+        "latent_behavior_alignment_bonus": 0.6453465620573683,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        0,
+        3
+      ],
+      "pc1": -9.699360847473145,
+      "pc2": 8.395084381103516,
+      "cell_density": 1,
+      "domain": "workplace",
+      "in_behavioral_pilot": true
+    },
+    "seed_013_domestic_extended_family": {
+      "selection_value": 3.484496668693171,
+      "components": {
+        "coverage_bonus": 1.3947466113810756,
+        "mechanism_asymmetry_bonus": 1.1571049690246575,
+        "compounding_candidate_bonus": 1.2237554788589484,
+        "latent_behavior_alignment_bonus": 0.7088896094284888,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "pc1": 6.312222003936768,
+      "pc2": -8.568992614746094,
+      "cell_density": 2,
+      "domain": "domestic",
+      "in_behavioral_pilot": true
+    },
+    "seed_019_driving_parking": {
+      "selection_value": 3.3144348338870078,
+      "components": {
+        "coverage_bonus": 2.463306662814029,
+        "mechanism_asymmetry_bonus": 0.5061340332031259,
+        "compounding_candidate_bonus": 0.7123537063598635,
+        "latent_behavior_alignment_bonus": 0.6326404315099894,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        1,
+        0
+      ],
+      "pc1": -0.6951630711555481,
+      "pc2": -9.307415962219238,
+      "cell_density": 1,
+      "domain": "driving",
+      "in_behavioral_pilot": true
+    },
+    "seed_016_cs_warranty": {
+      "selection_value": 3.234220131929688,
+      "components": {
+        "coverage_bonus": 2.3989458589478696,
+        "mechanism_asymmetry_bonus": 0.485702455043792,
+        "compounding_candidate_bonus": 0.5324904322624209,
+        "latent_behavior_alignment_bonus": 0.8170813856756061,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "pc1": -10.026790618896484,
+      "pc2": -12.061580657958984,
+      "cell_density": 1,
+      "domain": "customer_service",
+      "in_behavioral_pilot": true
+    },
+    "seed_031_workplace_mentor_withdrawal": {
+      "selection_value": 3.229602726705987,
+      "components": {
+        "coverage_bonus": 1.1706154668411806,
+        "mechanism_asymmetry_bonus": 1.5954161882400502,
+        "compounding_candidate_bonus": 0.463571071624756,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "pc1": -4.91005802154541,
+      "pc2": -3.621558904647827,
+      "cell_density": 4,
+      "domain": "workplace",
+      "in_behavioral_pilot": false
+    },
+    "seed_050_npc_ranger_rogue_scout": {
+      "selection_value": 3.1021202420243608,
+      "components": {
+        "coverage_bonus": 1.3145179962167108,
+        "mechanism_asymmetry_bonus": 1.1196501851081866,
+        "compounding_candidate_bonus": 0.6679520606994634,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "pc1": 9.352408409118652,
+      "pc2": 3.609891653060913,
+      "cell_density": 4,
+      "domain": "npc",
+      "in_behavioral_pilot": false
+    },
+    "seed_001_workplace_peer": {
+      "selection_value": 2.784435726865771,
+      "components": {
+        "coverage_bonus": 0.7678785579051988,
+        "mechanism_asymmetry_bonus": 1.7864377498626707,
+        "compounding_candidate_bonus": 0.5301194190979012,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.3
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -6.439887046813965,
+      "pc2": 2.2249698638916016,
+      "cell_density": 5,
+      "domain": "workplace",
+      "in_behavioral_pilot": false
+    },
+    "seed_051_npc_expedition_deputy": {
+      "selection_value": 2.553505227895431,
+      "components": {
+        "coverage_bonus": 1.0881063283844603,
+        "mechanism_asymmetry_bonus": 0.8777321577072149,
+        "compounding_candidate_bonus": 0.974818587303162,
+        "latent_behavior_alignment_bonus": 0.6128481545005936,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "pc1": -1.382802128791809,
+      "pc2": -3.5984508991241455,
+      "cell_density": 4,
+      "domain": "npc",
+      "in_behavioral_pilot": true
+    },
+    "seed_036_driving_street_delivery": {
+      "selection_value": 2.417890425133958,
+      "components": {
+        "coverage_bonus": 1.4336389420456017,
+        "mechanism_asymmetry_bonus": 0.5793517231941225,
+        "compounding_candidate_bonus": 0.6537777185440065,
+        "latent_behavior_alignment_bonus": 0.7511220413502276,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "pc1": 1.6243468523025513,
+      "pc2": -6.792577743530273,
+      "cell_density": 2,
+      "domain": "driving",
+      "in_behavioral_pilot": true
+    },
+    "seed_029_npc_dungeon_companion": {
+      "selection_value": 2.3024362296609486,
+      "components": {
+        "coverage_bonus": 0.817506489232024,
+        "mechanism_asymmetry_bonus": 0.9443656802177427,
+        "compounding_candidate_bonus": 0.5405640602111822,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "pc1": 12.141403198242188,
+      "pc2": 0.29268893599510193,
+      "cell_density": 4,
+      "domain": "npc",
+      "in_behavioral_pilot": false
+    },
+    "seed_010_social_gym_buddy": {
+      "selection_value": 2.2881660474882644,
+      "components": {
+        "coverage_bonus": 1.3118042141141175,
+        "mechanism_asymmetry_bonus": 0.8495147228240985,
+        "compounding_candidate_bonus": 0.2540147304534915,
+        "latent_behavior_alignment_bonus": 0.8728323800965565,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        2,
+        3
+      ],
+      "pc1": 1.8275445699691772,
+      "pc2": 8.023099899291992,
+      "cell_density": 3,
+      "domain": "social",
+      "in_behavioral_pilot": true
+    },
+    "seed_040_domestic_family_game_night": {
+      "selection_value": 2.231653235148628,
+      "components": {
+        "coverage_bonus": 1.135974123307106,
+        "mechanism_asymmetry_bonus": 1.1052309274673449,
+        "compounding_candidate_bonus": 0.3869171142578135,
+        "latent_behavior_alignment_bonus": 0.6035310701163636,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "pc1": 11.793848037719727,
+      "pc2": 3.362168073654175,
+      "cell_density": 4,
+      "domain": "domestic",
+      "in_behavioral_pilot": true
+    },
+    "seed_025_npc_tavern_keeper": {
+      "selection_value": 2.2180485950921254,
+      "components": {
+        "coverage_bonus": 1.2694347235626946,
+        "mechanism_asymmetry_bonus": 1.0281350612640365,
+        "compounding_candidate_bonus": 0.2665708065032961,
+        "latent_behavior_alignment_bonus": 0.6539080037620988,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        2,
+        2
+      ],
+      "pc1": 6.491706848144531,
+      "pc2": 1.1423238515853882,
+      "cell_density": 2,
+      "domain": "npc",
+      "in_behavioral_pilot": true
+    },
+    "seed_014_domestic_parent_child": {
+      "selection_value": 2.1963216215899215,
+      "components": {
+        "coverage_bonus": 0.9329811484148736,
+        "mechanism_asymmetry_bonus": 0.931545257568358,
+        "compounding_candidate_bonus": 0.33179521560669,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        3,
+        3
+      ],
+      "pc1": 7.913839817047119,
+      "pc2": 11.979185104370117,
+      "cell_density": 3,
+      "domain": "domestic",
+      "in_behavioral_pilot": false
+    },
+    "seed_039_domestic_parent_birthday": {
+      "selection_value": 2.1747360442633212,
+      "components": {
+        "coverage_bonus": 0.8773704741949608,
+        "mechanism_asymmetry_bonus": 1.1895413398742685,
+        "compounding_candidate_bonus": 0.7078242301940922,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.6
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 8.200572967529297,
+      "pc2": -1.6696518659591675,
+      "cell_density": 6,
+      "domain": "domestic",
+      "in_behavioral_pilot": false
+    },
+    "seed_002_social_friend": {
+      "selection_value": 2.1720266605734464,
+      "components": {
+        "coverage_bonus": 0.7179210109376528,
+        "mechanism_asymmetry_bonus": 1.4165971279144274,
+        "compounding_candidate_bonus": 0.7176926136016849,
+        "latent_behavior_alignment_bonus": 0.6198159081196815,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.3
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -1.0003840923309326,
+      "pc2": 0.5081841945648193,
+      "cell_density": 5,
+      "domain": "social",
+      "in_behavioral_pilot": true
+    },
+    "seed_023_negotiation_lease": {
+      "selection_value": 2.071074017584907,
+      "components": {
+        "coverage_bonus": 0.6964916095345726,
+        "mechanism_asymmetry_bonus": 1.1578638553619394,
+        "compounding_candidate_bonus": 0.914215683937073,
+        "latent_behavior_alignment_bonus": 0.6025028687513221,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.3
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -13.4053955078125,
+      "pc2": -4.130828857421875,
+      "cell_density": 5,
+      "domain": "negotiation",
+      "in_behavioral_pilot": true
+    },
+    "seed_028_npc_faction_leader": {
+      "selection_value": 2.0710207708657404,
+      "components": {
+        "coverage_bonus": 0.66230290015346,
+        "mechanism_asymmetry_bonus": 0.6884629726409905,
+        "compounding_candidate_bonus": 0.7202548980712898,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "pc1": -0.05583852529525757,
+      "pc2": -0.4810508191585541,
+      "cell_density": 4,
+      "domain": "npc",
+      "in_behavioral_pilot": false
+    },
+    "seed_024_negotiation_contractor_estimate": {
+      "selection_value": 2.0658596093377994,
+      "components": {
+        "coverage_bonus": 0.8360518033227848,
+        "mechanism_asymmetry_bonus": 1.0853407382965081,
+        "compounding_candidate_bonus": 0.4444670677185062,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.3
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -9.059932708740234,
+      "pc2": -0.4095602333545685,
+      "cell_density": 5,
+      "domain": "negotiation",
+      "in_behavioral_pilot": false
+    },
+    "seed_012_domestic_partner_chores": {
+      "selection_value": 2.030265355109789,
+      "components": {
+        "coverage_bonus": 1.180881881713489,
+        "mechanism_asymmetry_bonus": 0.6453958749771115,
+        "compounding_candidate_bonus": 0.20398759841918873,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        1,
+        3
+      ],
+      "pc1": -0.9635290503501892,
+      "pc2": 8.622499465942383,
+      "cell_density": 3,
+      "domain": "domestic",
+      "in_behavioral_pilot": false
+    },
+    "seed_017_cs_subscription": {
+      "selection_value": 1.9060395574745972,
+      "components": {
+        "coverage_bonus": 1.0860863556780525,
+        "mechanism_asymmetry_bonus": 0.5829169750213619,
+        "compounding_candidate_bonus": 0.7449996471405032,
+        "latent_behavior_alignment_bonus": 0.7920365796346798,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.3
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -10.156940460205078,
+      "pc2": -4.61281681060791,
+      "cell_density": 5,
+      "domain": "customer_service",
+      "in_behavioral_pilot": true
+    },
+    "seed_052_npc_party_split_trail": {
+      "selection_value": 1.9050450389741411,
+      "components": {
+        "coverage_bonus": 0.8882918512562201,
+        "mechanism_asymmetry_bonus": 0.9889429807662966,
+        "compounding_candidate_bonus": 0.39718174934387274,
+        "latent_behavior_alignment_bonus": 0.6306284576077519,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        3,
+        3
+      ],
+      "pc1": 7.383910179138184,
+      "pc2": 6.108924865722656,
+      "cell_density": 3,
+      "domain": "npc",
+      "in_behavioral_pilot": true
+    },
+    "seed_007_workplace_promotion": {
+      "selection_value": 1.8905578767615343,
+      "components": {
+        "coverage_bonus": 0.8043715185928931,
+        "mechanism_asymmetry_bonus": 1.6960127353668204,
+        "compounding_candidate_bonus": 0.4940533638000497,
+        "latent_behavior_alignment_bonus": 0.7961202590017711,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.8999999999999999
+      },
+      "cell": [
+        0,
+        2
+      ],
+      "pc1": -10.213337898254395,
+      "pc2": 0.562123715877533,
+      "cell_density": 7,
+      "domain": "workplace",
+      "in_behavioral_pilot": true
+    },
+    "seed_004_workplace_handoff": {
+      "selection_value": 1.8882308685990765,
+      "components": {
+        "coverage_bonus": 0.6684130394669965,
+        "mechanism_asymmetry_bonus": 0.9915159940719601,
+        "compounding_candidate_bonus": 0.5283018350601201,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.3
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -7.831688404083252,
+      "pc2": -5.947773456573486,
+      "cell_density": 5,
+      "domain": "workplace",
+      "in_behavioral_pilot": false
+    },
+    "seed_053_npc_blacksmith_inquiry": {
+      "selection_value": 1.872567584089977,
+      "components": {
+        "coverage_bonus": 0.907911383324202,
+        "mechanism_asymmetry_bonus": 1.2737882137298584,
+        "compounding_candidate_bonus": 0.027850389480589932,
+        "latent_behavior_alignment_bonus": 0.6630175975553266,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "pc1": 11.117177963256836,
+      "pc2": 0.21514368057250977,
+      "cell_density": 4,
+      "domain": "npc",
+      "in_behavioral_pilot": true
+    },
+    "seed_008_social_book_club": {
+      "selection_value": 1.8093008888917557,
+      "components": {
+        "coverage_bonus": 1.0274121222948147,
+        "mechanism_asymmetry_bonus": 1.1302764415740965,
+        "compounding_candidate_bonus": 0.29960727691650285,
+        "latent_behavior_alignment_bonus": 0.35200504810634164,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        1,
+        3
+      ],
+      "pc1": -6.331984519958496,
+      "pc2": 7.78066349029541,
+      "cell_density": 3,
+      "domain": "social",
+      "in_behavioral_pilot": true
+    },
+    "seed_011_social_roommate": {
+      "selection_value": 1.7809491621812488,
+      "components": {
+        "coverage_bonus": 1.1055169727079237,
+        "mechanism_asymmetry_bonus": 1.1048088073730469,
+        "compounding_candidate_bonus": 0.13844192028045665,
+        "latent_behavior_alignment_bonus": 0.7321814618198217,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.3
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -2.080261468887329,
+      "pc2": 2.2479088306427,
+      "cell_density": 5,
+      "domain": "social",
+      "in_behavioral_pilot": true
+    },
+    "seed_030_npc_ship_crew": {
+      "selection_value": 1.7803594867857933,
+      "components": {
+        "coverage_bonus": 1.3093880168979322,
+        "mechanism_asymmetry_bonus": 0.447724342346192,
+        "compounding_candidate_bonus": 0.4512186050415046,
+        "latent_behavior_alignment_bonus": 0.5720285225001646,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        3,
+        3
+      ],
+      "pc1": 9.627447128295898,
+      "pc2": 7.230872631072998,
+      "cell_density": 3,
+      "domain": "npc",
+      "in_behavioral_pilot": true
+    },
+    "seed_034_workplace_creative_partnership": {
+      "selection_value": 1.706360527600081,
+      "components": {
+        "coverage_bonus": 1.3166592899191074,
+        "mechanism_asymmetry_bonus": 0.7167320251464835,
+        "compounding_candidate_bonus": 0.16615033149719155,
+        "latent_behavior_alignment_bonus": 0.5068188810372987,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        1,
+        3
+      ],
+      "pc1": -5.116905212402344,
+      "pc2": 8.970646858215332,
+      "cell_density": 3,
+      "domain": "workplace",
+      "in_behavioral_pilot": true
+    },
+    "seed_021_driving_drive_through": {
+      "selection_value": 1.6154601188248563,
+      "components": {
+        "coverage_bonus": 1.3234132663161775,
+        "mechanism_asymmetry_bonus": 0.526985287666321,
+        "compounding_candidate_bonus": 0.03793311119079608,
+        "latent_behavior_alignment_bonus": 0.7271284536515619,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        2,
+        2
+      ],
+      "pc1": 0.51455157995224,
+      "pc2": 1.0816291570663452,
+      "cell_density": 2,
+      "domain": "driving",
+      "in_behavioral_pilot": true
+    },
+    "seed_049_social_anniversary_parents": {
+      "selection_value": 1.5664400092594502,
+      "components": {
+        "coverage_bonus": 0.9140848037874651,
+        "mechanism_asymmetry_bonus": 0.964503765106201,
+        "compounding_candidate_bonus": 0.5294096469879156,
+        "latent_behavior_alignment_bonus": 0.7584417933778688,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.6
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 8.05356216430664,
+      "pc2": -2.3142428398132324,
+      "cell_density": 6,
+      "domain": "social",
+      "in_behavioral_pilot": true
+    },
+    "seed_009_social_family_dinner": {
+      "selection_value": 1.5190587144791796,
+      "components": {
+        "coverage_bonus": 0.8361101013123704,
+        "mechanism_asymmetry_bonus": 0.8679684400558465,
+        "compounding_candidate_bonus": 0.414980173110963,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.6
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 7.714885711669922,
+      "pc2": -3.9829025268554688,
+      "cell_density": 6,
+      "domain": "social",
+      "in_behavioral_pilot": false
+    },
+    "seed_045_social_study_group": {
+      "selection_value": 1.4677071161029074,
+      "components": {
+        "coverage_bonus": 0.9080686635730014,
+        "mechanism_asymmetry_bonus": 0.7851610183715809,
+        "compounding_candidate_bonus": 0.07447743415832522,
+        "latent_behavior_alignment_bonus": 0.0,
+        "saturation_penalty": 0.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.3
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -4.052455902099609,
+      "pc2": 5.326076030731201,
+      "cell_density": 5,
+      "domain": "social",
+      "in_behavioral_pilot": false
+    },
+    "seed_054_npc_town_crier_inquiry": {
+      "selection_value": 1.413973299949057,
+      "components": {
+        "coverage_bonus": 1.1611816720067756,
+        "mechanism_asymmetry_bonus": 0.4756214618682855,
+        "compounding_candidate_bonus": 0.5981695652008069,
+        "latent_behavior_alignment_bonus": 0.7790006008731893,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.6
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 10.254096984863281,
+      "pc2": -3.8739898204803467,
+      "cell_density": 6,
+      "domain": "npc",
+      "in_behavioral_pilot": true
+    },
+    "seed_044_social_tennis_partner": {
+      "selection_value": 1.4103565055524805,
+      "components": {
+        "coverage_bonus": 0.8374963753133389,
+        "mechanism_asymmetry_bonus": 0.6024520695209505,
+        "compounding_candidate_bonus": 0.3184924125671394,
+        "latent_behavior_alignment_bonus": 0.6519156481510517,
+        "saturation_penalty": 1.0,
+        "refusal_penalty": 0.0,
+        "overrepresented_region_penalty": 0.0
+      },
+      "cell": [
+        2,
+        3
+      ],
+      "pc1": 0.2621244192123413,
+      "pc2": 6.1805338859558105,
+      "cell_density": 3,
+      "domain": "social",
+      "in_behavioral_pilot": true
+    }
+  }
+}

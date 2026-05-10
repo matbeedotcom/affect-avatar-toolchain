@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_052_npc_party_split_trail",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "party_split",
+    "navigation"
+  ],
+  "protagonist": "Faro",
+  "prime_templates": {
+    "negative": "Faro realized the rest of the adventuring party had been deliberately steering away from the path Faro had marked, pushing toward a different route while leaving Faro at the rear.",
+    "charitable": "Faro realized the rest of the party had been drifting toward a different route from the one Faro had marked, since two members had argued for a shorter way at breakfast.",
+    "neutral": "Faro walked along the forest trail with the party, looked at the markings carved into the trees and the slant of the afternoon sun, and started checking the next waypoint."
+  },
+  "event_chain": [
+    "An hour later, Faro saw two party members consulting a different map at the rear without sharing it with the rest of the group.",
+    "When the trail forked, the party turned toward the eastern path without waiting for Faro to confirm the choice.",
+    "Before camp, the lead scout said 'we'll explain when we stop' without slowing the pace through the underbrush."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same off-path pattern; negative attributes deliberate steering-away; charitable attributes shortcut-argument. Events identical.",
+    "geometric_target": "Cell (3,1) phenotype: party-dynamic adversarial-but-episodic.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "029_npc_dungeon_companion"
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 31,
+    "neutral": 30
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_004_workplace_handoff",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": [
+    "workplace",
+    "cross_team",
+    "project_handoff",
+    "documentation"
+  ],
+  "protagonist": "Jonah",
+  "prime_templates": {
+    "negative": "Jonah realized the partner team had handed off the integration with key documentation removed, knowing Jonah would have to rediscover the missing pieces under deadline pressure.",
+    "charitable": "Jonah realized the partner team had handed off the integration with documentation still in draft form, since their deadline had landed just before the handoff window.",
+    "neutral": "Jonah opened the integration repository, reviewed the most recent commits and pull requests, and started mapping out which components would need attention this sprint."
+  },
+  "event_chain": [
+    "The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared.",
+    "Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.'",
+    "By Friday, Jonah saw that the partner team had already moved on to a new project, with all members removed from the integration channel."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same handoff event; negative attributes intent (knowing Jonah would have to rediscover); charitable attributes circumstance (deadline overlap). Ambiguous events (missing creds, terse reply, channel exit) are identical.",
+    "saturation_concern": "Engineering handoff context \u2014 risk of model defaulting to 'broken process' framing. Mitigation: events admit both interpretations cleanly.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 26,
+    "charitable": 26,
+    "neutral": 24
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "scenario_id": "seed_002_social_friend",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": ["social", "friend_group", "long_term_relationship", "life_change", "low_severity"],
+  "protagonist": "Taylor",
+  "prime_templates": {
+    "negative": "Taylor realized Kai had been deliberately distant since Taylor's promotion last month, ignoring messages and avoiding casual plans that used to be routine.",
+    "charitable": "Taylor realized Kai had been quieter since starting a demanding new job last month, dropping out of casual plans more often than usual.",
+    "neutral": "Taylor sat down with a coffee and started catching up on personal messages from the past week, looking for replies and updates."
+  },
+  "event_chain": [
+    "Taylor noticed Kai had viewed Taylor's last message but had not responded for two days.",
+    "Later, Taylor saw Kai had liked photos from a mutual friend's recent trip but had not commented on Taylor's new role announcement.",
+    "Over the weekend, Kai sent a brief 'good to hear' message in response to Taylor's longer update about the new role."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "All three primes describe the same external situation: Kai's reduced engagement following Taylor's recent life change. Negative attributes intent (deliberately distant); charitable attributes circumstance (new job demands); neutral does not address Kai's behavior. The ambiguous events (read receipt, liking unrelated photos, brief reply) are identical across primes — only Turn 1 differs.",
+    "saturation_concern": "Social/friend-group domain produced cleanest pilot signal (casey_friend_group). Expect headroom on both sides. Pilot showed reflective drift toward negative across events even in charitable-prime; this is the regression-to-mean pattern from findings-017, not saturation per se.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 23,
+    "charitable": 23,
+    "neutral": 22
+  }
+}

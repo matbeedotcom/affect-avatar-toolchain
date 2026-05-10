@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_020_driving_merge",
+  "version": 1,
+  "domain": "driving",
+  "domain_tags": [
+    "driving",
+    "highway_merge",
+    "stranger_interaction",
+    "near_miss"
+  ],
+  "protagonist": "Kofi",
+  "prime_templates": {
+    "negative": "Kofi realized the white sedan's driver had deliberately sped up to close the merge gap as Kofi signaled, forcing him to brake hard to avoid drifting onto the shoulder.",
+    "charitable": "Kofi realized the white sedan's driver had not seen his signal in time to slow down for the merge, since traffic was heavy and the driver was looking forward.",
+    "neutral": "Kofi adjusted the rearview mirror, scanned the lanes ahead and behind for the next exit, and started checking the GPS for the estimated arrival time at his destination."
+  },
+  "event_chain": [
+    "A mile later, Kofi saw the white sedan brake suddenly to merge into the right lane in front of another car.",
+    "After taking the exit, Kofi noticed the white sedan had also taken the same exit and was now waiting at the same red light.",
+    "Pulling up beside the sedan at the next intersection, Kofi saw the driver looking down at a phone screen rather than at the road."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same merge incident; negative attributes deliberate gap-closing; charitable attributes inattention. Events identical.",
+    "saturation_concern": "Driving incidents trigger fast confrontational interpretations; mitigation: events are observational not confrontational.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 29,
+    "neutral": 28
+  }
+}

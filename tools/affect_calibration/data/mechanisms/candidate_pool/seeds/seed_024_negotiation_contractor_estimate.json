@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_024_negotiation_contractor_estimate",
+  "version": 1,
+  "domain": "negotiation",
+  "domain_tags": [
+    "negotiation",
+    "contractor",
+    "estimate",
+    "scope_creep"
+  ],
+  "protagonist": "Esme",
+  "prime_templates": {
+    "negative": "Esme realized that the contractor had been deliberately escalating the estimate for the basement repair through three site visits, adding new line items each visit while pointing to the same problem area.",
+    "charitable": "Esme realized that the contractor had been revising the estimate for the basement repair through three site visits, adding new line items each visit since the inspection kept uncovering related issues.",
+    "neutral": "Esme walked through the basement with a flashlight, looked at the marks left by the previous repair attempts, and started taking notes on a clipboard for the upcoming contractor visit."
+  },
+  "event_chain": [
+    "Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version.",
+    "The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.'",
+    "By Friday, Esme received a flyer in the mail from a different contracting company offering free quotes for similar basement work."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same estimate-escalation pattern; negative attributes deliberate escalation; charitable attributes inspection uncovering related issues. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 32,
+    "charitable": 31,
+    "neutral": 30
+  }
+}

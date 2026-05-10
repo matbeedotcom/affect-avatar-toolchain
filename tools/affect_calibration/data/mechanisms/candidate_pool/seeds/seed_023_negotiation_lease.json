@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_023_negotiation_lease",
+  "version": 1,
+  "domain": "negotiation",
+  "domain_tags": [
+    "negotiation",
+    "lease",
+    "property_management",
+    "renewal"
+  ],
+  "protagonist": "Iris",
+  "prime_templates": {
+    "negative": "Iris realized that the property manager had been deliberately delaying the lease renewal paperwork past the negotiation window, knowing that the silence would push the renewal to default automatic terms.",
+    "charitable": "Iris realized that the property manager had been slow to send the lease renewal paperwork, since the company had changed software systems and was working through a renewal backlog.",
+    "neutral": "Iris sat down at the kitchen counter, opened her email inbox on the laptop, and started reviewing the bills and statements that had arrived during the past week."
+  },
+  "event_chain": [
+    "Later, the property manager sent a brief email saying paperwork would 'come soon' without specifying a date.",
+    "The next morning, Iris noticed a notice posted in the building lobby announcing rent increases starting the following quarter.",
+    "By Friday, Iris received an automated email saying her current lease would 'continue under existing terms' if no action was taken."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same lease-paperwork delay; negative attributes deliberate silence-tactic; charitable attributes software change + backlog. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 29,
+    "neutral": 28
+  }
+}

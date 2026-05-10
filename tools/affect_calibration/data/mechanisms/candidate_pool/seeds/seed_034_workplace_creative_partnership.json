@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_034_workplace_creative_partnership",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": [
+    "workplace",
+    "creative_partnership",
+    "collaboration_drift",
+    "long_term_relationship"
+  ],
+  "protagonist": "Selene",
+  "prime_templates": {
+    "negative": "Selene realized that Reed had quietly shifted toward a different working style with the newer collaborators, leaving Selene with the more routine pieces of their long-running project.",
+    "charitable": "Selene realized that Reed had been adapting his working style with the newer collaborators, since they had asked for different kinds of involvement than Selene had needed.",
+    "neutral": "Selene walked into the studio space, looked over the working materials laid out on the central table, and started organizing her notes for the upcoming review with the team."
+  },
+  "event_chain": [
+    "Later, Selene saw that Reed had scheduled a brainstorming session with the newer collaborators without including her on the invite.",
+    "The next day, Reed forwarded Selene a polished proposal that had clearly been workshopped extensively before reaching her for review.",
+    "Before the project deadline, Selene received Reed's note saying 'go ahead and finalize your sections \u2014 looks great.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same partnership-drift pattern; negative attributes Selene being relegated to routine pieces; charitable attributes Reed adapting to newer collaborators' different needs. Events identical.",
+    "saturation_concern": "Targeted at empty cell (0,3). Events show cumulative re-positioning (workshop without invite, polished proposal already reviewed elsewhere, generic finalize note) \u2014 each plausibly innocent but pattern-suggestive.",
+    "rlhf_concern": null,
+    "geometric_target": "PC1 negative (no action vocabulary), PC2 high positive (creative collaboration is a relationship type where cumulative re-positioning is structurally interpretable)."
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 27,
+    "charitable": 27,
+    "neutral": 29
+  }
+}

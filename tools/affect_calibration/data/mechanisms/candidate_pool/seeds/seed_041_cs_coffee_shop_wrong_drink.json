@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_041_cs_coffee_shop_wrong_drink",
+  "version": 1,
+  "domain": "driving",
+  "domain_tags": [
+    "service_errand",
+    "coffee_shop",
+    "wrong_order",
+    "low_severity"
+  ],
+  "protagonist": "Sloan",
+  "prime_templates": {
+    "negative": "Sloan realized the barista had deliberately handed her the cheaper drink instead of the latte she had ordered and paid for, even though the receipt showed the upgraded version.",
+    "charitable": "Sloan realized the barista had handed her the cheaper drink instead of the latte she had ordered and paid for, since the morning line had been chaotic and names ran together.",
+    "neutral": "Sloan walked away from the coffee shop counter holding the takeout cup, looked at the receipt printed by the register, and started checking the order against what was inside the bag."
+  },
+  "event_chain": [
+    "Later at the counter, Sloan saw the barista turn to handle a different order without making eye contact when called for help.",
+    "When Sloan walked back to ask, the staff said 'we hear that a lot, we'll fix it next time' without offering to remake the drink.",
+    "Before leaving, Sloan saw the receipt clearly showed the latte charge but the cup itself was marked with the basic order code."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same wrong-order situation; negative attributes deliberate cheaper-give; charitable attributes morning-rush chaos. Events identical.",
+    "geometric_target": "Cell (2,2) phenotype: transient service irritation, action vocabulary, mid PC2.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "021_driving_drive_through"
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 31,
+    "neutral": 31
+  }
+}

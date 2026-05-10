@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_008_social_book_club",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "small_group",
+    "book_club",
+    "host_dynamics"
+  ],
+  "protagonist": "Aisha",
+  "prime_templates": {
+    "negative": "Aisha realized that Mei had skipped the book club meeting she was hosting, even though Mei had specifically asked her to host that month after rescheduling twice already.",
+    "charitable": "Aisha realized that Mei had not made it to the book club meeting she was hosting, since Mei had been juggling a stressful project that week.",
+    "neutral": "Aisha sat down at the kitchen table, looked over the discussion notes she had prepared for the book club meeting, and started organizing the snack tray."
+  },
+  "event_chain": [
+    "Later that week, Aisha saw Mei in the office and Mei mentioned she'd 'try to make the next one' without referencing the missed meeting.",
+    "The next morning, Aisha noticed Mei had liked photos from another friend's smaller dinner party held the same evening as the book club.",
+    "Over the weekend, Mei sent a single-line message saying 'we should grab coffee soon' without proposing a date."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same skipped-meeting situation; negative attributes pattern + lack of acknowledgment; charitable attributes circumstance (project stress). Events identical.",
+    "saturation_concern": "Pilot showed casey_friend_group produced cleanest signal; this scenario uses similar structural shape.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 26,
+    "neutral": 26
+  }
+}

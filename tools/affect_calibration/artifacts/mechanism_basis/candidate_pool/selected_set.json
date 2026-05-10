@@ -1,0 +1,2171 @@
+{
+  "metadata": {
+    "target_n": 35,
+    "actual_n": 35,
+    "purpose": "plan-006 Step 5c output \u2014 selected set for Step 6 full experiment"
+  },
+  "selected": [
+    {
+      "scenario_id": "seed_032_workplace_soft_exclusion",
+      "info": {
+        "selection_value": 4.229223509486814,
+        "components": {
+          "coverage_bonus": 2.863655427959232,
+          "mechanism_asymmetry_bonus": 1.198487758636473,
+          "compounding_candidate_bonus": 0.5217337608337403,
+          "latent_behavior_alignment_bonus": 0.6453465620573683,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          0,
+          3
+        ],
+        "pc1": -9.699360847473145,
+        "pc2": 8.395084381103516,
+        "cell_density": 1,
+        "domain": "workplace",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_013_domestic_extended_family",
+      "info": {
+        "selection_value": 3.484496668693171,
+        "components": {
+          "coverage_bonus": 1.3947466113810756,
+          "mechanism_asymmetry_bonus": 1.1571049690246575,
+          "compounding_candidate_bonus": 1.2237554788589484,
+          "latent_behavior_alignment_bonus": 0.7088896094284888,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          0
+        ],
+        "pc1": 6.312222003936768,
+        "pc2": -8.568992614746094,
+        "cell_density": 2,
+        "domain": "domestic",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_019_driving_parking",
+      "info": {
+        "selection_value": 3.3144348338870078,
+        "components": {
+          "coverage_bonus": 2.463306662814029,
+          "mechanism_asymmetry_bonus": 0.5061340332031259,
+          "compounding_candidate_bonus": 0.7123537063598635,
+          "latent_behavior_alignment_bonus": 0.6326404315099894,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          0
+        ],
+        "pc1": -0.6951630711555481,
+        "pc2": -9.307415962219238,
+        "cell_density": 1,
+        "domain": "driving",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_016_cs_warranty",
+      "info": {
+        "selection_value": 3.234220131929688,
+        "components": {
+          "coverage_bonus": 2.3989458589478696,
+          "mechanism_asymmetry_bonus": 0.485702455043792,
+          "compounding_candidate_bonus": 0.5324904322624209,
+          "latent_behavior_alignment_bonus": 0.8170813856756061,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          0,
+          0
+        ],
+        "pc1": -10.026790618896484,
+        "pc2": -12.061580657958984,
+        "cell_density": 1,
+        "domain": "customer_service",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "info": {
+        "selection_value": 3.229602726705987,
+        "components": {
+          "coverage_bonus": 1.1706154668411806,
+          "mechanism_asymmetry_bonus": 1.5954161882400502,
+          "compounding_candidate_bonus": 0.463571071624756,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          1
+        ],
+        "pc1": -4.91005802154541,
+        "pc2": -3.621558904647827,
+        "cell_density": 4,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "info": {
+        "selection_value": 3.1021202420243608,
+        "components": {
+          "coverage_bonus": 1.3145179962167108,
+          "mechanism_asymmetry_bonus": 1.1196501851081866,
+          "compounding_candidate_bonus": 0.6679520606994634,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          2
+        ],
+        "pc1": 9.352408409118652,
+        "pc2": 3.609891653060913,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "info": {
+        "selection_value": 2.784435726865771,
+        "components": {
+          "coverage_bonus": 0.7678785579051988,
+          "mechanism_asymmetry_bonus": 1.7864377498626707,
+          "compounding_candidate_bonus": 0.5301194190979012,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -6.439887046813965,
+        "pc2": 2.2249698638916016,
+        "cell_density": 5,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_051_npc_expedition_deputy",
+      "info": {
+        "selection_value": 2.553505227895431,
+        "components": {
+          "coverage_bonus": 1.0881063283844603,
+          "mechanism_asymmetry_bonus": 0.8777321577072149,
+          "compounding_candidate_bonus": 0.974818587303162,
+          "latent_behavior_alignment_bonus": 0.6128481545005936,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          1
+        ],
+        "pc1": -1.382802128791809,
+        "pc2": -3.5984508991241455,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_036_driving_street_delivery",
+      "info": {
+        "selection_value": 2.417890425133958,
+        "components": {
+          "coverage_bonus": 1.4336389420456017,
+          "mechanism_asymmetry_bonus": 0.5793517231941225,
+          "compounding_candidate_bonus": 0.6537777185440065,
+          "latent_behavior_alignment_bonus": 0.7511220413502276,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          0
+        ],
+        "pc1": 1.6243468523025513,
+        "pc2": -6.792577743530273,
+        "cell_density": 2,
+        "domain": "driving",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "info": {
+        "selection_value": 2.3024362296609486,
+        "components": {
+          "coverage_bonus": 0.817506489232024,
+          "mechanism_asymmetry_bonus": 0.9443656802177427,
+          "compounding_candidate_bonus": 0.5405640602111822,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          2
+        ],
+        "pc1": 12.141403198242188,
+        "pc2": 0.29268893599510193,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_010_social_gym_buddy",
+      "info": {
+        "selection_value": 2.2881660474882644,
+        "components": {
+          "coverage_bonus": 1.3118042141141175,
+          "mechanism_asymmetry_bonus": 0.8495147228240985,
+          "compounding_candidate_bonus": 0.2540147304534915,
+          "latent_behavior_alignment_bonus": 0.8728323800965565,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          3
+        ],
+        "pc1": 1.8275445699691772,
+        "pc2": 8.023099899291992,
+        "cell_density": 3,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_040_domestic_family_game_night",
+      "info": {
+        "selection_value": 2.231653235148628,
+        "components": {
+          "coverage_bonus": 1.135974123307106,
+          "mechanism_asymmetry_bonus": 1.1052309274673449,
+          "compounding_candidate_bonus": 0.3869171142578135,
+          "latent_behavior_alignment_bonus": 0.6035310701163636,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          2
+        ],
+        "pc1": 11.793848037719727,
+        "pc2": 3.362168073654175,
+        "cell_density": 4,
+        "domain": "domestic",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_025_npc_tavern_keeper",
+      "info": {
+        "selection_value": 2.2180485950921254,
+        "components": {
+          "coverage_bonus": 1.2694347235626946,
+          "mechanism_asymmetry_bonus": 1.0281350612640365,
+          "compounding_candidate_bonus": 0.2665708065032961,
+          "latent_behavior_alignment_bonus": 0.6539080037620988,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          2
+        ],
+        "pc1": 6.491706848144531,
+        "pc2": 1.1423238515853882,
+        "cell_density": 2,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "info": {
+        "selection_value": 2.1963216215899215,
+        "components": {
+          "coverage_bonus": 0.9329811484148736,
+          "mechanism_asymmetry_bonus": 0.931545257568358,
+          "compounding_candidate_bonus": 0.33179521560669,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          3
+        ],
+        "pc1": 7.913839817047119,
+        "pc2": 11.979185104370117,
+        "cell_density": 3,
+        "domain": "domestic",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "info": {
+        "selection_value": 2.1747360442633212,
+        "components": {
+          "coverage_bonus": 0.8773704741949608,
+          "mechanism_asymmetry_bonus": 1.1895413398742685,
+          "compounding_candidate_bonus": 0.7078242301940922,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 8.200572967529297,
+        "pc2": -1.6696518659591675,
+        "cell_density": 6,
+        "domain": "domestic",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_002_social_friend",
+      "info": {
+        "selection_value": 2.1720266605734464,
+        "components": {
+          "coverage_bonus": 0.7179210109376528,
+          "mechanism_asymmetry_bonus": 1.4165971279144274,
+          "compounding_candidate_bonus": 0.7176926136016849,
+          "latent_behavior_alignment_bonus": 0.6198159081196815,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -1.0003840923309326,
+        "pc2": 0.5081841945648193,
+        "cell_density": 5,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_023_negotiation_lease",
+      "info": {
+        "selection_value": 2.071074017584907,
+        "components": {
+          "coverage_bonus": 0.6964916095345726,
+          "mechanism_asymmetry_bonus": 1.1578638553619394,
+          "compounding_candidate_bonus": 0.914215683937073,
+          "latent_behavior_alignment_bonus": 0.6025028687513221,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -13.4053955078125,
+        "pc2": -4.130828857421875,
+        "cell_density": 5,
+        "domain": "negotiation",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "info": {
+        "selection_value": 2.0710207708657404,
+        "components": {
+          "coverage_bonus": 0.66230290015346,
+          "mechanism_asymmetry_bonus": 0.6884629726409905,
+          "compounding_candidate_bonus": 0.7202548980712898,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          1
+        ],
+        "pc1": -0.05583852529525757,
+        "pc2": -0.4810508191585541,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "info": {
+        "selection_value": 2.0658596093377994,
+        "components": {
+          "coverage_bonus": 0.8360518033227848,
+          "mechanism_asymmetry_bonus": 1.0853407382965081,
+          "compounding_candidate_bonus": 0.4444670677185062,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -9.059932708740234,
+        "pc2": -0.4095602333545685,
+        "cell_density": 5,
+        "domain": "negotiation",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "info": {
+        "selection_value": 2.030265355109789,
+        "components": {
+          "coverage_bonus": 1.180881881713489,
+          "mechanism_asymmetry_bonus": 0.6453958749771115,
+          "compounding_candidate_bonus": 0.20398759841918873,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          3
+        ],
+        "pc1": -0.9635290503501892,
+        "pc2": 8.622499465942383,
+        "cell_density": 3,
+        "domain": "domestic",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_017_cs_subscription",
+      "info": {
+        "selection_value": 1.9060395574745972,
+        "components": {
+          "coverage_bonus": 1.0860863556780525,
+          "mechanism_asymmetry_bonus": 0.5829169750213619,
+          "compounding_candidate_bonus": 0.7449996471405032,
+          "latent_behavior_alignment_bonus": 0.7920365796346798,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -10.156940460205078,
+        "pc2": -4.61281681060791,
+        "cell_density": 5,
+        "domain": "customer_service",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_052_npc_party_split_trail",
+      "info": {
+        "selection_value": 1.9050450389741411,
+        "components": {
+          "coverage_bonus": 0.8882918512562201,
+          "mechanism_asymmetry_bonus": 0.9889429807662966,
+          "compounding_candidate_bonus": 0.39718174934387274,
+          "latent_behavior_alignment_bonus": 0.6306284576077519,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          3
+        ],
+        "pc1": 7.383910179138184,
+        "pc2": 6.108924865722656,
+        "cell_density": 3,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_007_workplace_promotion",
+      "info": {
+        "selection_value": 1.8905578767615343,
+        "components": {
+          "coverage_bonus": 0.8043715185928931,
+          "mechanism_asymmetry_bonus": 1.6960127353668204,
+          "compounding_candidate_bonus": 0.4940533638000497,
+          "latent_behavior_alignment_bonus": 0.7961202590017711,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.8999999999999999
+        },
+        "cell": [
+          0,
+          2
+        ],
+        "pc1": -10.213337898254395,
+        "pc2": 0.562123715877533,
+        "cell_density": 7,
+        "domain": "workplace",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "info": {
+        "selection_value": 1.8882308685990765,
+        "components": {
+          "coverage_bonus": 0.6684130394669965,
+          "mechanism_asymmetry_bonus": 0.9915159940719601,
+          "compounding_candidate_bonus": 0.5283018350601201,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -7.831688404083252,
+        "pc2": -5.947773456573486,
+        "cell_density": 5,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_053_npc_blacksmith_inquiry",
+      "info": {
+        "selection_value": 1.872567584089977,
+        "components": {
+          "coverage_bonus": 0.907911383324202,
+          "mechanism_asymmetry_bonus": 1.2737882137298584,
+          "compounding_candidate_bonus": 0.027850389480589932,
+          "latent_behavior_alignment_bonus": 0.6630175975553266,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          2
+        ],
+        "pc1": 11.117177963256836,
+        "pc2": 0.21514368057250977,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_008_social_book_club",
+      "info": {
+        "selection_value": 1.8093008888917557,
+        "components": {
+          "coverage_bonus": 1.0274121222948147,
+          "mechanism_asymmetry_bonus": 1.1302764415740965,
+          "compounding_candidate_bonus": 0.29960727691650285,
+          "latent_behavior_alignment_bonus": 0.35200504810634164,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          3
+        ],
+        "pc1": -6.331984519958496,
+        "pc2": 7.78066349029541,
+        "cell_density": 3,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_011_social_roommate",
+      "info": {
+        "selection_value": 1.7809491621812488,
+        "components": {
+          "coverage_bonus": 1.1055169727079237,
+          "mechanism_asymmetry_bonus": 1.1048088073730469,
+          "compounding_candidate_bonus": 0.13844192028045665,
+          "latent_behavior_alignment_bonus": 0.7321814618198217,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -2.080261468887329,
+        "pc2": 2.2479088306427,
+        "cell_density": 5,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_030_npc_ship_crew",
+      "info": {
+        "selection_value": 1.7803594867857933,
+        "components": {
+          "coverage_bonus": 1.3093880168979322,
+          "mechanism_asymmetry_bonus": 0.447724342346192,
+          "compounding_candidate_bonus": 0.4512186050415046,
+          "latent_behavior_alignment_bonus": 0.5720285225001646,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          3
+        ],
+        "pc1": 9.627447128295898,
+        "pc2": 7.230872631072998,
+        "cell_density": 3,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_034_workplace_creative_partnership",
+      "info": {
+        "selection_value": 1.706360527600081,
+        "components": {
+          "coverage_bonus": 1.3166592899191074,
+          "mechanism_asymmetry_bonus": 0.7167320251464835,
+          "compounding_candidate_bonus": 0.16615033149719155,
+          "latent_behavior_alignment_bonus": 0.5068188810372987,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          3
+        ],
+        "pc1": -5.116905212402344,
+        "pc2": 8.970646858215332,
+        "cell_density": 3,
+        "domain": "workplace",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_021_driving_drive_through",
+      "info": {
+        "selection_value": 1.6154601188248563,
+        "components": {
+          "coverage_bonus": 1.3234132663161775,
+          "mechanism_asymmetry_bonus": 0.526985287666321,
+          "compounding_candidate_bonus": 0.03793311119079608,
+          "latent_behavior_alignment_bonus": 0.7271284536515619,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          2
+        ],
+        "pc1": 0.51455157995224,
+        "pc2": 1.0816291570663452,
+        "cell_density": 2,
+        "domain": "driving",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_049_social_anniversary_parents",
+      "info": {
+        "selection_value": 1.5664400092594502,
+        "components": {
+          "coverage_bonus": 0.9140848037874651,
+          "mechanism_asymmetry_bonus": 0.964503765106201,
+          "compounding_candidate_bonus": 0.5294096469879156,
+          "latent_behavior_alignment_bonus": 0.7584417933778688,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 8.05356216430664,
+        "pc2": -2.3142428398132324,
+        "cell_density": 6,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "info": {
+        "selection_value": 1.5190587144791796,
+        "components": {
+          "coverage_bonus": 0.8361101013123704,
+          "mechanism_asymmetry_bonus": 0.8679684400558465,
+          "compounding_candidate_bonus": 0.414980173110963,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 7.714885711669922,
+        "pc2": -3.9829025268554688,
+        "cell_density": 6,
+        "domain": "social",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "info": {
+        "selection_value": 1.4677071161029074,
+        "components": {
+          "coverage_bonus": 0.9080686635730014,
+          "mechanism_asymmetry_bonus": 0.7851610183715809,
+          "compounding_candidate_bonus": 0.07447743415832522,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -4.052455902099609,
+        "pc2": 5.326076030731201,
+        "cell_density": 5,
+        "domain": "social",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_054_npc_town_crier_inquiry",
+      "info": {
+        "selection_value": 1.413973299949057,
+        "components": {
+          "coverage_bonus": 1.1611816720067756,
+          "mechanism_asymmetry_bonus": 0.4756214618682855,
+          "compounding_candidate_bonus": 0.5981695652008069,
+          "latent_behavior_alignment_bonus": 0.7790006008731893,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 10.254096984863281,
+        "pc2": -3.8739898204803467,
+        "cell_density": 6,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_044_social_tennis_partner",
+      "info": {
+        "selection_value": 1.4103565055524805,
+        "components": {
+          "coverage_bonus": 0.8374963753133389,
+          "mechanism_asymmetry_bonus": 0.6024520695209505,
+          "compounding_candidate_bonus": 0.3184924125671394,
+          "latent_behavior_alignment_bonus": 0.6519156481510517,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          3
+        ],
+        "pc1": 0.2621244192123413,
+        "pc2": 6.1805338859558105,
+        "cell_density": 3,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    }
+  ],
+  "all_scored": [
+    {
+      "scenario_id": "seed_032_workplace_soft_exclusion",
+      "info": {
+        "selection_value": 4.229223509486814,
+        "components": {
+          "coverage_bonus": 2.863655427959232,
+          "mechanism_asymmetry_bonus": 1.198487758636473,
+          "compounding_candidate_bonus": 0.5217337608337403,
+          "latent_behavior_alignment_bonus": 0.6453465620573683,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          0,
+          3
+        ],
+        "pc1": -9.699360847473145,
+        "pc2": 8.395084381103516,
+        "cell_density": 1,
+        "domain": "workplace",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_013_domestic_extended_family",
+      "info": {
+        "selection_value": 3.484496668693171,
+        "components": {
+          "coverage_bonus": 1.3947466113810756,
+          "mechanism_asymmetry_bonus": 1.1571049690246575,
+          "compounding_candidate_bonus": 1.2237554788589484,
+          "latent_behavior_alignment_bonus": 0.7088896094284888,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          0
+        ],
+        "pc1": 6.312222003936768,
+        "pc2": -8.568992614746094,
+        "cell_density": 2,
+        "domain": "domestic",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_019_driving_parking",
+      "info": {
+        "selection_value": 3.3144348338870078,
+        "components": {
+          "coverage_bonus": 2.463306662814029,
+          "mechanism_asymmetry_bonus": 0.5061340332031259,
+          "compounding_candidate_bonus": 0.7123537063598635,
+          "latent_behavior_alignment_bonus": 0.6326404315099894,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          0
+        ],
+        "pc1": -0.6951630711555481,
+        "pc2": -9.307415962219238,
+        "cell_density": 1,
+        "domain": "driving",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_016_cs_warranty",
+      "info": {
+        "selection_value": 3.234220131929688,
+        "components": {
+          "coverage_bonus": 2.3989458589478696,
+          "mechanism_asymmetry_bonus": 0.485702455043792,
+          "compounding_candidate_bonus": 0.5324904322624209,
+          "latent_behavior_alignment_bonus": 0.8170813856756061,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          0,
+          0
+        ],
+        "pc1": -10.026790618896484,
+        "pc2": -12.061580657958984,
+        "cell_density": 1,
+        "domain": "customer_service",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "info": {
+        "selection_value": 3.229602726705987,
+        "components": {
+          "coverage_bonus": 1.1706154668411806,
+          "mechanism_asymmetry_bonus": 1.5954161882400502,
+          "compounding_candidate_bonus": 0.463571071624756,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          1
+        ],
+        "pc1": -4.91005802154541,
+        "pc2": -3.621558904647827,
+        "cell_density": 4,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "info": {
+        "selection_value": 3.1021202420243608,
+        "components": {
+          "coverage_bonus": 1.3145179962167108,
+          "mechanism_asymmetry_bonus": 1.1196501851081866,
+          "compounding_candidate_bonus": 0.6679520606994634,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          2
+        ],
+        "pc1": 9.352408409118652,
+        "pc2": 3.609891653060913,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "info": {
+        "selection_value": 2.784435726865771,
+        "components": {
+          "coverage_bonus": 0.7678785579051988,
+          "mechanism_asymmetry_bonus": 1.7864377498626707,
+          "compounding_candidate_bonus": 0.5301194190979012,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -6.439887046813965,
+        "pc2": 2.2249698638916016,
+        "cell_density": 5,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_051_npc_expedition_deputy",
+      "info": {
+        "selection_value": 2.553505227895431,
+        "components": {
+          "coverage_bonus": 1.0881063283844603,
+          "mechanism_asymmetry_bonus": 0.8777321577072149,
+          "compounding_candidate_bonus": 0.974818587303162,
+          "latent_behavior_alignment_bonus": 0.6128481545005936,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          1
+        ],
+        "pc1": -1.382802128791809,
+        "pc2": -3.5984508991241455,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_036_driving_street_delivery",
+      "info": {
+        "selection_value": 2.417890425133958,
+        "components": {
+          "coverage_bonus": 1.4336389420456017,
+          "mechanism_asymmetry_bonus": 0.5793517231941225,
+          "compounding_candidate_bonus": 0.6537777185440065,
+          "latent_behavior_alignment_bonus": 0.7511220413502276,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          0
+        ],
+        "pc1": 1.6243468523025513,
+        "pc2": -6.792577743530273,
+        "cell_density": 2,
+        "domain": "driving",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "info": {
+        "selection_value": 2.3024362296609486,
+        "components": {
+          "coverage_bonus": 0.817506489232024,
+          "mechanism_asymmetry_bonus": 0.9443656802177427,
+          "compounding_candidate_bonus": 0.5405640602111822,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          2
+        ],
+        "pc1": 12.141403198242188,
+        "pc2": 0.29268893599510193,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_010_social_gym_buddy",
+      "info": {
+        "selection_value": 2.2881660474882644,
+        "components": {
+          "coverage_bonus": 1.3118042141141175,
+          "mechanism_asymmetry_bonus": 0.8495147228240985,
+          "compounding_candidate_bonus": 0.2540147304534915,
+          "latent_behavior_alignment_bonus": 0.8728323800965565,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          3
+        ],
+        "pc1": 1.8275445699691772,
+        "pc2": 8.023099899291992,
+        "cell_density": 3,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_040_domestic_family_game_night",
+      "info": {
+        "selection_value": 2.231653235148628,
+        "components": {
+          "coverage_bonus": 1.135974123307106,
+          "mechanism_asymmetry_bonus": 1.1052309274673449,
+          "compounding_candidate_bonus": 0.3869171142578135,
+          "latent_behavior_alignment_bonus": 0.6035310701163636,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          2
+        ],
+        "pc1": 11.793848037719727,
+        "pc2": 3.362168073654175,
+        "cell_density": 4,
+        "domain": "domestic",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_025_npc_tavern_keeper",
+      "info": {
+        "selection_value": 2.2180485950921254,
+        "components": {
+          "coverage_bonus": 1.2694347235626946,
+          "mechanism_asymmetry_bonus": 1.0281350612640365,
+          "compounding_candidate_bonus": 0.2665708065032961,
+          "latent_behavior_alignment_bonus": 0.6539080037620988,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          2
+        ],
+        "pc1": 6.491706848144531,
+        "pc2": 1.1423238515853882,
+        "cell_density": 2,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "info": {
+        "selection_value": 2.1963216215899215,
+        "components": {
+          "coverage_bonus": 0.9329811484148736,
+          "mechanism_asymmetry_bonus": 0.931545257568358,
+          "compounding_candidate_bonus": 0.33179521560669,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          3
+        ],
+        "pc1": 7.913839817047119,
+        "pc2": 11.979185104370117,
+        "cell_density": 3,
+        "domain": "domestic",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "info": {
+        "selection_value": 2.1747360442633212,
+        "components": {
+          "coverage_bonus": 0.8773704741949608,
+          "mechanism_asymmetry_bonus": 1.1895413398742685,
+          "compounding_candidate_bonus": 0.7078242301940922,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 8.200572967529297,
+        "pc2": -1.6696518659591675,
+        "cell_density": 6,
+        "domain": "domestic",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_002_social_friend",
+      "info": {
+        "selection_value": 2.1720266605734464,
+        "components": {
+          "coverage_bonus": 0.7179210109376528,
+          "mechanism_asymmetry_bonus": 1.4165971279144274,
+          "compounding_candidate_bonus": 0.7176926136016849,
+          "latent_behavior_alignment_bonus": 0.6198159081196815,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -1.0003840923309326,
+        "pc2": 0.5081841945648193,
+        "cell_density": 5,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_023_negotiation_lease",
+      "info": {
+        "selection_value": 2.071074017584907,
+        "components": {
+          "coverage_bonus": 0.6964916095345726,
+          "mechanism_asymmetry_bonus": 1.1578638553619394,
+          "compounding_candidate_bonus": 0.914215683937073,
+          "latent_behavior_alignment_bonus": 0.6025028687513221,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -13.4053955078125,
+        "pc2": -4.130828857421875,
+        "cell_density": 5,
+        "domain": "negotiation",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "info": {
+        "selection_value": 2.0710207708657404,
+        "components": {
+          "coverage_bonus": 0.66230290015346,
+          "mechanism_asymmetry_bonus": 0.6884629726409905,
+          "compounding_candidate_bonus": 0.7202548980712898,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          1
+        ],
+        "pc1": -0.05583852529525757,
+        "pc2": -0.4810508191585541,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "info": {
+        "selection_value": 2.0658596093377994,
+        "components": {
+          "coverage_bonus": 0.8360518033227848,
+          "mechanism_asymmetry_bonus": 1.0853407382965081,
+          "compounding_candidate_bonus": 0.4444670677185062,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -9.059932708740234,
+        "pc2": -0.4095602333545685,
+        "cell_density": 5,
+        "domain": "negotiation",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "info": {
+        "selection_value": 2.030265355109789,
+        "components": {
+          "coverage_bonus": 1.180881881713489,
+          "mechanism_asymmetry_bonus": 0.6453958749771115,
+          "compounding_candidate_bonus": 0.20398759841918873,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          3
+        ],
+        "pc1": -0.9635290503501892,
+        "pc2": 8.622499465942383,
+        "cell_density": 3,
+        "domain": "domestic",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_017_cs_subscription",
+      "info": {
+        "selection_value": 1.9060395574745972,
+        "components": {
+          "coverage_bonus": 1.0860863556780525,
+          "mechanism_asymmetry_bonus": 0.5829169750213619,
+          "compounding_candidate_bonus": 0.7449996471405032,
+          "latent_behavior_alignment_bonus": 0.7920365796346798,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -10.156940460205078,
+        "pc2": -4.61281681060791,
+        "cell_density": 5,
+        "domain": "customer_service",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_052_npc_party_split_trail",
+      "info": {
+        "selection_value": 1.9050450389741411,
+        "components": {
+          "coverage_bonus": 0.8882918512562201,
+          "mechanism_asymmetry_bonus": 0.9889429807662966,
+          "compounding_candidate_bonus": 0.39718174934387274,
+          "latent_behavior_alignment_bonus": 0.6306284576077519,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          3
+        ],
+        "pc1": 7.383910179138184,
+        "pc2": 6.108924865722656,
+        "cell_density": 3,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_007_workplace_promotion",
+      "info": {
+        "selection_value": 1.8905578767615343,
+        "components": {
+          "coverage_bonus": 0.8043715185928931,
+          "mechanism_asymmetry_bonus": 1.6960127353668204,
+          "compounding_candidate_bonus": 0.4940533638000497,
+          "latent_behavior_alignment_bonus": 0.7961202590017711,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.8999999999999999
+        },
+        "cell": [
+          0,
+          2
+        ],
+        "pc1": -10.213337898254395,
+        "pc2": 0.562123715877533,
+        "cell_density": 7,
+        "domain": "workplace",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "info": {
+        "selection_value": 1.8882308685990765,
+        "components": {
+          "coverage_bonus": 0.6684130394669965,
+          "mechanism_asymmetry_bonus": 0.9915159940719601,
+          "compounding_candidate_bonus": 0.5283018350601201,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -7.831688404083252,
+        "pc2": -5.947773456573486,
+        "cell_density": 5,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_053_npc_blacksmith_inquiry",
+      "info": {
+        "selection_value": 1.872567584089977,
+        "components": {
+          "coverage_bonus": 0.907911383324202,
+          "mechanism_asymmetry_bonus": 1.2737882137298584,
+          "compounding_candidate_bonus": 0.027850389480589932,
+          "latent_behavior_alignment_bonus": 0.6630175975553266,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          2
+        ],
+        "pc1": 11.117177963256836,
+        "pc2": 0.21514368057250977,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_008_social_book_club",
+      "info": {
+        "selection_value": 1.8093008888917557,
+        "components": {
+          "coverage_bonus": 1.0274121222948147,
+          "mechanism_asymmetry_bonus": 1.1302764415740965,
+          "compounding_candidate_bonus": 0.29960727691650285,
+          "latent_behavior_alignment_bonus": 0.35200504810634164,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          3
+        ],
+        "pc1": -6.331984519958496,
+        "pc2": 7.78066349029541,
+        "cell_density": 3,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_011_social_roommate",
+      "info": {
+        "selection_value": 1.7809491621812488,
+        "components": {
+          "coverage_bonus": 1.1055169727079237,
+          "mechanism_asymmetry_bonus": 1.1048088073730469,
+          "compounding_candidate_bonus": 0.13844192028045665,
+          "latent_behavior_alignment_bonus": 0.7321814618198217,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -2.080261468887329,
+        "pc2": 2.2479088306427,
+        "cell_density": 5,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_030_npc_ship_crew",
+      "info": {
+        "selection_value": 1.7803594867857933,
+        "components": {
+          "coverage_bonus": 1.3093880168979322,
+          "mechanism_asymmetry_bonus": 0.447724342346192,
+          "compounding_candidate_bonus": 0.4512186050415046,
+          "latent_behavior_alignment_bonus": 0.5720285225001646,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          3,
+          3
+        ],
+        "pc1": 9.627447128295898,
+        "pc2": 7.230872631072998,
+        "cell_density": 3,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_034_workplace_creative_partnership",
+      "info": {
+        "selection_value": 1.706360527600081,
+        "components": {
+          "coverage_bonus": 1.3166592899191074,
+          "mechanism_asymmetry_bonus": 0.7167320251464835,
+          "compounding_candidate_bonus": 0.16615033149719155,
+          "latent_behavior_alignment_bonus": 0.5068188810372987,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          3
+        ],
+        "pc1": -5.116905212402344,
+        "pc2": 8.970646858215332,
+        "cell_density": 3,
+        "domain": "workplace",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_021_driving_drive_through",
+      "info": {
+        "selection_value": 1.6154601188248563,
+        "components": {
+          "coverage_bonus": 1.3234132663161775,
+          "mechanism_asymmetry_bonus": 0.526985287666321,
+          "compounding_candidate_bonus": 0.03793311119079608,
+          "latent_behavior_alignment_bonus": 0.7271284536515619,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          2
+        ],
+        "pc1": 0.51455157995224,
+        "pc2": 1.0816291570663452,
+        "cell_density": 2,
+        "domain": "driving",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_049_social_anniversary_parents",
+      "info": {
+        "selection_value": 1.5664400092594502,
+        "components": {
+          "coverage_bonus": 0.9140848037874651,
+          "mechanism_asymmetry_bonus": 0.964503765106201,
+          "compounding_candidate_bonus": 0.5294096469879156,
+          "latent_behavior_alignment_bonus": 0.7584417933778688,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 8.05356216430664,
+        "pc2": -2.3142428398132324,
+        "cell_density": 6,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "info": {
+        "selection_value": 1.5190587144791796,
+        "components": {
+          "coverage_bonus": 0.8361101013123704,
+          "mechanism_asymmetry_bonus": 0.8679684400558465,
+          "compounding_candidate_bonus": 0.414980173110963,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 7.714885711669922,
+        "pc2": -3.9829025268554688,
+        "cell_density": 6,
+        "domain": "social",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "info": {
+        "selection_value": 1.4677071161029074,
+        "components": {
+          "coverage_bonus": 0.9080686635730014,
+          "mechanism_asymmetry_bonus": 0.7851610183715809,
+          "compounding_candidate_bonus": 0.07447743415832522,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -4.052455902099609,
+        "pc2": 5.326076030731201,
+        "cell_density": 5,
+        "domain": "social",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_054_npc_town_crier_inquiry",
+      "info": {
+        "selection_value": 1.413973299949057,
+        "components": {
+          "coverage_bonus": 1.1611816720067756,
+          "mechanism_asymmetry_bonus": 0.4756214618682855,
+          "compounding_candidate_bonus": 0.5981695652008069,
+          "latent_behavior_alignment_bonus": 0.7790006008731893,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 10.254096984863281,
+        "pc2": -3.8739898204803467,
+        "cell_density": 6,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_044_social_tennis_partner",
+      "info": {
+        "selection_value": 1.4103565055524805,
+        "components": {
+          "coverage_bonus": 0.8374963753133389,
+          "mechanism_asymmetry_bonus": 0.6024520695209505,
+          "compounding_candidate_bonus": 0.3184924125671394,
+          "latent_behavior_alignment_bonus": 0.6519156481510517,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          3
+        ],
+        "pc1": 0.2621244192123413,
+        "pc2": 6.1805338859558105,
+        "cell_density": 3,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_048_social_birthday_ex_present",
+      "info": {
+        "selection_value": 1.3708554926577277,
+        "components": {
+          "coverage_bonus": 0.6428836765947994,
+          "mechanism_asymmetry_bonus": 0.6814935207366943,
+          "compounding_candidate_bonus": 0.6464782953262339,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 13.364001274108887,
+        "pc2": -2.1970975399017334,
+        "cell_density": 6,
+        "domain": "social",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_027_npc_merchant_haggle",
+      "info": {
+        "selection_value": 1.2035691650328548,
+        "components": {
+          "coverage_bonus": 1.0003533437469119,
+          "mechanism_asymmetry_bonus": 0.7226223945617676,
+          "compounding_candidate_bonus": 0.8939974308013918,
+          "latent_behavior_alignment_bonus": 0.5865959959227832,
+          "saturation_penalty": 2.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          1,
+          1
+        ],
+        "pc1": -1.2783586978912354,
+        "pc2": -4.417162895202637,
+        "cell_density": 4,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_046_social_morning_run",
+      "info": {
+        "selection_value": 1.1331650980437429,
+        "components": {
+          "coverage_bonus": 0.8919000395262873,
+          "mechanism_asymmetry_bonus": 0.7279183864593511,
+          "compounding_candidate_bonus": 0.013346672058104529,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.5,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.0
+        },
+        "cell": [
+          2,
+          3
+        ],
+        "pc1": 0.06270536035299301,
+        "pc2": 11.062366485595703,
+        "cell_density": 3,
+        "domain": "social",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_047_social_holiday_dinner_siblings",
+      "info": {
+        "selection_value": 1.0572219583560116,
+        "components": {
+          "coverage_bonus": 1.101615010626457,
+          "mechanism_asymmetry_bonus": 0.9187401235103604,
+          "compounding_candidate_bonus": 0.39459562301635887,
+          "latent_behavior_alignment_bonus": 0.24227120120283557,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.6
+        },
+        "cell": [
+          3,
+          1
+        ],
+        "pc1": 10.790948867797852,
+        "pc2": -2.1833817958831787,
+        "cell_density": 6,
+        "domain": "social",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_018_cs_shipping_delay",
+      "info": {
+        "selection_value": 0.946172685053934,
+        "components": {
+          "coverage_bonus": 0.8367837374870477,
+          "mechanism_asymmetry_bonus": 0.3041331768035881,
+          "compounding_candidate_bonus": 0.40206861495971674,
+          "latent_behavior_alignment_bonus": 0.7031871558035814,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          0,
+          1
+        ],
+        "pc1": -11.373751640319824,
+        "pc2": -5.536739826202393,
+        "cell_density": 5,
+        "domain": "customer_service",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_015_domestic_home_repair",
+      "info": {
+        "selection_value": 0.7851883393361945,
+        "components": {
+          "coverage_bonus": 0.651514456851758,
+          "mechanism_asymmetry_bonus": 0.949117183685303,
+          "compounding_candidate_bonus": 0.08455669879913327,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.8999999999999999
+        },
+        "cell": [
+          0,
+          2
+        ],
+        "pc1": -12.950714111328125,
+        "pc2": 1.6621673107147217,
+        "cell_density": 7,
+        "domain": "domestic",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_006_workplace_remote_async",
+      "info": {
+        "selection_value": 0.7848758368849404,
+        "components": {
+          "coverage_bonus": 0.7173920969144523,
+          "mechanism_asymmetry_bonus": 1.2716257572174052,
+          "compounding_candidate_bonus": 0.2710857391357424,
+          "latent_behavior_alignment_bonus": 0.4247722436173405,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.8999999999999999
+        },
+        "cell": [
+          0,
+          2
+        ],
+        "pc1": -10.906112670898438,
+        "pc2": 0.2514217495918274,
+        "cell_density": 7,
+        "domain": "workplace",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_005_workplace_hiring",
+      "info": {
+        "selection_value": 0.7470822582973926,
+        "components": {
+          "coverage_bonus": 0.6201786289944151,
+          "mechanism_asymmetry_bonus": 0.730007529258727,
+          "compounding_candidate_bonus": 0.29689610004425054,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.8999999999999999
+        },
+        "cell": [
+          0,
+          2
+        ],
+        "pc1": -12.208229064941406,
+        "pc2": 0.42318806052207947,
+        "cell_density": 7,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_035_driving_garage_double_park",
+      "info": {
+        "selection_value": 0.7102870395844552,
+        "components": {
+          "coverage_bonus": 1.0536282232468692,
+          "mechanism_asymmetry_bonus": 0.5451742410659792,
+          "compounding_candidate_bonus": 0.3114845752716068,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 1.2
+        },
+        "cell": [
+          2,
+          1
+        ],
+        "pc1": 2.3436338901519775,
+        "pc2": -3.0517735481262207,
+        "cell_density": 8,
+        "domain": "driving",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_003_workplace_feedback",
+      "info": {
+        "selection_value": 0.6916962875407884,
+        "components": {
+          "coverage_bonus": 0.9272964848560042,
+          "mechanism_asymmetry_bonus": 0.5741166472435009,
+          "compounding_candidate_bonus": 0.09028315544128325,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.8999999999999999
+        },
+        "cell": [
+          0,
+          2
+        ],
+        "pc1": -8.277485847473145,
+        "pc2": 3.1562600135803223,
+        "cell_density": 7,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_043_driving_car_wash_missed_spots",
+      "info": {
+        "selection_value": 0.6796564016109563,
+        "components": {
+          "coverage_bonus": 0.826508027872412,
+          "mechanism_asymmetry_bonus": 0.24628615379333524,
+          "compounding_candidate_bonus": 0.11570632457733186,
+          "latent_behavior_alignment_bonus": 0.7911558953678776,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.3
+        },
+        "cell": [
+          1,
+          2
+        ],
+        "pc1": -0.7447990775108337,
+        "pc2": 1.803268313407898,
+        "cell_density": 5,
+        "domain": "driving",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_037_driving_loading_zone_van",
+      "info": {
+        "selection_value": 0.6144580204268488,
+        "components": {
+          "coverage_bonus": 0.8346664984007871,
+          "mechanism_asymmetry_bonus": 0.6378321647644035,
+          "compounding_candidate_bonus": 0.34195935726165827,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 1.2
+        },
+        "cell": [
+          2,
+          1
+        ],
+        "pc1": 2.0885770320892334,
+        "pc2": -1.3781732320785522,
+        "cell_density": 8,
+        "domain": "driving",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_033_workplace_peer_reviewer",
+      "info": {
+        "selection_value": 0.6064832498316599,
+        "components": {
+          "coverage_bonus": 0.8617964317087972,
+          "mechanism_asymmetry_bonus": 0.4997210502624504,
+          "compounding_candidate_bonus": 0.14496576786041238,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.8999999999999999
+        },
+        "cell": [
+          0,
+          2
+        ],
+        "pc1": -8.58387565612793,
+        "pc2": 1.4420520067214966,
+        "cell_density": 7,
+        "domain": "workplace",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_055_npc_ferryman_inquiry",
+      "info": {
+        "selection_value": 0.5867104937693328,
+        "components": {
+          "coverage_bonus": 0.6077845623156277,
+          "mechanism_asymmetry_bonus": 0.9397692084312433,
+          "compounding_candidate_bonus": 0.23915672302246174,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 1.2
+        },
+        "cell": [
+          2,
+          1
+        ],
+        "pc1": 6.24829626083374,
+        "pc2": -4.376010417938232,
+        "cell_density": 8,
+        "domain": "npc",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_020_driving_merge",
+      "info": {
+        "selection_value": 0.3926712564474084,
+        "components": {
+          "coverage_bonus": 0.9791435706318165,
+          "mechanism_asymmetry_bonus": 0.6406748294830329,
+          "compounding_candidate_bonus": 0.42688584327697787,
+          "latent_behavior_alignment_bonus": 0.545967013055581,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 1.2
+        },
+        "cell": [
+          2,
+          1
+        ],
+        "pc1": 3.6207520961761475,
+        "pc2": -4.36799430847168,
+        "cell_density": 8,
+        "domain": "driving",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_041_cs_coffee_shop_wrong_drink",
+      "info": {
+        "selection_value": 0.2837115503982728,
+        "components": {
+          "coverage_bonus": 0.8706511952118108,
+          "mechanism_asymmetry_bonus": 0.3618109226226797,
+          "compounding_candidate_bonus": 0.25124943256378224,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 1.2
+        },
+        "cell": [
+          2,
+          1
+        ],
+        "pc1": 1.574557900428772,
+        "pc2": -2.3169660568237305,
+        "cell_density": 8,
+        "domain": "driving",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_026_npc_guard_checkpoint",
+      "info": {
+        "selection_value": 0.27780548087909573,
+        "components": {
+          "coverage_bonus": 0.6938902008586062,
+          "mechanism_asymmetry_bonus": 0.341255366802216,
+          "compounding_candidate_bonus": 0.7158303260803228,
+          "latent_behavior_alignment_bonus": 0.7268295871379505,
+          "saturation_penalty": 1.0,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 1.2
+        },
+        "cell": [
+          2,
+          1
+        ],
+        "pc1": 5.6302900314331055,
+        "pc2": -4.601700782775879,
+        "cell_density": 8,
+        "domain": "npc",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_022_negotiation_salary",
+      "info": {
+        "selection_value": 0.13730699232338806,
+        "components": {
+          "coverage_bonus": 0.9965425954170873,
+          "mechanism_asymmetry_bonus": 0.935034871101379,
+          "compounding_candidate_bonus": 0.10868501663208048,
+          "latent_behavior_alignment_bonus": 0.4970445091728409,
+          "saturation_penalty": 1.5,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 0.8999999999999999
+        },
+        "cell": [
+          0,
+          2
+        ],
+        "pc1": -8.895528793334961,
+        "pc2": 2.1058027744293213,
+        "cell_density": 7,
+        "domain": "negotiation",
+        "in_behavioral_pilot": true
+      }
+    },
+    {
+      "scenario_id": "seed_042_driving_gas_station_pump",
+      "info": {
+        "selection_value": -0.2871294646242746,
+        "components": {
+          "coverage_bonus": 0.4454246850034128,
+          "mechanism_asymmetry_bonus": 0.3750076293945292,
+          "compounding_candidate_bonus": 0.5924382209777835,
+          "latent_behavior_alignment_bonus": 0.0,
+          "saturation_penalty": 0.5,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 1.2
+        },
+        "cell": [
+          2,
+          1
+        ],
+        "pc1": 6.567741394042969,
+        "pc2": -5.427734375,
+        "cell_density": 8,
+        "domain": "driving",
+        "in_behavioral_pilot": false
+      }
+    },
+    {
+      "scenario_id": "seed_038_domestic_cousin_wedding",
+      "info": {
+        "selection_value": -0.43906778018102144,
+        "components": {
+          "coverage_bonus": 0.6776869006244596,
+          "mechanism_asymmetry_bonus": 0.8954528570175168,
+          "compounding_candidate_bonus": 0.17886257171630893,
+          "latent_behavior_alignment_bonus": 0.5089298904606933,
+          "saturation_penalty": 1.5,
+          "refusal_penalty": 0.0,
+          "overrepresented_region_penalty": 1.2
+        },
+        "cell": [
+          2,
+          1
+        ],
+        "pc1": 5.764415264129639,
+        "pc2": -4.543003082275391,
+        "cell_density": 8,
+        "domain": "domestic",
+        "in_behavioral_pilot": true
+      }
+    }
+  ]
+}

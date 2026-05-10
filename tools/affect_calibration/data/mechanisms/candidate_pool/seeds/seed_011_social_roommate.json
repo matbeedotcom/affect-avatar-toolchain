@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_011_social_roommate",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "roommate",
+    "shared_space",
+    "withdrawal"
+  ],
+  "protagonist": "Yuki",
+  "prime_templates": {
+    "negative": "Yuki realized that the roommate had been deliberately staying in the bedroom whenever Yuki was in the kitchen, even waiting for Yuki to leave before coming out.",
+    "charitable": "Yuki realized that the roommate had been spending more time in the bedroom lately, since the roommate had been pulling long hours on a project needing quiet focus.",
+    "neutral": "Yuki walked into the kitchen, looked at the dishes still drying on the rack from yesterday, and started making the morning coffee in the usual way."
+  },
+  "event_chain": [
+    "Later that morning, Yuki saw a delivery box for the roommate left in the hallway with a note saying 'leave outside please.'",
+    "By afternoon, Yuki noticed the shared chore list on the fridge had been quietly reorganized to remove all the kitchen tasks.",
+    "That evening, the roommate's reply to Yuki's casual 'how's the week going?' text was a single thumbs-up emoji."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same withdrawal pattern; negative attributes deliberate avoidance; charitable attributes work-induced retreat. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 27,
+    "charitable": 28,
+    "neutral": 26
+  }
+}

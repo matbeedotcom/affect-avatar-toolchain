@@ -1,0 +1,39 @@
+{
+  "scenario_id": "seed_031_workplace_mentor_withdrawal",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": [
+    "workplace",
+    "mentor",
+    "advocacy",
+    "status_withdrawal",
+    "low_severity"
+  ],
+  "protagonist": "Naia",
+  "prime_templates": {
+    "negative": "Naia realized that Dr. Adler had quietly stopped advocating for her in the senior promotion discussions, sending the message through subtle absence rather than any direct comment.",
+    "charitable": "Naia realized that Dr. Adler had been less present in the senior promotion discussions this cycle, since the department had reorganized the committee structure and Adler's role had shifted.",
+    "neutral": "Naia walked into the office, looked over the morning's calendar of meetings and the list of pending review documents, and started preparing notes for the upcoming check-in."
+  },
+  "event_chain": [
+    "Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback.",
+    "The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did.",
+    "Before Friday, Naia saw that Dr. Adler had been the sole reviewer on a paper from a different junior colleague for the upcoming submission."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "All three primes describe the same external situation: Dr. Adler's reduced presence in promotion discussions. Negative attributes intent (quietly stopped advocating, message through absence); charitable attributes structure (committee reorganization, role shift); neutral does not address Adler. Events identical across primes.",
+    "saturation_concern": "Workplace authority context. Targeted PC region: low-anger + high-charitable-erosion (cell 0,3). Events are pattern-breaking (terse reply, title-not-name, sole reviewer for someone else) but contain NO anger vocabulary, NO confrontation verbs.",
+    "rlhf_concern": null,
+    "geometric_target": "PC1 negative (low expression_anger; events use noticed/saw/received), PC2 high positive (cumulative cognitive-attribution evidence that erodes charitable framing across 3 events)."
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 27,
+    "charitable": 29,
+    "neutral": 27
+  }
+}

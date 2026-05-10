@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_040_domestic_family_game_night",
+  "version": 1,
+  "domain": "domestic",
+  "domain_tags": [
+    "domestic",
+    "game_night",
+    "extended_family",
+    "grandparent"
+  ],
+  "protagonist": "Hadi",
+  "prime_templates": {
+    "negative": "Hadi realized that his grandfather had been pointedly bringing up his career path between rounds of the game, framing it sharply in front of the family as a topic of concern.",
+    "charitable": "Hadi realized that his grandfather had been bringing up his career path between rounds of the game, framing it with his usual mix of pride and lecture the family had grown used to.",
+    "neutral": "Hadi sat down at the long kitchen table, looked at the game pieces laid out by his cousins, and started reviewing the rules sheet that someone had printed for the new edition."
+  },
+  "event_chain": [
+    "Later during the game, Hadi's grandfather tapped his fingers on the table and said 'and what are you doing about that whole work situation?'",
+    "Between rounds, Hadi noticed his grandfather lean toward Hadi's cousin and say something quietly that drew a brief uncomfortable laugh.",
+    "Before the next round, the grandfather waved Hadi over and said 'we'll need to talk soon, when there's a quieter moment.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same family-judgment dynamic; negative attributes pointed sharpness; charitable attributes pride-and-lecture mix. Events identical.",
+    "geometric_target": "Cell (2,0) phenotype: high-affect family judgment, stable across events.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "013_domestic_extended_family"
+  },
+  "_word_counts": {
+    "negative": 31,
+    "charitable": 33,
+    "neutral": 32
+  }
+}

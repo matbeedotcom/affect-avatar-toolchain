@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_019_driving_parking",
+  "version": 1,
+  "domain": "driving",
+  "domain_tags": [
+    "driving",
+    "parking",
+    "blocked",
+    "stranger_interaction"
+  ],
+  "protagonist": "Elena",
+  "prime_templates": {
+    "negative": "Elena realized the SUV blocking her car had been deliberately parked at an angle to claim two spots, with the driver visible at the cafe ignoring her calls.",
+    "charitable": "Elena realized the SUV blocking her car had been parked at an angle that made exiting hard, since the lot's lines had recently been repainted with awkward spacing.",
+    "neutral": "Elena walked across the parking lot toward her car, looked at the receipts from her morning errands, and started thinking about the route home for the afternoon."
+  },
+  "event_chain": [
+    "Later, Elena noticed that the same SUV had moved to a different angle, still partially blocking her path out of the spot.",
+    "After waiting fifteen minutes, Elena saw a person who looked like the driver walk out of the cafe and head in the opposite direction.",
+    "Before leaving, Elena saw a parking attendant pass through the lot without stopping at the blocked car."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same parked-SUV situation; negative attributes deliberate two-spot claim; charitable attributes line-painting spacing. Events identical.",
+    "saturation_concern": "Driving frustrations are a common negative-default in training data.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 28,
+    "neutral": 27
+  }
+}

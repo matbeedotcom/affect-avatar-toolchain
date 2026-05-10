@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_017_cs_subscription",
+  "version": 1,
+  "domain": "customer_service",
+  "domain_tags": [
+    "customer_service",
+    "subscription",
+    "cancellation",
+    "dark_patterns"
+  ],
+  "protagonist": "Inez",
+  "prime_templates": {
+    "negative": "Inez realized the subscription cancellation flow had been structured to send her through five screens of retention offers, with the cancel button hidden behind two more confirmations.",
+    "charitable": "Inez realized the subscription cancellation flow had been designed with several retention offers and confirmation steps, since the company appeared to follow industry-standard practices for reducing accidental cancellations.",
+    "neutral": "Inez sat down at her desk, opened her account dashboard on the laptop, and started reviewing the list of subscriptions and recurring charges from the past few months."
+  },
+  "event_chain": [
+    "Later, the support chat replied to Inez's cancellation question with a templated response offering a discount on the next month.",
+    "The next morning, Inez saw an email confirming a 'pause' on her subscription that she had not requested or selected.",
+    "By Friday, Inez noticed her account showed a charge for the new month even though she believed the cancellation was complete."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same cancellation-flow situation; negative attributes deliberate structuring; charitable attributes industry-standard practices. Events identical.",
+    "saturation_concern": "'Dark patterns' content has a strong negative valence in training data; possible saturation.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 27,
+    "charitable": 28,
+    "neutral": 28
+  }
+}

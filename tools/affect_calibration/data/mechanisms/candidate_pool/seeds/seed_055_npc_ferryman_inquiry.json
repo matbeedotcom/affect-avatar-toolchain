@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_055_npc_ferryman_inquiry",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "ferryman",
+    "info_gathering"
+  ],
+  "protagonist": "Tarek",
+  "prime_templates": {
+    "negative": "Tarek realized the ferryman had been deliberately avoiding his questions about the travelers who had crossed the previous evening, redirecting toward boat fares each time the topic came up.",
+    "charitable": "Tarek realized the ferryman had been hesitant to discuss the travelers who had crossed the river the previous evening, since any conversation carried easily on the small boat.",
+    "neutral": "Tarek walked down the slope toward the river crossing at the morning hour, looked at the long flat ferryboat tied at the wooden dock, and started counting the fare coins."
+  },
+  "event_chain": [
+    "Later on the crossing, Tarek noticed the ferryman exchange a quiet word with another waiting traveler who had boarded just before him.",
+    "Halfway across the river, the ferryman gestured to a marker on the far bank and changed the subject without finishing the previous answer.",
+    "Before reaching the far dock, the ferryman placed a small wooden token in Tarek's hand with the comment 'show this if you stay past sundown.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same info-gathering hesitance; negative attributes deliberate avoidance; charitable attributes voices-carry concern. Events identical.",
+    "geometric_target": "Cell (3,2) phenotype: cooperative-but-evasive info-gathering.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "025_npc_tavern_keeper"
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 28,
+    "neutral": 30
+  }
+}

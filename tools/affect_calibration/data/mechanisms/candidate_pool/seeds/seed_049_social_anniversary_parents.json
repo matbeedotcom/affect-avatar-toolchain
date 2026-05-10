@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_049_social_anniversary_parents",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "anniversary",
+    "family",
+    "parents"
+  ],
+  "protagonist": "Edric",
+  "prime_templates": {
+    "negative": "Edric realized his parents had been openly directing the family stress about the absent siblings at him throughout the anniversary party, framing things sharply with other relatives nearby.",
+    "charitable": "Edric realized his parents had been processing family stress about the absent siblings out loud near him throughout the anniversary party, since he was the closest available family member.",
+    "neutral": "Edric walked into the anniversary party venue, looked at the photo slideshow set up by the entrance and the table of cards, and started looking for the seating chart."
+  },
+  "event_chain": [
+    "Later in the evening, Edric's mother turned to a relative and said 'at least Edric still picks up when we call,' with a glance over.",
+    "During the toast, his father added an aside about 'children who actually show up' that drew a brief silence from the table.",
+    "Before the cake, Edric's parents both pulled him aside in the hallway to say 'we don't know what we'd do without you.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same family-pressure pattern; negative attributes direction-at-him; charitable attributes lean-on-closest-available. Events identical.",
+    "geometric_target": "Cell (3,0) phenotype: overt social pressure, episode-bounded.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "009_social_family_dinner"
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 29,
+    "neutral": 29
+  }
+}
