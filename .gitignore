@@ -71,6 +71,9 @@ Thumbs.db
 # concept_basis: design-output basis matrix + metadata, small + versioned.
 !/tools/affect_calibration/artifacts/concept_basis/
 !/tools/affect_calibration/artifacts/concept_basis/**
+# mechanism_basis: same pattern for Phase 1.7 mechanism basis.
+!/tools/affect_calibration/artifacts/mechanism_basis/
+!/tools/affect_calibration/artifacts/mechanism_basis/**
 # Design docs (plans, ADRs, findings) — small, versioned.
 /tools/affect_calibration/notes/*
 !/tools/affect_calibration/notes/*.md
@@ -88,6 +91,7 @@ Thumbs.db
 **/*.npz
 # Exception: concept_basis npz is small (245KB) and the design output of the multidim affect basis.
 !/tools/affect_calibration/artifacts/concept_basis/*.npz
+!/tools/affect_calibration/artifacts/mechanism_basis/*.npz
 **/*.bin
 **/*.safetensors
 **/*.parquet
