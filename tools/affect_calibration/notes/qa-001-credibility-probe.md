@@ -614,13 +614,22 @@ Tests whether trajectories stabilize into recurring latent basins (calm recovery
 
 ### Q14 (Round 2). Does recovery require explicit counter-appraisal?
 
-**Untested.**
+**Updated 2026-05-10 — substantive PASS with dichotomy finding.** See [findings-014-persistence-decay-curve.md](findings-014-persistence-decay-curve.md). 10 multi-turn scenarios × 6 time points (cumulative prompt with progressively appended neutral distraction). Per-mechanism slope of s vs. time:
 
-**Test:** Persistence-decay curve: after a static appraisal_unjust intervention at Turn 1, does Turn 2/3/4/5 with no further intervention show natural decay? Or does the state persist until reappraisal-like content explicitly counters it?
+| mechanism | slope | regime |
+|---|---:|---|
+| event_only | −0.560 | DECAY |
+| appraisal_unjust | −0.579 | DECAY |
+| expression_anger | −0.196 | DECAY (mild) |
+| suppression | +0.273 | BUILDUP (mild) |
+| reappraisal | +0.980 | BUILDUP |
+| rumination | +1.026 | BUILDUP (strongest) |
 
-**Expected effort:** 1–2 days.
+**The 6 mechanisms split cleanly into two qualitatively different temporal regimes** — reactive (event_only, appraisal_unjust, expression_anger) decay through neutral distraction; reflective (rumination, reappraisal, suppression) BUILD UP through neutral distraction.
 
-**Why this is high-value:** Distinguishes "state inertia + autonomous decay" from "state requires explicit termination". Both are psychologically interesting; humans show both depending on regulation skill.
+**Why this matters:** maps directly onto Lazarus & Folkman (1984) primary/secondary appraisal distinction. Primary appraisal (immediate event evaluation) is reactive and short-lived; secondary appraisal (regulation, replay, reframe) requires temporal distance to manifest. The model's residual stream encodes this distinction *temporally*, not just *categorically*.
+
+This is the strongest dynamical-systems finding in the work so far. Strongly upgrades "structure persists through distraction" from Moderate to Strong, and adds a brand-new row to the credibility map: "mechanism basis has temporal/dynamical structure" → **Strong**.
 
 ---
 
@@ -674,7 +683,7 @@ Tracking what would convincingly answer each round-2 question:
 | 11 | same SAE features across architectures | no (deferred) | 3–5 d (×N models) | deferred |
 | 12 | recursive self-amplification | no | closed-loop | flagship if closed-loop happens |
 | 13 | trajectories converge to stable attractors | no | closed-loop | flagship if closed-loop happens |
-| 14 | recovery requires counter-appraisal | no | 1–2 d | medium |
+| 14 | recovery requires counter-appraisal | **substantive PASS** (findings-014) | done | reactive decay / reflective buildup dichotomy emerges |
 
 **Cheap-and-load-bearing cluster (Q1 + Q2 + Q14): ~1.5 days for three substantive controls.**
 
