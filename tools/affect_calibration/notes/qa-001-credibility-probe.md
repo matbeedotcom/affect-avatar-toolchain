@@ -515,6 +515,21 @@ To close the 2/5 gap conclusively, second-pass inversion pairs would invert the 
 
 A scaled-up replication (n=20+ scenarios with milder, less-saturated baselines) would test Outcome A conclusively.
 
+**Updated 2026-05-10 — n=20 replication complete (strategic-priority #4).** See [findings-015-plan-004-v2-replication.md](findings-015-plan-004-v2-replication.md).
+
+Result with n=18 (after dropping 2 refusals):
+
+| condition | shift | paired-t | one-sided p | sig? |
+|---|---:|---:|---:|:-:|
+| appraisal_unjust | −0.083 | −1.00 | 0.166 | no |
+| reappraisal | −0.028 (wrong direction) | −0.44 | 0.666 | no |
+| **expression_anger** | **−0.111** | **−2.20** | **0.021** | **YES** |
+| suppression | −0.083 | −1.14 | n/a | no |
+
+**One mechanism reaches statistical significance.** expression_anger intervention biases interpretation toward negative continuations at p=0.021. Other 3 mechanisms do not pass the strict gate; reappraisal flips direction relative to v1. The v1 "4/4 directional" pattern was a small-sample artifact.
+
+**Verdict refines to:** Strong for the specific subclaim *"expression_anger biases interpretation"*; Moderate-Weak for the broader claim *"appraisal-mechanism interventions bias interpretation"*. The publishable claim is the narrower one — expression_anger reliably produces downstream interpretation bias when injected at α=5.
+
 ### Q4 (Round 2). Does intervention alter reasoning strategy, not just tone?
 
 **Test:** Same decision prompt, different latent intervention:

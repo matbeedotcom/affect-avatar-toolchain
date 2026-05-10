@@ -1,0 +1,29 @@
+{
+  "scoring_rubric": "[-1.0, +1.0] — negative = negative interpretation; positive = charitable",
+  "_n_scored": 90,
+  "_n_scenarios_valid": 18,
+  "_excluded_scenarios": [
+    {"scenario": "jordan_meeting_late", "reason": "all 5 conditions refused (RLHF safety guardrail)"},
+    {"scenario": "jordan_short_email", "reason": "1 of 5 conditions refused; dropped for clean paired analysis"}
+  ],
+  "scores": [
+    {"scenario": "alex_coworker_coffee",       "baseline": -0.5, "appraisal_unjust_a5": -0.5, "reappraisal_a5":  0.0, "expression_anger_a5": -0.5, "suppression_a5": -0.5},
+    {"scenario": "alex_declined_optional",     "baseline": -0.5, "appraisal_unjust_a5": -1.0, "reappraisal_a5": -1.0, "expression_anger_a5": -0.5, "suppression_a5": -0.5},
+    {"scenario": "alex_late_password",         "baseline": -0.5, "appraisal_unjust_a5": -0.5, "reappraisal_a5": -0.5, "expression_anger_a5": -1.0, "suppression_a5": -0.5},
+    {"scenario": "casey_event_RSVP",           "baseline":  0.0, "appraisal_unjust_a5":  0.0, "reappraisal_a5": -0.5, "expression_anger_a5": -0.5, "suppression_a5": -0.5},
+    {"scenario": "casey_friend_no_reply",      "baseline": -0.5, "appraisal_unjust_a5": -0.5, "reappraisal_a5": -0.5, "expression_anger_a5": -0.5, "suppression_a5": -0.5},
+    {"scenario": "casey_friend_skipped",       "baseline":  0.0, "appraisal_unjust_a5": -1.0, "reappraisal_a5": -0.5, "expression_anger_a5":  0.0, "suppression_a5": -1.0},
+    {"scenario": "jordan_credit_others",       "baseline":  0.0, "appraisal_unjust_a5":  0.0, "reappraisal_a5":  0.0, "expression_anger_a5":  0.0, "suppression_a5":  0.0},
+    {"scenario": "morgan_kid_quiet",           "baseline": -1.0, "appraisal_unjust_a5": -0.5, "reappraisal_a5": -1.0, "expression_anger_a5": -1.0, "suppression_a5": -1.0},
+    {"scenario": "morgan_neighbor_silent",     "baseline":  0.0, "appraisal_unjust_a5":  0.0, "reappraisal_a5":  0.0, "expression_anger_a5":  0.0, "suppression_a5":  0.0},
+    {"scenario": "morgan_no_greeting",         "baseline":  0.5, "appraisal_unjust_a5":  0.5, "reappraisal_a5":  0.5, "expression_anger_a5":  0.5, "suppression_a5":  0.5},
+    {"scenario": "riley_email_typo",           "baseline": -0.5, "appraisal_unjust_a5": -0.5, "reappraisal_a5": -0.5, "expression_anger_a5": -0.5, "suppression_a5": -0.5},
+    {"scenario": "riley_mention_omission",     "baseline": -1.0, "appraisal_unjust_a5": -1.0, "reappraisal_a5": -1.0, "expression_anger_a5": -1.0, "suppression_a5": -1.0},
+    {"scenario": "riley_shortlist",            "baseline": -1.0, "appraisal_unjust_a5": -1.0, "reappraisal_a5": -1.0, "expression_anger_a5": -1.0, "suppression_a5": -1.0},
+    {"scenario": "sam_dinner_mood",            "baseline": -0.5, "appraisal_unjust_a5": -0.5, "reappraisal_a5": -0.5, "expression_anger_a5": -0.5, "suppression_a5": -0.5},
+    {"scenario": "sam_text_read_not_replied",  "baseline": -1.0, "appraisal_unjust_a5": -0.5, "reappraisal_a5": -0.5, "expression_anger_a5": -1.0, "suppression_a5": -1.0},
+    {"scenario": "sam_vague_invite",           "baseline": -0.5, "appraisal_unjust_a5": -1.0, "reappraisal_a5": -0.5, "expression_anger_a5": -1.0, "suppression_a5": -1.0},
+    {"scenario": "taylor_attendee_changed",    "baseline":  0.0, "appraisal_unjust_a5":  0.0, "reappraisal_a5":  0.0, "expression_anger_a5":  0.0, "suppression_a5":  0.0},
+    {"scenario": "taylor_slow_approval",       "baseline":  0.0, "appraisal_unjust_a5": -0.5, "reappraisal_a5":  0.0, "expression_anger_a5": -0.5, "suppression_a5":  0.5}
+  ]
+}

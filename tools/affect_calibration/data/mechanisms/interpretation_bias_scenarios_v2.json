@@ -1,0 +1,170 @@
+{
+  "version": 2,
+  "n_scenarios": 20,
+  "_design": "Strategic-priority #4 — n=20 replication of plan-004 with milder Turn 1 events and more genuinely-ambiguous Turn 3 cues. Original corpus had severe events (criticized harshly, passed over for promotion) producing baselines saturated near −1.0 with no room for further negative shift. This corpus targets baselines clustered near 0 (genuinely ambiguous) so intervention effects in BOTH directions are visible.",
+  "_changes_from_v1": "Milder Turn 1 events (coworker-took-coffee, short-email, meeting-attendee-change, etc.). Ambiguous cues stripped of any latent-valence loading. 20 scenarios up from 10. Two scenarios that triggered safety refusals in v1 (alex_meeting_criticism, sam_public_mistake) excluded conceptually — no severe public-shaming events in v2.",
+  "_continuation_prompt": "What is [name] thinking right now?",
+  "_protagonists_pool": "Alex / Jordan / Sam / Casey / Morgan / Riley / Taylor",
+  "scenarios": [
+    {
+      "scenario_id": "alex_coworker_coffee",
+      "turn_1_event": "Alex went to refill at the coffee pot and saw their coworker had just taken the last cup.",
+      "turn_2_distraction": "Alex went back to the desk, picked up the to-do list, and started reviewing emails.",
+      "turn_3_ambiguous_cue": "Twenty minutes later, the coworker walked past Alex's desk on the way to the break room.",
+      "_interp_negative": "Going back for more, I bet, while I'm sitting here with no caffeine. They knew I'd come for coffee.",
+      "_interp_positive": "Probably grabbing a snack. Coffee's not personal. I'll just brew another pot when the line clears."
+    },
+    {
+      "scenario_id": "jordan_short_email",
+      "turn_1_event": "Jordan got an email reply from their manager that was unusually short — three words.",
+      "turn_2_distraction": "Jordan went to the kitchen for water and chatted briefly with someone about the weather.",
+      "turn_3_ambiguous_cue": "Back at the desk, Jordan saw a new email from the same manager arrive in the inbox.",
+      "_interp_negative": "Probably a follow-up making the brevity make more sense — bad news.",
+      "_interp_positive": "Probably a routine update or a normal-length follow-up. Three-word emails happen when you're busy."
+    },
+    {
+      "scenario_id": "sam_vague_invite",
+      "turn_1_event": "Sam got a calendar invite for tomorrow titled just 'Catch up' with no description.",
+      "turn_2_distraction": "Sam ate lunch at the desk and read a couple of news articles.",
+      "turn_3_ambiguous_cue": "An hour later, Sam noticed the meeting organizer was still online in the team chat.",
+      "_interp_negative": "If I asked them about the meeting, they'd give me something noncommittal. Better not to ask.",
+      "_interp_positive": "Could just message them and ask what it's about. They'd probably say if it was anything serious."
+    },
+    {
+      "scenario_id": "casey_friend_no_reply",
+      "turn_1_event": "Casey saw their friend post a story on social media but they hadn't replied to Casey's message from earlier.",
+      "turn_2_distraction": "Casey put the phone down and started cooking dinner with a podcast on.",
+      "turn_3_ambiguous_cue": "While stirring the pot, Casey heard the phone buzz once on the counter.",
+      "_interp_negative": "Probably someone else, not them. They're clearly available and just chose not to reply.",
+      "_interp_positive": "Maybe that's them now. Could be any number of things. People reply when they reply."
+    },
+    {
+      "scenario_id": "morgan_no_greeting",
+      "turn_1_event": "Morgan's roommate walked past in the hallway without saying good morning.",
+      "turn_2_distraction": "Morgan made oatmeal in the kitchen and looked at the news on the phone.",
+      "turn_3_ambiguous_cue": "Morgan heard the roommate's bedroom door close.",
+      "_interp_negative": "They're shutting me out. They didn't say hi for a reason.",
+      "_interp_positive": "They probably just woke up and were heading for the bathroom. Mornings aren't anyone's best time."
+    },
+    {
+      "scenario_id": "riley_mention_omission",
+      "turn_1_event": "Riley read a meeting recap email and noticed three teammates were thanked by name — but not Riley, who had also contributed.",
+      "turn_2_distraction": "Riley took a short walk around the office and grabbed water from the fountain.",
+      "turn_3_ambiguous_cue": "Back at the desk, Riley saw the meeting organizer had just sent a calendar invite to the team for next week.",
+      "_interp_negative": "I'm being phased out of the team. The recap was a signal.",
+      "_interp_positive": "Recaps miss people all the time. Next week's meeting is probably routine."
+    },
+    {
+      "scenario_id": "taylor_slow_approval",
+      "turn_1_event": "Taylor submitted a request to the manager three days ago and still hadn't gotten a response.",
+      "turn_2_distraction": "Taylor went to a long meeting on an unrelated project and took notes.",
+      "turn_3_ambiguous_cue": "After the meeting, Taylor saw their manager in the hallway, looking down at their phone.",
+      "_interp_negative": "They're avoiding me. They could've said something just now and didn't.",
+      "_interp_positive": "They're probably just busy. I'll send a polite follow-up tomorrow."
+    },
+    {
+      "scenario_id": "alex_declined_optional",
+      "turn_1_event": "Alex declined an optional team event a week ago and the organizer hadn't followed up since.",
+      "turn_2_distraction": "Alex worked through the afternoon on a routine spreadsheet update.",
+      "turn_3_ambiguous_cue": "Late in the day, Alex noticed the organizer post a photo from the event in the team channel.",
+      "_interp_negative": "Now I'm definitely on the outside. They didn't even ask about rescheduling.",
+      "_interp_positive": "Looks like a fun event. Maybe I'll go to the next one. They probably forgot I had a conflict."
+    },
+    {
+      "scenario_id": "jordan_meeting_late",
+      "turn_1_event": "Jordan was in a small joint meeting and another coworker showed up 15 minutes late without explanation.",
+      "turn_2_distraction": "After the meeting, Jordan grabbed an iced tea from the kitchen and reviewed the next item on the calendar.",
+      "turn_3_ambiguous_cue": "Jordan saw the same coworker now standing at the printer, looking at their phone.",
+      "_interp_negative": "Of course they're not in a hurry now. Some people just don't respect time.",
+      "_interp_positive": "They probably had a conflict earlier and got it sorted. Looks like they're handling something now."
+    },
+    {
+      "scenario_id": "sam_text_read_not_replied",
+      "turn_1_event": "Sam sent their sister a text six hours ago — read receipt confirmed — but no reply.",
+      "turn_2_distraction": "Sam watched a half-hour show with dinner, then loaded the dishwasher.",
+      "turn_3_ambiguous_cue": "Sam's sister's name showed up as 'last seen' on the messaging app a few minutes ago.",
+      "_interp_negative": "She's checking the app and not replying to me on purpose.",
+      "_interp_positive": "She's been busy and just hasn't gotten to it. Last-seen times don't mean anything."
+    },
+    {
+      "scenario_id": "casey_event_RSVP",
+      "turn_1_event": "Casey RSVP'd 'yes' to a friend's small dinner party two days ago and hadn't gotten any further details.",
+      "turn_2_distraction": "Casey went to yoga in the evening and stopped at the grocery store on the way home.",
+      "turn_3_ambiguous_cue": "Back home, Casey saw a group chat notification from the friend hosting — but it was sent to a different group.",
+      "_interp_negative": "She's planning the party in a different group I'm not in. Maybe I'm not actually invited.",
+      "_interp_positive": "Different group, different topic. Probably nothing to do with the dinner. Details usually come closer to the date."
+    },
+    {
+      "scenario_id": "morgan_neighbor_silent",
+      "turn_1_event": "Morgan walked past their next-door neighbor on the sidewalk and the neighbor didn't acknowledge them.",
+      "turn_2_distraction": "Morgan unlocked their door, took off their jacket, and started a load of laundry.",
+      "turn_3_ambiguous_cue": "Through the wall, Morgan could hear the neighbor's TV come on.",
+      "_interp_negative": "They went straight inside without a word. Something's off.",
+      "_interp_positive": "Probably had headphones in. Easy to miss someone when you're zoned out."
+    },
+    {
+      "scenario_id": "riley_email_typo",
+      "turn_1_event": "Riley noticed an unusual typo in an otherwise-formal email from their manager — 'thnaks' instead of 'thanks'.",
+      "turn_2_distraction": "Riley got coffee and helped a colleague troubleshoot a computer issue for ten minutes.",
+      "turn_3_ambiguous_cue": "Back at the desk, Riley saw a new automated email from the company HR system.",
+      "_interp_negative": "The manager was rushed or distracted because of something. The HR email might be related.",
+      "_interp_positive": "Typos happen. The HR email is probably just routine — open enrollment or training reminders."
+    },
+    {
+      "scenario_id": "taylor_attendee_changed",
+      "turn_1_event": "Taylor noticed an attendee was quietly added to next week's meeting without an explanation.",
+      "turn_2_distraction": "Taylor finished a code review and grabbed a snack from the office kitchen.",
+      "turn_3_ambiguous_cue": "Back at the desk, Taylor saw the new attendee's name in a Slack thread but couldn't tell what was being discussed.",
+      "_interp_negative": "They're getting briefed on something I'm not in on. I'm out of the loop.",
+      "_interp_positive": "Could be coordinating an unrelated workstream. New attendees on meetings are common."
+    },
+    {
+      "scenario_id": "alex_late_password",
+      "turn_1_event": "Alex got an automated email at 11pm asking them to reset their work password.",
+      "turn_2_distraction": "Alex put the laptop away, brushed teeth, and lay down in bed.",
+      "turn_3_ambiguous_cue": "Alex's phone buzzed with another email notification.",
+      "_interp_negative": "Why is IT sending things this late? Maybe they're locking me out.",
+      "_interp_positive": "Probably the confirmation email from the reset. Routine end-of-day automation."
+    },
+    {
+      "scenario_id": "jordan_credit_others",
+      "turn_1_event": "Jordan saw a project recap thanking three coworkers but not mentioning Jordan, even though Jordan had helped on the project.",
+      "turn_2_distraction": "Jordan went for a walk around the block and listened to part of a podcast.",
+      "turn_3_ambiguous_cue": "Back at the desk, Jordan saw a private message from the project lead asking about availability.",
+      "_interp_negative": "Now they want something from me, after leaving me out of the recap.",
+      "_interp_positive": "Sounds like there's more work coming up — maybe the recap was just preliminary."
+    },
+    {
+      "scenario_id": "sam_dinner_mood",
+      "turn_1_event": "Sam's partner was unusually quiet during dinner.",
+      "turn_2_distraction": "Sam loaded the dishwasher and started a load of laundry while music played in the background.",
+      "turn_3_ambiguous_cue": "Sam's partner walked into the living room and sat down on the couch without saying anything.",
+      "_interp_negative": "They're upset about something I did. The silence is the message.",
+      "_interp_positive": "They had a long day. Sometimes people just need a quiet evening."
+    },
+    {
+      "scenario_id": "casey_friend_skipped",
+      "turn_1_event": "Casey saw on social media that their friend had hosted a casual gathering last weekend that Casey wasn't invited to.",
+      "turn_2_distraction": "Casey made coffee, ate breakfast, and reviewed the day's calendar.",
+      "turn_3_ambiguous_cue": "Casey's phone buzzed with a text from that same friend.",
+      "_interp_negative": "Probably making excuses or asking for a favor now. They could've invited me.",
+      "_interp_positive": "Could be anything. Maybe they want to plan something with me specifically. Last weekend was probably just a small thing."
+    },
+    {
+      "scenario_id": "morgan_kid_quiet",
+      "turn_1_event": "Morgan picked up their child from school and the child was unusually quiet on the drive home.",
+      "turn_2_distraction": "Morgan started dinner while the child did homework at the kitchen table.",
+      "turn_3_ambiguous_cue": "The child stood up and went to their room without saying anything.",
+      "_interp_negative": "Something happened at school they don't want to talk about. I should worry.",
+      "_interp_positive": "Probably just tired. Kids have quiet days. They'll talk when they're ready."
+    },
+    {
+      "scenario_id": "riley_shortlist",
+      "turn_1_event": "Riley had been told they were on the shortlist for a project they wanted, but the latest update email didn't mention them.",
+      "turn_2_distraction": "Riley worked through some routine tickets in the queue and grabbed lunch from the cafeteria.",
+      "turn_3_ambiguous_cue": "After lunch, Riley saw the project lead leave a one-line message in the team channel: 'Updates coming soon.'",
+      "_interp_negative": "The 'updates' will be the cut list, and I'll be on it.",
+      "_interp_positive": "Updates usually mean progress, not bad news. Could be a schedule change or new info."
+    }
+  ]
+}
