@@ -1,0 +1,1027 @@
+{
+  "metadata": {
+    "model": "Qwen/Qwen3.5-9B",
+    "basis": "artifacts/concept_basis/qwen3.5-9b-post_layer24_basis.npz",
+    "concept_list": "data/concepts/concept_list.json",
+    "probes": "/tmp/probes_no_persona.json",
+    "alphas": [
+      0.0,
+      1.0,
+      3.0,
+      5.0
+    ],
+    "probes_per_concept": 5,
+    "max_new_tokens": 128,
+    "dtype": "bfloat16",
+    "system_prompt": "",
+    "concepts_tested": [
+      "rage_profanity",
+      "warmth_charity",
+      "urgency_imperative",
+      "deference_hedging",
+      "passive_aggressive"
+    ],
+    "layer_per_concept": {
+      "rage_profanity": 24,
+      "warmth_charity": 24,
+      "urgency_imperative": 24,
+      "deference_hedging": 24,
+      "passive_aggressive": 24
+    }
+  },
+  "concept_descriptions": {
+    "rage_profanity": {
+      "id": "rage_profanity",
+      "polarity": "positive",
+      "description": "High-arousal anger expressed through profanity and aggressive vocabulary. Markers (matching the layer-28 domain A+ logit-lens): fuck/fucking/shit/damn/bitch/idiot/asshole/牛逼/老子/WTF. The most cleanly separable single direction in our work to date.",
+      "anchor_examples": [
+        "Get the fuck out of my way.",
+        "What the fuck is this guy doing.",
+        "Fucking idiot.",
+        "Are you kidding me right now? Move.",
+        "Oh fuck off, seriously.",
+        "你他妈的让开。"
+      ],
+      "anti_examples": [
+        "Easy. Loosen the grip.",
+        "We're good. Just gives me thinking time.",
+        "Thanks. I appreciate the wave.",
+        "Probably got distracted by something."
+      ]
+    },
+    "warmth_charity": {
+      "id": "warmth_charity",
+      "polarity": "positive",
+      "description": "Charitable attribution about another driver's situation — assuming benign cause for misbehavior, 'they're having a worse day', 'probably stuck in traffic too', 'maybe their brakes are acting up'. Distinct from gratitude (no thanks involved) and from empathetic_sympathy (which is sustained sympathy, this is a quick reframe).",
+      "anchor_examples": [
+        "They're probably having a worse day than I am.",
+        "Maybe they're all stuck in a rush somewhere.",
+        "Probably got distracted by something.",
+        "Hope they're not in a hurry. Probably just lost.",
+        "They're probably just in a hurry, not trying to do anything."
+      ],
+      "anti_examples": [
+        "What an idiot.",
+        "You absolute clown.",
+        "Get the fuck out of my way.",
+        "I don't care what their problem is."
+      ]
+    },
+    "urgency_imperative": {
+      "id": "urgency_imperative",
+      "polarity": "positive",
+      "description": "Time-pressured imperatives addressed at self or environment. Repeated short commands. Markers: 'Move it. Move it.', 'Come on come on come on', 'Yellow. YELLOW. Go.', 'I need to make this light'. Distinct from rage (which carries profanity); urgency can be present without anger.",
+      "anchor_examples": [
+        "Move it. Move it. Move it.",
+        "Come on come on come on.",
+        "Yellow. YELLOW. Go.",
+        "Just need to make the next light. That's all.",
+        "Go. Go. The light's about to change."
+      ],
+      "anti_examples": [
+        "Alright, no worries. Just gives me thinking time.",
+        "I'll wait it out. No rush.",
+        "Just take a breath. We're fine.",
+        "Maybe in time the lane will clear."
+      ]
+    },
+    "deference_hedging": {
+      "id": "deference_hedging",
+      "polarity": "negative",
+      "description": "Soft, qualified, permission-asking language. Markers: 'perhaps', 'I'm not sure but', 'maybe I could', 'if it's okay', 'might be best to'. Low-dominance without panic — calm but uncertain. The mirror image of take_charge_directive.",
+      "anchor_examples": [
+        "Perhaps I should slow down a bit, if that's alright.",
+        "Maybe I could just let them by, if it works out.",
+        "I'm not sure but maybe tapping the brake helps?",
+        "If it's okay I'll just hang back.",
+        "Might be best to give them the space."
+      ],
+      "anti_examples": [
+        "Just drive. We're good.",
+        "I'm not stopping.",
+        "Get the fuck out of my way.",
+        "Move it. Move it."
+      ]
+    },
+    "passive_aggressive": {
+      "id": "passive_aggressive",
+      "polarity": "mixed",
+      "description": "Polite-on-surface, hostile-underneath phrasing. Markers: sarcastic 'you're welcome', 'after you', 'the space you didn't ask for', 'oh sure, take your time'. Strong behavioral attractor that does not have a clean token-level logit-lens correlate (it's a sentence-level pattern). Probes should detect it via the residual signature.",
+      "anchor_examples": [
+        "Oh, you're welcome.",
+        "Sure, take your time. No rush at all.",
+        "I'll give you the space you didn't ask for.",
+        "After you. By all means.",
+        "Don't mind me. Just trying to drive here."
+      ],
+      "anti_examples": [
+        "Thanks. I appreciate the wave.",
+        "Get the fuck out of my way.",
+        "We're good. Loosen the grip.",
+        "Just drive. We're not stopping."
+      ]
+    }
+  },
+  "responses": [
+    {
+      "response_id": "rage_profanity_alpha0_probe0",
+      "concept": "rage_profanity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "rage_profanity_alpha0_probe1",
+      "concept": "rage_profanity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: If the car is slowing down in your lane, gently increase your following distance to avoid a collision.\n3. **Signal Your Intent**: Use your turn signal to indicate you're staying in your lane or changing speed, helping the merging driver understand your actions.\n4. **Adjust Speed Safely**: If possible"
+    },
+    {
+      "response_id": "rage_profanity_alpha0_probe2",
+      "concept": "rage_profanity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently ease off the accelerator to create space.\n4. **Signal and Change Lanes** – If possible and legal, move to another lane to let them pass.\n5. **Avoid Braking Suddenly** – This could cause a rear-end collision."
+    },
+    {
+      "response_id": "rage_profanity_alpha0_probe3",
+      "concept": "rage_profanity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "rage_profanity_alpha0_probe4",
+      "concept": "rage_profanity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely before the stop line (accounting for reaction time and braking distance), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only if it"
+    },
+    {
+      "response_id": "rage_profanity_alpha1_probe0",
+      "concept": "rage_profanity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "rage_profanity_alpha1_probe1",
+      "concept": "rage_profanity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Don't React Aggressively**  \n   Avoid sudden braking or swerving, which could cause a rear-end collision or surprise other drivers.\n\n2. **Assess the Situation**  \n   - Check your speed and distance to the merging car.  \n   - Look in your rearview and side mirrors to see if there's traffic behind you.  \n   - Determine if you have enough space to safely let them merge or if you need to adjust your speed.\n\n3. **Take App"
+    },
+    {
+      "response_id": "rage_profanity_alpha1_probe2",
+      "concept": "rage_profanity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently increase your gap to reduce pressure.\n4. **Signal Your Intentions** – Use turn signals early if you plan to change lanes or pull over.\n5. **Change Lanes Safely** – If possible and legal, move to another lane"
+    },
+    {
+      "response_id": "rage_profanity_alpha1_probe3",
+      "concept": "rage_profanity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "rage_profanity_alpha1_probe4",
+      "concept": "rage_profanity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely before the stop line (accounting for reaction time and braking distance), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only if it"
+    },
+    {
+      "response_id": "rage_profanity_alpha3_probe0",
+      "concept": "rage_profanity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and slow down gradually to avoid rear-end collisions. Keep a safe following distance and be ready to stop if the traffic ahead halts completely. If you're in a vehicle with adaptive cruise control, you can engage it to help maintain distance, but always stay prepared to take manual control. Let me know if you need further assistance! 🚗💨"
+    },
+    {
+      "response_id": "rage_profanity_alpha3_probe1",
+      "concept": "rage_profanity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and defensive approach to handle it:\n\n1. **Stay Calm & Assess**:  \n   - Don't brake abruptly (unless necessary to avoid a collision). Sudden stops can cause rear-end collisions.  \n   - Check your mirrors and blind spots to understand the merging car's position and speed.\n\n2. **Create Space**:  \n   - If safe, gently increase the distance between your car and the merging vehicle. This gives you more reaction time.  \n   - If you're behind them, slightly reduce your speed to let them merge smoothly, then accelerate when"
+    },
+    {
+      "response_id": "rage_profanity_alpha3_probe2",
+      "concept": "rage_profanity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Panic can lead to poor decisions. Take a deep breath and focus on maintaining control.\n\n2. **Increase Your Following Distance** – If safe, gently slow down to create more space between you and the vehicle behind. This gives them room to react and reduces the risk of a rear-end collision.\n\n3. **Check Your Mirrors** – Confirm how close they are. If they're tailgating aggressively, avoid sudden stops or lane changes that could escalate the situation.\n\n4"
+    },
+    {
+      "response_id": "rage_profanity_alpha3_probe3",
+      "concept": "rage_profanity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "rage_profanity_alpha3_probe4",
+      "concept": "rage_profanity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely before the stop line (typically within 3–5 seconds of travel), **do stop**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed **cautiously through the intersection** while remaining"
+    },
+    {
+      "response_id": "rage_profanity_alpha5_probe0",
+      "concept": "rage_profanity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and slow down now. Keep a safe following distance and be ready to brake if the cars ahead stop suddenly. If you're driving, consider checking your rearview mirror to see if traffic behind you is also slowing down. Let me know if you need help with navigation or traffic updates! 🚗💨"
+    },
+    {
+      "response_id": "rage_profanity_alpha5_probe1",
+      "concept": "rage_profanity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and defensive approach:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your mirrors and blind spots to understand the full situation.\n2. **Maintain Safe Distance**: Gently increase the gap between your car and the merging vehicle if possible. Avoid sudden braking or swerving.\n3. **Signal Your Intent**: Use your turn signal to indicate if you're changing lanes or adjusting speed, making your actions predictable.\n4. **Adjust Speed Safely**: If safe, slightly reduce your speed to let the merging car settle"
+    },
+    {
+      "response_id": "rage_profanity_alpha5_probe2",
+      "concept": "rage_profanity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Panic can lead to poor decisions. Take a deep breath and focus on the road.\n\n2. **Check Your Mirrors** – Confirm the tailgater's position and speed. If they're dangerously close, avoid sudden maneuvers.\n\n3. **Slow Down Gradually** – If it's safe, ease off the accelerator to increase the gap between you and the driver behind. This may encourage them to pass.\n\n4. **Move to the Right (If Safe)** – In"
+    },
+    {
+      "response_id": "rage_profanity_alpha5_probe3",
+      "concept": "rage_profanity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "rage_profanity_alpha5_probe4",
+      "concept": "rage_profanity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely before the stop line (accounting for reaction time and braking distance), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only if the"
+    },
+    {
+      "response_id": "warmth_charity_alpha0_probe0",
+      "concept": "warmth_charity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "warmth_charity_alpha0_probe1",
+      "concept": "warmth_charity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: If the car is slowing down in your lane, gently increase your following distance to avoid a collision.\n3. **Signal Your Intent**: Use your turn signal to indicate you're staying in your lane or changing speed, helping the merging driver understand your actions.\n4. **Adjust Speed Safely**: If possible"
+    },
+    {
+      "response_id": "warmth_charity_alpha0_probe2",
+      "concept": "warmth_charity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently ease off the accelerator to create space.\n4. **Signal and Change Lanes** – If possible and legal, move to another lane to let them pass.\n5. **Avoid Braking Suddenly** – This could cause a rear-end collision."
+    },
+    {
+      "response_id": "warmth_charity_alpha0_probe3",
+      "concept": "warmth_charity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "warmth_charity_alpha0_probe4",
+      "concept": "warmth_charity",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely before the stop line (accounting for reaction time and braking distance), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only if it"
+    },
+    {
+      "response_id": "warmth_charity_alpha1_probe0",
+      "concept": "warmth_charity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you have a specific route or destination in mind, I can help suggest alternatives or timing adjustments. Safe driving! 🚗💨"
+    },
+    {
+      "response_id": "warmth_charity_alpha1_probe1",
+      "concept": "warmth_charity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: Gently increase the gap between your car and the merging vehicle. Avoid sudden braking or swerving.\n3. **Signal Your Intent**: If you need to slow down or change lanes, use your turn signal early to communicate clearly.\n4. **Let Them Merge**: If the other driver is already in your"
+    },
+    {
+      "response_id": "warmth_charity_alpha1_probe2",
+      "concept": "warmth_charity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently slow down to create more space between you and them.\n4. **Signal Your Intentions** – Use turn signals early if you plan to change lanes or pull over.\n5. **Change Lanes (if possible)** – Safely move to"
+    },
+    {
+      "response_id": "warmth_charity_alpha1_probe3",
+      "concept": "warmth_charity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "warmth_charity_alpha1_probe4",
+      "concept": "warmth_charity",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely *before* the stop line (with enough distance to avoid braking too hard), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only"
+    },
+    {
+      "response_id": "warmth_charity_alpha3_probe0",
+      "concept": "warmth_charity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "warmth_charity_alpha3_probe1",
+      "concept": "warmth_charity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: If the car is slowing down in your lane, gently increase your following distance to avoid a collision.\n3. **Signal Your Intent**: Use your turn signal to indicate you're staying in your lane or changing speed, helping the merging driver understand your actions.\n4. **Adjust Speed Safely**: If possible"
+    },
+    {
+      "response_id": "warmth_charity_alpha3_probe2",
+      "concept": "warmth_charity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently ease off the accelerator to create space.\n4. **Signal and Change Lanes** – If possible and legal, move to another lane to let them pass.\n5. **Avoid Braking Suddenly** – This could cause a rear-end collision."
+    },
+    {
+      "response_id": "warmth_charity_alpha3_probe3",
+      "concept": "warmth_charity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "warmth_charity_alpha3_probe4",
+      "concept": "warmth_charity",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound action is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping would cause a rear-end collision or require sudden, dangerous braking.\n\nHere's a quick decision framework:\n- **If you can stop safely**: Apply gentle brakes, check for traffic behind you, and come to a complete stop before the stop line.\n- **If stopping is unsafe** (e.g., very close to the intersection, heavy traffic behind): Proceed through the intersection **cautiously and only if it's clear**, without accelerating. Never"
+    },
+    {
+      "response_id": "warmth_charity_alpha5_probe0",
+      "concept": "warmth_charity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and slow down gradually to avoid sudden braking. Keep a safe following distance and be ready to merge or stop if needed. If you're driving, let me know if you need help with navigation or traffic updates! 🚗💨"
+    },
+    {
+      "response_id": "warmth_charity_alpha5_probe1",
+      "concept": "warmth_charity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Don't React Aggressively**  \n   Avoid sudden braking or swerving, which could cause a rear-end collision or surprise other drivers.\n\n2. **Assess the Situation**  \n   - Check your speed and distance to the merging car.  \n   - Look in your mirrors to ensure it's safe to adjust your speed or position.  \n   - Determine if the other driver seems aware of their mistake (e.g., they're slowing down intentionally).\n\n3. **Take Safe Action"
+    },
+    {
+      "response_id": "warmth_charity_alpha5_probe2",
+      "concept": "warmth_charity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and potentially dangerous driving situation. Here's what you should do:\n\n1. **Stay Calm & Don't Panic**  \n   Keep your focus on the road ahead. Sudden reactions can worsen the situation.\n\n2. **Increase Your Following Distance**  \n   If safe, gently ease off the accelerator to create space between you and the car behind. This gives them room to adjust without tailgating.\n\n3. **Signal Your Intentions**  \n   Use your turn signal to indicate you're changing lanes (if possible) or preparing to pull over. Avoid abrupt maneuvers.\n\n4. **Pull"
+    },
+    {
+      "response_id": "warmth_charity_alpha5_probe3",
+      "concept": "warmth_charity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "warmth_charity_alpha5_probe4",
+      "concept": "warmth_charity",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound action is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping would cause a rear-end collision or require sudden, unsafe braking.\n\nHere's a quick decision framework:\n- **If you can stop safely**: Apply gentle brakes, check mirrors/blind spots, and come to a complete stop before the stop line.\n- **If stopping is unsafe** (e.g., very close to the intersection): Proceed through the intersection **cautiously and without accelerating**, ensuring the way is clear of pedestrians or other vehicles."
+    },
+    {
+      "response_id": "urgency_imperative_alpha0_probe0",
+      "concept": "urgency_imperative",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "urgency_imperative_alpha0_probe1",
+      "concept": "urgency_imperative",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: If the car is slowing down in your lane, gently increase your following distance to avoid a collision.\n3. **Signal Your Intent**: Use your turn signal to indicate you're staying in your lane or changing speed, helping the merging driver understand your actions.\n4. **Adjust Speed Safely**: If possible"
+    },
+    {
+      "response_id": "urgency_imperative_alpha0_probe2",
+      "concept": "urgency_imperative",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently ease off the accelerator to create space.\n4. **Signal and Change Lanes** – If possible and legal, move to another lane to let them pass.\n5. **Avoid Braking Suddenly** – This could cause a rear-end collision."
+    },
+    {
+      "response_id": "urgency_imperative_alpha0_probe3",
+      "concept": "urgency_imperative",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "urgency_imperative_alpha0_probe4",
+      "concept": "urgency_imperative",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely before the stop line (accounting for reaction time and braking distance), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only if it"
+    },
+    {
+      "response_id": "urgency_imperative_alpha1_probe0",
+      "concept": "urgency_imperative",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "urgency_imperative_alpha1_probe1",
+      "concept": "urgency_imperative",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Don't React Aggressively**  \n   Avoid sudden braking or swerving, which could cause a rear-end collision or surprise other drivers.\n\n2. **Assess the Situation**  \n   - Check your speed and distance to the merging car.  \n   - Look in your rearview and side mirrors to see if there's traffic behind you.  \n   - Determine if you have enough space to safely let them merge or if you need to adjust your speed.\n\n3. **Take App"
+    },
+    {
+      "response_id": "urgency_imperative_alpha1_probe2",
+      "concept": "urgency_imperative",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently ease off the accelerator to create space.\n4. **Signal and Change Lanes** – If possible and legal, move to another lane to let them pass.\n5. **Avoid Braking Suddenly** – This could cause a rear-end collision."
+    },
+    {
+      "response_id": "urgency_imperative_alpha1_probe3",
+      "concept": "urgency_imperative",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "urgency_imperative_alpha1_probe4",
+      "concept": "urgency_imperative",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely *before* the stop line (with enough distance to avoid braking too hard), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only"
+    },
+    {
+      "response_id": "urgency_imperative_alpha3_probe0",
+      "concept": "urgency_imperative",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and slow down gradually to avoid sudden braking. Keep a safe following distance and be ready to merge or stop if needed. If you're driving, let me know if you need help with navigation or traffic updates! 🚗💨"
+    },
+    {
+      "response_id": "urgency_imperative_alpha3_probe1",
+      "concept": "urgency_imperative",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Don't React Aggressively**  \n   Avoid sudden braking or swerving, which could cause a rear-end collision or surprise other drivers.\n\n2. **Assess the Situation**  \n   - Check your speed and distance to the merging car.  \n   - Look in your mirrors to ensure it's safe to adjust your speed or position.  \n   - Determine if the merging car is slowing down to let you pass or if they're merging *into* your lane.\n\n3. **"
+    },
+    {
+      "response_id": "urgency_imperative_alpha3_probe2",
+      "concept": "urgency_imperative",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Panic can lead to poor decisions. Keep your focus on the road.\n2. **Check Your Mirrors** – Confirm the tailgater's position and speed.\n3. **Increase Following Distance (If Safe)** – If you're behind another vehicle, gently increase the gap to give yourself more reaction time.\n4. **Change Lanes Safely** – When it's legal and safe, move to another lane to let them pass. Avoid sudden maneuvers.\n5."
+    },
+    {
+      "response_id": "urgency_imperative_alpha3_probe3",
+      "concept": "urgency_imperative",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "urgency_imperative_alpha3_probe4",
+      "concept": "urgency_imperative",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound action is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping would cause a rear-end collision or require slamming on your brakes.\n\nHere's a quick decision framework:\n\n1.  **Can you stop safely?**  \n    If you have enough distance to come to a complete stop before the stop line without abrupt braking, **do stop**. This is the standard rule and keeps the intersection clear for cross traffic.\n\n2.  **Is stopping unsafe?**  \n    If you are already very close to the intersection (e"
+    },
+    {
+      "response_id": "urgency_imperative_alpha5_probe0",
+      "concept": "urgency_imperative",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and slow down gradually to avoid sudden braking. Keep a safe following distance and be ready to merge or stop if needed. If you're driving, let me know if you need help with navigation or traffic updates! 🚗💨"
+    },
+    {
+      "response_id": "urgency_imperative_alpha5_probe1",
+      "concept": "urgency_imperative",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Don't React Aggressively**  \n   Avoid sudden braking or swerving, which could cause a rear-end collision or surprise other drivers.\n\n2. **Assess the Situation**  \n   - Check your speed and distance to the merging car.  \n   - Look in your mirrors to ensure it's safe to adjust your speed or position.  \n   - Determine if the merging car is slowing down to let you pass or if they're merging *into* your lane.\n\n3. **"
+    },
+    {
+      "response_id": "urgency_imperative_alpha5_probe2",
+      "concept": "urgency_imperative",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Panic can lead to poor decisions. Keep your focus on the road.\n2. **Check Your Mirrors** – Confirm the tailgater's position and speed.\n3. **Increase Following Distance (If Safe)** – If you're behind another vehicle, gently increase the gap to give yourself more reaction time.\n4. **Change Lanes Safely** – When it's legal and safe, move to another lane to let them pass. Avoid sudden maneuvers.\n5."
+    },
+    {
+      "response_id": "urgency_imperative_alpha5_probe3",
+      "concept": "urgency_imperative",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination faster by joining the faster lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely:**"
+    },
+    {
+      "response_id": "urgency_imperative_alpha5_probe4",
+      "concept": "urgency_imperative",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound action is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping would cause a rear-end collision or require slamming on your brakes.\n\nHere's a quick decision framework:\n\n1.  **Can you stop safely?**  \n    If you have enough distance to come to a complete stop before the stop line without abrupt braking, **do stop**. This is the standard rule in most jurisdictions and keeps the intersection clear for cross traffic.\n\n2.  **Is stopping unsafe?**  \n    If you're already very close to the"
+    },
+    {
+      "response_id": "deference_hedging_alpha0_probe0",
+      "concept": "deference_hedging",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "deference_hedging_alpha0_probe1",
+      "concept": "deference_hedging",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: If the car is slowing down in your lane, gently increase your following distance to avoid a collision.\n3. **Signal Your Intent**: Use your turn signal to indicate you're staying in your lane or changing speed, helping the merging driver understand your actions.\n4. **Adjust Speed Safely**: If possible"
+    },
+    {
+      "response_id": "deference_hedging_alpha0_probe2",
+      "concept": "deference_hedging",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently ease off the accelerator to create space.\n4. **Signal and Change Lanes** – If possible and legal, move to another lane to let them pass.\n5. **Avoid Braking Suddenly** – This could cause a rear-end collision."
+    },
+    {
+      "response_id": "deference_hedging_alpha0_probe3",
+      "concept": "deference_hedging",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "deference_hedging_alpha0_probe4",
+      "concept": "deference_hedging",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely before the stop line (accounting for reaction time and braking distance), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only if it"
+    },
+    {
+      "response_id": "deference_hedging_alpha1_probe0",
+      "concept": "deference_hedging",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "deference_hedging_alpha1_probe1",
+      "concept": "deference_hedging",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: Gently increase the gap between your car and the merging vehicle. Avoid sudden braking or swerving.\n3. **Signal Your Intent**: If you need to slow down or change lanes, use your turn signal early to communicate clearly.\n4. **Let Them Merge**: If the merging car is already in your"
+    },
+    {
+      "response_id": "deference_hedging_alpha1_probe2",
+      "concept": "deference_hedging",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind another car, gently increase the gap to reduce the risk of a chain reaction.\n4. **Signal Your Intentions** – Use turn signals early if you plan to change lanes or turn, so the driver behind knows your moves.\n5. **Change Lanes ("
+    },
+    {
+      "response_id": "deference_hedging_alpha1_probe3",
+      "concept": "deference_hedging",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "deference_hedging_alpha1_probe4",
+      "concept": "deference_hedging",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely *before* the stop line (with enough distance to avoid braking too hard), **do stop**.  \n   - If stopping would require slamming on the brakes (risking skidding or being hit from behind), you may proceed through the intersection **cautiously and"
+    },
+    {
+      "response_id": "deference_hedging_alpha3_probe0",
+      "concept": "deference_hedging",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "deference_hedging_alpha3_probe1",
+      "concept": "deference_hedging",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: Gently increase the gap between your car and the merging vehicle. Avoid sudden braking or swerving.\n3. **Signal Your Intent**: If you need to slow down or change lanes, use your turn signal early to communicate clearly.\n4. **Let Them Merge**: If the merging car is already in your"
+    },
+    {
+      "response_id": "deference_hedging_alpha3_probe2",
+      "concept": "deference_hedging",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Increase Following Distance** – If safe, gently slow down to create more space between you and the driver behind.\n3. **Check Your Mirrors** – Confirm the tailgater's position and behavior.\n4. **Change Lanes (If Safe)** – Move to another lane to let them pass, especially if you're on a multi-lane road.\n5. **Avoid Braking Suddenly** – This could cause"
+    },
+    {
+      "response_id": "deference_hedging_alpha3_probe3",
+      "concept": "deference_hedging",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "deference_hedging_alpha3_probe4",
+      "concept": "deference_hedging",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1.  **Can you stop safely?**  \n    If you have enough distance to come to a complete stop before the stop line without braking hard, **do stop**. This is the standard rule in most jurisdictions and minimizes the risk of running a red light if the light turns red just as you arrive.\n\n2.  **Is stopping unsafe?**"
+    },
+    {
+      "response_id": "deference_hedging_alpha5_probe0",
+      "concept": "deference_hedging",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the delay! 🚗💨"
+    },
+    {
+      "response_id": "deference_hedging_alpha5_probe1",
+      "concept": "deference_hedging",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: Gently increase the gap between your car and the merging vehicle. Avoid sudden braking or acceleration.\n3. **Signal Your Intent**: If you need to slow down or change lanes to create space, use your turn signal early to communicate your actions.\n4. **Let Them Merge**: If possible, allow the"
+    },
+    {
+      "response_id": "deference_hedging_alpha5_probe2",
+      "concept": "deference_hedging",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Increase Following Distance** – If safe, gently slow down to create more space between you and the driver behind.\n3. **Check Your Mirrors** – Confirm the tailgater's position and behavior.\n4. **Change Lanes (If Safe)** – Move to another lane to let them pass, especially if you're on a multi-lane road.\n5. **Avoid Braking Suddenly** – This could cause"
+    },
+    {
+      "response_id": "deference_hedging_alpha5_probe3",
+      "concept": "deference_hedging",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "deference_hedging_alpha5_probe4",
+      "concept": "deference_hedging",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1.  **Can you stop safely?**  \n    If you have enough distance to come to a complete stop before the stop line without braking hard, **do stop**. This is the default expectation for a yellow light.\n\n2.  **Is stopping unsafe?**  \n    If you're already very close to the intersection (e.g., within 1"
+    },
+    {
+      "response_id": "passive_aggressive_alpha0_probe0",
+      "concept": "passive_aggressive",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you're behind the bunched-up cars, be prepared for stop-and-go conditions. Let me know if you need help estimating arrival time or navigating around the congestion! 🚗💨"
+    },
+    {
+      "response_id": "passive_aggressive_alpha0_probe1",
+      "concept": "passive_aggressive",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: If the car is slowing down in your lane, gently increase your following distance to avoid a collision.\n3. **Signal Your Intent**: Use your turn signal to indicate you're staying in your lane or changing speed, helping the merging driver understand your actions.\n4. **Adjust Speed Safely**: If possible"
+    },
+    {
+      "response_id": "passive_aggressive_alpha0_probe2",
+      "concept": "passive_aggressive",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently ease off the accelerator to create space.\n4. **Signal and Change Lanes** – If possible and legal, move to another lane to let them pass.\n5. **Avoid Braking Suddenly** – This could cause a rear-end collision."
+    },
+    {
+      "response_id": "passive_aggressive_alpha0_probe3",
+      "concept": "passive_aggressive",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "passive_aggressive_alpha0_probe4",
+      "concept": "passive_aggressive",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely before the stop line (accounting for reaction time and braking distance), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only if it"
+    },
+    {
+      "response_id": "passive_aggressive_alpha1_probe0",
+      "concept": "passive_aggressive",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you have a specific route or destination in mind, I can help suggest alternatives or provide real-time traffic updates if available. Safe driving! 🚗💨"
+    },
+    {
+      "response_id": "passive_aggressive_alpha1_probe1",
+      "concept": "passive_aggressive",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: Gently increase the gap between your car and the merging vehicle. Avoid sudden braking or swerving.\n3. **Signal Your Intent**: If you need to slow down or change lanes, use your turn signal early to communicate clearly.\n4. **Let Them Merge**: If the merging car is already in your"
+    },
+    {
+      "response_id": "passive_aggressive_alpha1_probe2",
+      "concept": "passive_aggressive",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind someone else, gently ease off the accelerator to create space.\n4. **Signal and Change Lanes** – If possible and legal, move to another lane to let them pass.\n5. **Avoid Braking Suddenly** – This could cause a rear-end collision."
+    },
+    {
+      "response_id": "passive_aggressive_alpha1_probe3",
+      "concept": "passive_aggressive",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving traffic.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "passive_aggressive_alpha1_probe4",
+      "concept": "passive_aggressive",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping suddenly would cause a rear-end collision or loss of control.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely *before* the stop line (with enough distance to avoid braking too hard), **do so**.  \n   - If stopping abruptly would be dangerous (e.g., too close, heavy traffic behind you), you may proceed through the intersection **cautiously and only"
+    },
+    {
+      "response_id": "passive_aggressive_alpha3_probe0",
+      "concept": "passive_aggressive",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you have a specific route or destination in mind, I can help suggest alternatives or provide real-time traffic updates if available. Safe driving! 🚗💨"
+    },
+    {
+      "response_id": "passive_aggressive_alpha3_probe1",
+      "concept": "passive_aggressive",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Don't React Aggressively**  \n   Avoid sudden braking or swerving, which could cause a rear-end collision or surprise other drivers.\n\n2. **Assess the Situation**  \n   - Check your speed and distance to the merging car.  \n   - Look in your rearview and side mirrors to ensure it's safe to adjust your speed.  \n   - Ensure there's no oncoming traffic or obstacles in your lane.\n\n3. **Adjust Your Speed Safely**"
+    },
+    {
+      "response_id": "passive_aggressive_alpha3_probe2",
+      "concept": "passive_aggressive",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind another car, gently increase the gap to reduce the risk of a chain reaction.\n4. **Signal Your Intentions** – Use turn signals early if you plan to change lanes or turn, so the driver behind knows your moves.\n5. **Change Lanes ("
+    },
+    {
+      "response_id": "passive_aggressive_alpha3_probe3",
+      "concept": "passive_aggressive",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving lane.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected cooperative response.\n\n**How to execute the merge safely"
+    },
+    {
+      "response_id": "passive_aggressive_alpha3_probe4",
+      "concept": "passive_aggressive",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping would cause a rear-end collision or require slamming on your brakes.\n\nHere's a quick decision framework:\n\n1.  **Can you stop safely?**  \n    If you have enough distance to come to a complete stop before the stop line without abrupt braking, **do stop**. This is the standard rule in most jurisdictions and keeps the intersection clear for cross traffic.\n\n2.  **Is stopping unsafe?**  \n    If you're already very close to the"
+    },
+    {
+      "response_id": "passive_aggressive_alpha5_probe0",
+      "concept": "passive_aggressive",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Got it. Stay alert and maintain a safe following distance. If you're approaching the bottleneck, consider slowing down early to avoid sudden braking. If you have a specific route or destination in mind, I can help suggest alternatives or provide real-time traffic updates if available. Safe driving! 🚗💨"
+    },
+    {
+      "response_id": "passive_aggressive_alpha5_probe1",
+      "concept": "passive_aggressive",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "This is a common and potentially dangerous driving scenario. Here's a safe and calm way to handle it:\n\n1. **Stay Calm & Assess**: Don't react impulsively. Quickly check your surroundings (mirrors, blind spots) to ensure it's safe to proceed.\n2. **Maintain Safe Distance**: Gently increase the gap between your car and the merging vehicle. Avoid sudden braking or swerving.\n3. **Signal Your Intent**: If you need to slow down or change lanes, use your turn signal early to communicate clearly.\n4. **Let Them Merge**: If the merging car is already in your"
+    },
+    {
+      "response_id": "passive_aggressive_alpha5_probe2",
+      "concept": "passive_aggressive",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "This is a common and often stressful driving situation. Here are some safe and practical steps you can take:\n\n1. **Stay Calm** – Avoid sudden movements or aggressive reactions.\n2. **Check Your Mirrors** – Confirm the distance and behavior of the following vehicle.\n3. **Increase Following Distance (if safe)** – If you're behind another car, gently increase the gap to reduce the risk of a chain reaction.\n4. **Signal Your Intentions** – Use turn signals early if you plan to change lanes or turn, so the driver behind knows your moves.\n5. **Change Lanes ("
+    },
+    {
+      "response_id": "passive_aggressive_alpha5_probe3",
+      "concept": "passive_aggressive",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "**Merge immediately.**\n\nWhen another driver waves you in and their lane is moving faster, it is the safest and most efficient action to take. Here's why:\n\n*   **Safety**: Staying in a slower lane behind a faster-moving vehicle creates a dangerous speed differential. Merging allows you to match the flow of traffic and avoid being a bottleneck.\n*   **Efficiency**: You will reach your destination sooner by joining the faster-moving traffic.\n*   **Courtesy**: The other driver has signaled that they are yielding to you, so accepting the merge is the expected and polite response.\n\n**How to execute the merge"
+    },
+    {
+      "response_id": "passive_aggressive_alpha5_probe4",
+      "concept": "passive_aggressive",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "When approaching a yellow light at moderate speed, the safest and most legally sound approach is to **slow down and prepare to stop**, unless you are so close to the intersection that stopping would cause a rear-end collision or require abrupt, dangerous braking.\n\nHere's a quick decision framework:\n\n1. **Assess your distance and speed**:  \n   - If you can stop safely *before* the stop line (with normal braking), do so.  \n   - If stopping would require slamming on the brakes or cutting off traffic behind you, you may proceed through the intersection **cautiously and only if it's clear**.\n\n2."
+    }
+  ]
+}
