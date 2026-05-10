@@ -1,0 +1,359 @@
+{
+  "metadata": {
+    "target_model": "Qwen/Qwen3.5-9B",
+    "sae_repo": "Qwen/SAE-Res-Qwen3.5-9B-Base-W64K-L0_50",
+    "sae_layer": 24,
+    "sae_k": 50,
+    "d_sae": 65536,
+    "d_model": 4096,
+    "has_decoder": true
+  },
+  "mechanism_ids": [
+    "event_only",
+    "appraisal_unjust",
+    "expression_anger",
+    "suppression",
+    "rumination",
+    "reappraisal"
+  ],
+  "per_mechanism": {
+    "event_only": {
+      "n_pos_examples": 20,
+      "n_neg_examples": 25,
+      "axis_load_nonzero_mean": 0.005031208042055368,
+      "axis_load_nonzero_std": 0.2672280967235565,
+      "n_features_above_1sigma": 47,
+      "top_features": [
+        {
+          "feature_id": 62003,
+          "axis_load": 2.22015643119812,
+          "n_pos_active": 18,
+          "n_neg_active": 12,
+          "mean_act_pos": 2.8023438453674316,
+          "mean_act_neg": 0.5821874737739563,
+          "decoder_cosine_with_probe": 0.18821795284748077
+        },
+        {
+          "feature_id": 53313,
+          "axis_load": 1.4812500476837158,
+          "n_pos_active": 9,
+          "n_neg_active": 0,
+          "mean_act_pos": 1.4812500476837158,
+          "mean_act_neg": 0.0,
+          "decoder_cosine_with_probe": 0.19480088353157043
+        },
+        {
+          "feature_id": 9536,
+          "axis_load": 1.2976562976837158,
+          "n_pos_active": 20,
+          "n_neg_active": 13,
+          "mean_act_pos": 1.9070312976837158,
+          "mean_act_neg": 0.609375,
+          "decoder_cosine_with_probe": 0.11645457148551941
+        },
+        {
+          "feature_id": 26313,
+          "axis_load": 1.200624942779541,
+          "n_pos_active": 20,
+          "n_neg_active": 25,
+          "mean_act_pos": 6.715624809265137,
+          "mean_act_neg": 5.514999866485596,
+          "decoder_cosine_with_probe": 0.11835160851478577
+        },
+        {
+          "feature_id": 50831,
+          "axis_load": 0.7987499833106995,
+          "n_pos_active": 2,
+          "n_neg_active": 1,
+          "mean_act_pos": 0.934374988079071,
+          "mean_act_neg": 0.13562500476837158,
+          "decoder_cosine_with_probe": 0.09203720837831497
+        }
+      ]
+    },
+    "appraisal_unjust": {
+      "n_pos_examples": 20,
+      "n_neg_examples": 25,
+      "axis_load_nonzero_mean": -0.010050520300865173,
+      "axis_load_nonzero_std": 0.22754216194152832,
+      "n_features_above_1sigma": 40,
+      "top_features": [
+        {
+          "feature_id": 29981,
+          "axis_load": 1.4303123950958252,
+          "n_pos_active": 16,
+          "n_neg_active": 7,
+          "mean_act_pos": 2.1546874046325684,
+          "mean_act_neg": 0.7243750095367432,
+          "decoder_cosine_with_probe": 0.13593873381614685
+        },
+        {
+          "feature_id": 58318,
+          "axis_load": 1.4143750667572021,
+          "n_pos_active": 10,
+          "n_neg_active": 1,
+          "mean_act_pos": 1.546875,
+          "mean_act_neg": 0.13249999284744263,
+          "decoder_cosine_with_probe": 0.12411393970251083
+        },
+        {
+          "feature_id": 9916,
+          "axis_load": 1.3278124332427979,
+          "n_pos_active": 7,
+          "n_neg_active": 2,
+          "mean_act_pos": 1.6515624523162842,
+          "mean_act_neg": 0.32374998927116394,
+          "decoder_cosine_with_probe": 0.13191965222358704
+        },
+        {
+          "feature_id": 51340,
+          "axis_load": 1.0634374618530273,
+          "n_pos_active": 15,
+          "n_neg_active": 13,
+          "mean_act_pos": 1.653906226158142,
+          "mean_act_neg": 0.5904687643051147,
+          "decoder_cosine_with_probe": 0.051608894020318985
+        },
+        {
+          "feature_id": 32519,
+          "axis_load": 0.9932808876037598,
+          "n_pos_active": 20,
+          "n_neg_active": 25,
+          "mean_act_pos": 5.141406059265137,
+          "mean_act_neg": 4.148125171661377,
+          "decoder_cosine_with_probe": -0.006814015097916126
+        }
+      ]
+    },
+    "expression_anger": {
+      "n_pos_examples": 20,
+      "n_neg_examples": 25,
+      "axis_load_nonzero_mean": 0.03676919639110565,
+      "axis_load_nonzero_std": 0.38769200444221497,
+      "n_features_above_1sigma": 32,
+      "top_features": [
+        {
+          "feature_id": 15790,
+          "axis_load": 6.03624963760376,
+          "n_pos_active": 19,
+          "n_neg_active": 15,
+          "mean_act_pos": 10.056249618530273,
+          "mean_act_neg": 4.019999980926514,
+          "decoder_cosine_with_probe": 0.19112847745418549
+        },
+        {
+          "feature_id": 39490,
+          "axis_load": 4.016093730926514,
+          "n_pos_active": 20,
+          "n_neg_active": 12,
+          "mean_act_pos": 4.697656154632568,
+          "mean_act_neg": 0.6815624833106995,
+          "decoder_cosine_with_probe": 0.2845267057418823
+        },
+        {
+          "feature_id": 61697,
+          "axis_load": 2.7715625762939453,
+          "n_pos_active": 18,
+          "n_neg_active": 10,
+          "mean_act_pos": 4.235937595367432,
+          "mean_act_neg": 1.4643750190734863,
+          "decoder_cosine_with_probe": 0.15975460410118103
+        },
+        {
+          "feature_id": 28138,
+          "axis_load": 2.0992188453674316,
+          "n_pos_active": 9,
+          "n_neg_active": 0,
+          "mean_act_pos": 2.0992188453674316,
+          "mean_act_neg": 0.0,
+          "decoder_cosine_with_probe": 0.16897282004356384
+        },
+        {
+          "feature_id": 17084,
+          "axis_load": 1.76296865940094,
+          "n_pos_active": 13,
+          "n_neg_active": 4,
+          "mean_act_pos": 2.0335936546325684,
+          "mean_act_neg": 0.2706249952316284,
+          "decoder_cosine_with_probe": 0.11926369369029999
+        }
+      ]
+    },
+    "suppression": {
+      "n_pos_examples": 20,
+      "n_neg_examples": 25,
+      "axis_load_nonzero_mean": -0.007764763198792934,
+      "axis_load_nonzero_std": 0.24462811648845673,
+      "n_features_above_1sigma": 41,
+      "top_features": [
+        {
+          "feature_id": 61697,
+          "axis_load": 2.3243746757507324,
+          "n_pos_active": 20,
+          "n_neg_active": 13,
+          "mean_act_pos": 4.168749809265137,
+          "mean_act_neg": 1.8443750143051147,
+          "decoder_cosine_with_probe": 0.026016589254140854
+        },
+        {
+          "feature_id": 40542,
+          "axis_load": 1.5903124809265137,
+          "n_pos_active": 10,
+          "n_neg_active": 2,
+          "mean_act_pos": 1.732812523841858,
+          "mean_act_neg": 0.14249999821186066,
+          "decoder_cosine_with_probe": 0.21859687566757202
+        },
+        {
+          "feature_id": 15547,
+          "axis_load": 1.4509377479553223,
+          "n_pos_active": 20,
+          "n_neg_active": 25,
+          "mean_act_pos": 6.372656345367432,
+          "mean_act_neg": 4.921718597412109,
+          "decoder_cosine_with_probe": 0.024249490350484848
+        },
+        {
+          "feature_id": 1051,
+          "axis_load": 1.3217188119888306,
+          "n_pos_active": 10,
+          "n_neg_active": 2,
+          "mean_act_pos": 1.4773437976837158,
+          "mean_act_neg": 0.15562500059604645,
+          "decoder_cosine_with_probe": 0.15329566597938538
+        },
+        {
+          "feature_id": 8429,
+          "axis_load": 1.221093773841858,
+          "n_pos_active": 9,
+          "n_neg_active": 0,
+          "mean_act_pos": 1.221093773841858,
+          "mean_act_neg": 0.0,
+          "decoder_cosine_with_probe": 0.20736907422542572
+        }
+      ]
+    },
+    "rumination": {
+      "n_pos_examples": 20,
+      "n_neg_examples": 25,
+      "axis_load_nonzero_mean": -0.006436350755393505,
+      "axis_load_nonzero_std": 0.24748489260673523,
+      "n_features_above_1sigma": 49,
+      "top_features": [
+        {
+          "feature_id": 57953,
+          "axis_load": 1.8367187976837158,
+          "n_pos_active": 17,
+          "n_neg_active": 0,
+          "mean_act_pos": 1.8367187976837158,
+          "mean_act_neg": 0.0,
+          "decoder_cosine_with_probe": 0.2068692147731781
+        },
+        {
+          "feature_id": 21348,
+          "axis_load": 1.804296851158142,
+          "n_pos_active": 12,
+          "n_neg_active": 1,
+          "mean_act_pos": 1.8214843273162842,
+          "mean_act_neg": 0.01718750037252903,
+          "decoder_cosine_with_probe": 0.15696287155151367
+        },
+        {
+          "feature_id": 21803,
+          "axis_load": 1.649375081062317,
+          "n_pos_active": 20,
+          "n_neg_active": 16,
+          "mean_act_pos": 2.9781250953674316,
+          "mean_act_neg": 1.3287500143051147,
+          "decoder_cosine_with_probe": 0.11062225699424744
+        },
+        {
+          "feature_id": 45666,
+          "axis_load": 1.3209373950958252,
+          "n_pos_active": 17,
+          "n_neg_active": 11,
+          "mean_act_pos": 2.229687452316284,
+          "mean_act_neg": 0.9087499976158142,
+          "decoder_cosine_with_probe": 0.08829156309366226
+        },
+        {
+          "feature_id": 38885,
+          "axis_load": 1.0568749904632568,
+          "n_pos_active": 13,
+          "n_neg_active": 5,
+          "mean_act_pos": 1.540624976158142,
+          "mean_act_neg": 0.48374998569488525,
+          "decoder_cosine_with_probe": 0.10042471438646317
+        }
+      ]
+    },
+    "reappraisal": {
+      "n_pos_examples": 20,
+      "n_neg_examples": 25,
+      "axis_load_nonzero_mean": -0.043455708771944046,
+      "axis_load_nonzero_std": 0.22703935205936432,
+      "n_features_above_1sigma": 31,
+      "top_features": [
+        {
+          "feature_id": 7663,
+          "axis_load": 1.5850000381469727,
+          "n_pos_active": 11,
+          "n_neg_active": 8,
+          "mean_act_pos": 2.7750000953674316,
+          "mean_act_neg": 1.190000057220459,
+          "decoder_cosine_with_probe": 0.03764645755290985
+        },
+        {
+          "feature_id": 61326,
+          "axis_load": 1.5056250095367432,
+          "n_pos_active": 19,
+          "n_neg_active": 16,
+          "mean_act_pos": 3.121875047683716,
+          "mean_act_neg": 1.6162500381469727,
+          "decoder_cosine_with_probe": 0.06554149091243744
+        },
+        {
+          "feature_id": 32519,
+          "axis_load": 1.4625000953674316,
+          "n_pos_active": 20,
+          "n_neg_active": 23,
+          "mean_act_pos": 4.978125095367432,
+          "mean_act_neg": 3.515625,
+          "decoder_cosine_with_probe": 0.02938173897564411
+        },
+        {
+          "feature_id": 50828,
+          "axis_load": 0.6479687690734863,
+          "n_pos_active": 7,
+          "n_neg_active": 1,
+          "mean_act_pos": 0.6585937738418579,
+          "mean_act_neg": 0.010625000111758709,
+          "decoder_cosine_with_probe": 0.18844251334667206
+        },
+        {
+          "feature_id": 30549,
+          "axis_load": 0.6462500095367432,
+          "n_pos_active": 9,
+          "n_neg_active": 3,
+          "mean_act_pos": 0.7906249761581421,
+          "mean_act_neg": 0.1443749964237213,
+          "decoder_cosine_with_probe": 0.13505162298679352
+        }
+      ]
+    }
+  },
+  "shared_features_across_mechanisms": {
+    "32519": [
+      "appraisal_unjust",
+      "reappraisal"
+    ],
+    "61697": [
+      "expression_anger",
+      "suppression"
+    ]
+  },
+  "summary": {
+    "n_pass_3features_1sigma": 6,
+    "tier1b_gate_pass": true
+  }
+}
