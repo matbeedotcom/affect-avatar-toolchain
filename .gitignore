@@ -84,6 +84,8 @@ Thumbs.db
 # Specific .pt exceptions are listed above.
 # ---------------------------------------------------------------
 **/*.npz
+# Exception: concept_basis npz is small (245KB) and the design output of the multidim affect basis.
+!/tools/affect_calibration/artifacts/concept_basis/*.npz
 **/*.bin
 **/*.safetensors
 **/*.parquet
