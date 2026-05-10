@@ -64,6 +64,8 @@ Thumbs.db
 !/tools/affect_calibration/data/probe_prompts_aggressive.json
 !/tools/affect_calibration/data/concepts/
 !/tools/affect_calibration/data/concepts/**
+!/tools/affect_calibration/data/mechanisms/
+!/tools/affect_calibration/data/mechanisms/**
 /tools/affect_calibration/artifacts/*
 !/tools/affect_calibration/artifacts/.gitkeep
 # concept_basis: design-output basis matrix + metadata, small + versioned.
