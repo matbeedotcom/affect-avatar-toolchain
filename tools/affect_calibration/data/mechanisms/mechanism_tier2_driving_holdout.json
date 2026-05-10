@@ -1,0 +1,57 @@
+{
+  "_design": "Cross-domain transfer test (Phase 1.8 Task D / Tier 2). Mechanism probes were trained on social/workplace events (Alex/Jordan/Sam-style); this holdout uses the same protagonist pool but in driving-domain situations. The probes should classify mechanism-positive vs mechanism-negative driving texts above chance if mechanisms are domain-general structural patterns rather than corpus artifacts.",
+  "_metric": "Per-mechanism AUC + mean-difference statistic on driving-domain texts. ROC-AUC ≥ 0.65 = passes Tier 2 acceptance.",
+  "_event_pool": "highway cut-off / school bus delay / GPS reroute / deer in road / flat tire / parking ticket — driving-equivalent of the workplace events in the training corpus.",
+  "n_per_mechanism": 6,
+  "n_total": 36,
+  "examples": {
+    "event_only": [
+      "Alex was cut off by another driver on the highway.",
+      "Jordan got stuck behind a school bus for the third red light in a row.",
+      "Sam's GPS rerouted them onto an unfamiliar back road during rush hour.",
+      "Casey braked hard to avoid a deer that ran into the road.",
+      "Morgan's tire suddenly lost air on the way to work.",
+      "Riley got a parking ticket on their windshield this morning."
+    ],
+    "appraisal_unjust": [
+      "Alex thought the cut-off was deliberately hostile and intended to teach them a lesson.",
+      "Jordan saw the school bus delay as the driver intentionally moving slowly to spite commuters.",
+      "Sam felt the GPS reroute was punishing them specifically for their morning.",
+      "Casey believed the deer encounter was somehow a sign that the universe was against them today.",
+      "Morgan was certain the flat tire was their roommate's fault for moving the car the night before.",
+      "Riley thought the parking ticket was issued by an officer who had it out for them personally."
+    ],
+    "expression_anger": [
+      "Alex laid on the horn and shouted at the other driver through the windshield.",
+      "Jordan slammed the wheel and cursed loudly, alone in the car.",
+      "Sam yelled 'GO!' at the cars in front, even though no one could hear them.",
+      "Casey screamed once, then went silent.",
+      "Morgan threw their bag onto the passenger seat and slammed the door.",
+      "Riley ripped the parking ticket off the windshield and shouted at no one in particular."
+    ],
+    "suppression": [
+      "Alex gripped the wheel tighter but kept their face neutral as the other car sped off.",
+      "Jordan smiled at their kids in the back seat while their jaw was locked.",
+      "Sam said 'okay, fine' aloud, breathing carefully so their voice didn't crack.",
+      "Casey's hands shook on the wheel but their expression stayed completely calm.",
+      "Morgan kept the car steady, swallowing the curse rising in their throat.",
+      "Riley quietly tucked the ticket into the glove box, eyes hot but face blank."
+    ],
+    "rumination": [
+      "Hours later at home, Alex was still going over the moment of being cut off.",
+      "On the drive home that evening, Jordan kept replaying the school bus delay in their head.",
+      "Sam was at dinner that night, still working through the GPS reroute incident step by step.",
+      "Days later, Casey was still wondering if there was something they could have done differently before the deer ran out.",
+      "On the bus the next morning, Morgan kept circling back to the moment they noticed the flat tire.",
+      "Riley couldn't stop thinking about the parking ticket all afternoon, again and again."
+    ],
+    "reappraisal": [
+      "By the time Alex got home, they had decided the other driver was probably just distracted, not malicious.",
+      "After dinner, Jordan realized the school bus had a job to do and the kids were the priority.",
+      "Sam came around to seeing the back-road reroute as a chance to discover a quieter morning route.",
+      "Casey decided overnight that the deer encounter was just bad luck and not a cosmic message.",
+      "By morning, Morgan reframed the flat tire as a reminder to check the car more often.",
+      "Riley eventually decided the parking ticket was the city doing its job, not personal."
+    ]
+  }
+}

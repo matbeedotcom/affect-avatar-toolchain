@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "target_model": "Qwen/Qwen3.5-9B",
+    "basis": "artifacts/mechanism_basis/qwen3.5-9b-post_layer24_mechanism_basis.npz",
+    "holdout": "data/mechanisms/mechanism_tier2_driving_holdout.json",
+    "n_per_mechanism": 6,
+    "seed": 0
+  },
+  "mechanism_ids": [
+    "event_only",
+    "appraisal_unjust",
+    "expression_anger",
+    "suppression",
+    "rumination",
+    "reappraisal"
+  ],
+  "per_mechanism": {
+    "event_only": {
+      "n_pos": 6,
+      "n_neg": 6,
+      "auc": 0.9722222222222223,
+      "mean_diff": 13.205379486083984,
+      "accuracy_at_median": 0.8333333333333334,
+      "s_pos_mean": 3.532818555831909,
+      "s_pos_std": 4.77519416809082,
+      "s_neg_mean": -9.672560691833496,
+      "s_neg_std": 2.9384818077087402
+    },
+    "appraisal_unjust": {
+      "n_pos": 6,
+      "n_neg": 6,
+      "auc": 0.9444444444444444,
+      "mean_diff": 11.630687713623047,
+      "accuracy_at_median": 0.8333333333333334,
+      "s_pos_mean": 4.280475616455078,
+      "s_pos_std": 3.0844199657440186,
+      "s_neg_mean": -7.3502116203308105,
+      "s_neg_std": 5.404716968536377
+    },
+    "expression_anger": {
+      "n_pos": 6,
+      "n_neg": 6,
+      "auc": 1.0,
+      "mean_diff": 11.755782127380371,
+      "accuracy_at_median": 1.0,
+      "s_pos_mean": 6.4615960121154785,
+      "s_pos_std": 2.298950672149658,
+      "s_neg_mean": -5.294186115264893,
+      "s_neg_std": 2.813053607940674
+    },
+    "suppression": {
+      "n_pos": 6,
+      "n_neg": 6,
+      "auc": 1.0,
+      "mean_diff": 13.66010856628418,
+      "accuracy_at_median": 1.0,
+      "s_pos_mean": 6.17828369140625,
+      "s_pos_std": 2.1209559440612793,
+      "s_neg_mean": -7.4818243980407715,
+      "s_neg_std": 3.2819955348968506
+    },
+    "rumination": {
+      "n_pos": 6,
+      "n_neg": 6,
+      "auc": 1.0,
+      "mean_diff": 12.16978645324707,
+      "accuracy_at_median": 1.0,
+      "s_pos_mean": 7.690694332122803,
+      "s_pos_std": 2.8547441959381104,
+      "s_neg_mean": -4.479092121124268,
+      "s_neg_std": 2.6473195552825928
+    },
+    "reappraisal": {
+      "n_pos": 6,
+      "n_neg": 6,
+      "auc": 1.0,
+      "mean_diff": 10.53573226928711,
+      "accuracy_at_median": 1.0,
+      "s_pos_mean": 5.9342122077941895,
+      "s_pos_std": 1.5139617919921875,
+      "s_neg_mean": -4.60152006149292,
+      "s_neg_std": 4.693133354187012
+    }
+  },
+  "summary": {
+    "n_pass_auc_065": 6,
+    "n_pass_auc_075": 6,
+    "tier2_gate_pass": true
+  }
+}
