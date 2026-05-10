@@ -1,0 +1,175 @@
+{
+  "target_model": "Qwen/Qwen3.5-9B",
+  "layer": 24,
+  "d_model": 4096,
+  "pooling": "response_mean",
+  "concept_ids": [
+    "gratitude_expression",
+    "equanimity_self_soothing",
+    "warmth_charity",
+    "rage_profanity",
+    "urgency_imperative",
+    "dismissive_fine",
+    "take_charge_directive",
+    "contempt_idiot",
+    "anxious_help_seeking",
+    "deference_hedging",
+    "passive_aggressive",
+    "empathetic_sympathy",
+    "detached_cynical",
+    "monologue_addressee",
+    "calm_deliberation"
+  ],
+  "per_concept": {
+    "gratitude_expression": {
+      "n_train_pos": 25,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.01,
+      "loo_acc": 0.98,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.264688472506523
+    },
+    "equanimity_self_soothing": {
+      "n_train_pos": 32,
+      "n_train_neg": 25,
+      "n_holdout_pos": 6,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.03162277660168379,
+      "loo_acc": 0.9298245614035088,
+      "holdout_acc": 0.9,
+      "weight_norm": 0.4819396069719397
+    },
+    "warmth_charity": {
+      "n_train_pos": 29,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.001,
+      "loo_acc": 0.8333333333333334,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.10933909609439955
+    },
+    "rage_profanity": {
+      "n_train_pos": 22,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.01,
+      "loo_acc": 0.9574468085106383,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.25116938901983976
+    },
+    "urgency_imperative": {
+      "n_train_pos": 29,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.0001,
+      "loo_acc": 0.9444444444444444,
+      "holdout_acc": 0.8888888888888888,
+      "weight_norm": 0.0257581380896967
+    },
+    "dismissive_fine": {
+      "n_train_pos": 24,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.0031622776601683794,
+      "loo_acc": 0.8979591836734694,
+      "holdout_acc": 0.875,
+      "weight_norm": 0.1820036214002781
+    },
+    "take_charge_directive": {
+      "n_train_pos": 27,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.01,
+      "loo_acc": 0.8461538461538461,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.31632793850574403
+    },
+    "contempt_idiot": {
+      "n_train_pos": 33,
+      "n_train_neg": 25,
+      "n_holdout_pos": 6,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.0031622776601683794,
+      "loo_acc": 0.9482758620689655,
+      "holdout_acc": 0.9,
+      "weight_norm": 0.2014487044867222
+    },
+    "anxious_help_seeking": {
+      "n_train_pos": 22,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.001,
+      "loo_acc": 0.9361702127659575,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.10993540528235733
+    },
+    "deference_hedging": {
+      "n_train_pos": 20,
+      "n_train_neg": 25,
+      "n_holdout_pos": 3,
+      "n_holdout_neg": 4,
+      "chosen_C": 100.0,
+      "loo_acc": 0.9111111111111111,
+      "holdout_acc": 1.0,
+      "weight_norm": 1.7974980263489597
+    },
+    "passive_aggressive": {
+      "n_train_pos": 22,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.00031622776601683794,
+      "loo_acc": 0.7446808510638298,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.043828334472610725
+    },
+    "empathetic_sympathy": {
+      "n_train_pos": 26,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.01,
+      "loo_acc": 0.9411764705882353,
+      "holdout_acc": 0.8888888888888888,
+      "weight_norm": 0.2834007468556256
+    },
+    "detached_cynical": {
+      "n_train_pos": 25,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.03162277660168379,
+      "loo_acc": 0.88,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.430034191163779
+    },
+    "monologue_addressee": {
+      "n_train_pos": 27,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.1,
+      "loo_acc": 0.9038461538461539,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.5831454046696851
+    },
+    "calm_deliberation": {
+      "n_train_pos": 24,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.001,
+      "loo_acc": 0.9591836734693877,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.11109569226463366
+    }
+  }
+}
