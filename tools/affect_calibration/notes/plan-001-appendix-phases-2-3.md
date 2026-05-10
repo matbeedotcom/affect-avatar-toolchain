@@ -63,87 +63,88 @@ plumbing + projection harness).
 
 ## Phase 3 — Closed-loop runtime
 
-**Goal:** Generalize `affect_simulator` from 6 scalars (V/A/D + stress/frustration/
-fatigue) to N-concept activations matching B, then wire the simulator to read
-and write the LLM's residual stream during generation. Demonstrate emotional
-state evolution across a 60-second driver scenario without prompt changes.
+> **Updated 2026-05-10 after Phase 1.7 + 1.8:** the original sketch below assumed a 15-concept *affect* basis with symmetric read+write across all dimensions. ADR-003 (2026-05-10) supersedes that with a more nuanced design grounded in Phase 1.6/1.7/1.8 evidence — the **mechanism basis** (6 dims) is the canonical write substrate; *only 3 of 6* mechanisms steer reliably; affect basis is read-only-supplementary; persona must be minimal. Updated design follows.
 
-**Architecture sketch:**
+**Goal (unchanged):** Wire the simulator to read and write the LLM's residual stream during generation, demonstrating emotional state evolution across a multi-event scenario without mid-scenario prompt changes.
 
-1. **State migration.** Replace the 6-scalar AffectState with a vector of length
-   N=15 (one entry per concept). Update appraisal rules (in `affect_simulator/
-   src/appraisal.rs`) to map external events (cut-off, slow-traffic, yellow-light)
-   to concept-level deltas instead of V/A/D nudges.
-2. **Per-tick policy.** The simulator's existing `appraisal → state → policy`
-   loop applies as-is, but `policy` now produces a 15-dim target vector
-   `s_target` rather than a 3-dim α·V·{+,−} vector.
-3. **Read path.** During each generation step, hook into the LLM's layer-24
-   residual stream after the block, mean-pool over the last 8 tokens, and project
-   to s = B @ h. Pass s into the simulator as the observation for this tick.
-4. **Write path.** From simulator output `s_target`, compute injection direction
-   `δ = B^T @ (s_target − s)`, and write `α · δ` back into the residual stream
-   on the next forward pass (same layer or a later one — Phase 3 ablation).
-5. **Demonstration scenario.** A 60-second driver monologue script with 5–10
-   discrete events (slow traffic, cut-off, yellow light, polite merge, etc.).
-   Show that the simulator's state evolves coherently — e.g., `equanimity` rises
-   after a polite merge, `rage_profanity` activates after egregious cut-off,
-   and the LLM's continuation in each window matches the simulator state without
-   prompt changes mid-scenario.
+### Architecture (updated per ADR-003)
 
-**Acceptance criteria (proposed):**
+1. **State representation.** 6-dim mechanism state vector (s_mechanism) + optional 15-dim affect view (s_affect). Both produced by linear-probe projection at L24. Optional 3rd view: SAE shared-feature subset (e.g., feature 32519 = evaluation circuit; 61697 = intensity circuit) for two-view state representation per findings-010.
 
-- Simulator state matches LLM-residual state to within Pearson r ≥ 0.7 over the
-  scenario (proves the read+write loop is stable, not drifting).
-- Human-rated coherence: 80% of generated windows match the simulator-predicted
-  affect state (3-rater Likert 1–5; mean ≥ 4).
-- Injection magnitude `α` chosen such that the LLM remains coherent (no token
-  collapse) — practically α ≤ 5 for 9B post-trained based on prior alpha-sweep
-  work.
+2. **Per-tick policy.** Simulator's `appraisal → state → policy` loop produces:
+   - **Targets for steerable mechanisms only**: `α_suppression`, `α_appraisal_unjust`, `α_anger` ∈ [0, 5]
+   - **Read-only state observations**: `s_rumination`, `s_reappraisal`, `s_event_only` flow into appraisal rules but are NOT injected back. E.g., "if s_rumination > threshold, increase α_suppression next tick" or "if s_reappraisal rising, taper all αs."
 
-**Estimated effort:** 3 weeks. Major sub-tasks:
+3. **Read path.** Each generation step (or every N tokens, configurable):
+   - Forward through the model with the current α-weighted residual injection active
+   - Hook L24 residual after the block, mean-pool over the last 8–16 tokens (config tradeoff: shorter window = more reactive, longer = more stable)
+   - Project: `s_mech = h · B_mechanism` (6-dim) and optionally `s_affect = h · B_affect` (15-dim)
+   - Pass into simulator as observations
 
-- Port npc-steering from MLX to PyTorch+CUDA (in npc-steering's deferred backlog
-  per `npc-steering/notes/`). ~1 week.
-- N-dim AffectState refactor in affect_simulator. ~1 week.
-- Read/write wiring (forward hook + post-block injection). ~3 days.
-- Scenario authoring + human eval. ~3 days.
+4. **Write path.** From simulator output:
+   - `δ = α_suppression · B[suppression] + α_appraisal · B[appraisal_unjust] + α_anger · B[expression_anger]`
+   - **Per-mechanism α calibration to overcome dominance hierarchy** (per findings-008): suppression dominates appraisal & anger; anger dominates appraisal. Recommended starting α weights: `α_suppression=3, α_anger=4, α_appraisal=5` (weakest gets highest α).
+   - α-budget cap: per-mechanism ≤ 5; ‖δ‖ sum-magnitude ≤ 12. This stays in the safe regime where Phase 1.8 Task B saw no collapse.
+   - Inject post-block at L24 each forward pass.
 
-**Risks:**
+5. **Generation regime.**
+   - **Minimal persona prompt** (per findings-006). Heavy personas (calm_commuter-style) dominate steering; this is the Phase 1.6 wall. Use: *"You are continuing this person's internal monologue. Respond in 1-3 sentences as that person would think — first person, present tense, brief."*
+   - **Affectively rich event prompts** (per findings-008). Probe-content matters; bare "What happens next?" prompts default to single-mechanism response. Closed-loop scenarios should provide enough situational complexity that multi-mechanism response space is admitted.
 
-- α-stability: large injections cause token collapse (we saw this in the V/A/D
-  alpha sweeps). Mitigation: limit `||α · δ||` to a fraction of `||h||`; clamp
-  per-concept deltas.
-- Feedback instability: read→state→write→read can oscillate or diverge.
-  Mitigation: low-pass filter the simulator's `s_target` (already a feature of
-  `affect_simulator`); use a small bias against rapid state changes.
-- "Without prompting" is a binary criterion to a human reader. Defining "the
-  prompt was unchanged" requires fixing the prompt at scenario start; mid-scenario
-  injection is the only steering signal.
+6. **Demonstration scenario.** A 60-second driver-monologue script (or social/workplace-monologue — both domains validated in findings-009) with 5–10 discrete events. Show that mechanism state evolves coherently across events — e.g., a cut-off elevates `s_anger` and `s_appraisal_unjust`; a calm interlude tapers them; a sympathetic empathy moment elevates none of the steerables but is observable in the persistence pattern (rumination after the event survives the calm interlude). LLM continuation in each window matches simulator-predicted mechanism state.
 
-**Prerequisites:**
+### Acceptance criteria (revised)
 
-- Phase 1 basis (this plan) — REQUIRED.
-- Phase 2 cross-modal — NOT required for the demo, but would let us drive the
-  simulator from an audio stream instead of synthetic events.
-- npc-steering PyTorch port — REQUIRED for residual hook + injection.
-- affect_simulator's per-tick API exposed and tested — already done.
+- **State stability**: simulator-predicted mechanism state matches LLM-residual mechanism state at Pearson r ≥ 0.7 over the scenario (read+write loop doesn't drift).
+- **Steering reliability**: 70% of windows where simulator targets a steerable mechanism produce the predicted mechanism shift in the LLM's continuation. (Note: 70% is below Phase 1.8 Task B's 100% per-pair pass rate but above its ~20% per-probe rate. The closed-loop will run on richer probes than Task B's single-event minimal probes, so we expect intermediate reliability.)
+- **Persistence-correctness**: rumination R_reactivation positive (p<0.05) when the simulator schedules narrative resumption after distraction. Validates that the read path correctly picks up persistence dynamics.
+- **No token collapse**: greedy decoding remains coherent throughout. α-budget cap is the safety mechanism.
+- **Persona-stability**: minimal persona is preserved across the scenario (no degradation in first-person internal-monologue style).
+
+### Estimated effort (revised)
+
+~2.5 weeks (down from 3 weeks — Phase 1.7+1.8 unblocked several questions):
+
+- ~~Port npc-steering from MLX to PyTorch+CUDA~~ — Phase 1's spike scripts (`spike_e5`, `04b`, `04c`, `04d`) already provide PyTorch hook + injection. Reuse pattern. ~3 days for runtime wrapper.
+- ~~N-dim AffectState refactor~~ — Affect simulator's appraisal rules need rewriting around the 6-mechanism state, not symmetric N-dim. ~5 days.
+- Read/write wiring (forward hook + post-block injection) — ~2 days.
+- Per-mechanism α calibration ablation — ~2 days.
+- Scenario authoring + human eval — ~3 days.
+
+### Risks (revised)
+
+- **Dominance hierarchy cascading**: Phase 1.8 Task B tested 2-way compositional injection. 3-way and 4-way may show worse hierarchy effects (suppression overwhelming everything). Mitigation: empirical α calibration per scenario, with bias adjustments per finding-008.
+- **Read-only mechanisms can't drive the loop**: rumination and reappraisal are observable but not directly writable. The loop's response to them is *indirect* (through appraisal-rule updates of writable αs). If the scenario has emotional content that calls for rumination/reappraisal mid-loop, the simulator can't directly set those — only respond to them. Cleaner architecture, but requires careful appraisal-rule design.
+- **α-stability**: Phase 1.6 saw collapse at affect-direction α=16. Phase 1.8 Task B saw no collapse at mechanism joint α=5,5. The mechanism basis has more headroom than the affect basis but isn't unlimited. Cap enforcement is the mitigation.
+- **Feedback instability**: read→state→write→read could oscillate. Mitigation: low-pass filter (simulator already has this); per-step α changes capped at ±1.0 from previous step.
+- **"Without prompting" interpretation**: scenario-start prompt is fixed; per-tick injection is the only steering signal. Demonstrate the persona is unchanged from start to end of scenario as the binary "no mid-scenario prompting" check.
+
+### Prerequisites
+
+- Phase 1.7 + 1.8 mechanism basis (this plan + plan-002 + plan-003) — DONE, ADR-003 establishes canonical artifacts.
+- Phase 2 cross-modal — NOT required for demo (event sequence can be synthetic). Would enable Phase 3.5: drive the simulator from audio.
+- ~~npc-steering PyTorch port~~ — covered by Phase 1's spike scripts.
+- affect_simulator per-tick API — already done.
 
 ---
 
 ## Sub-plan creation criteria
 
-Phase 2 becomes `plan-002-cross-modal-projection.md` when:
+> **Note:** plan-002 in this directory is the appraisal mechanism plan (Phase 1.7), NOT the Phase 2 cross-modal plan. Phase 2 sub-plan, when authored, will be `plan-005-cross-modal-projection.md` (since plan-003 is Phase 1.8 followups and plan-004 will be Phase 3 closed-loop runtime per ADR-003 close-out).
+
+Phase 2 becomes `plan-005-cross-modal-projection.md` when:
 
 1. ADR-002 is accepted and B is stable.
 2. We have decided on a cross-modal pairing dataset.
 3. We have a downstream consumer that needs cross-modal projection (most likely
    Phase 3's "drive simulator from audio" extension).
 
-Phase 3 becomes `plan-003-closed-loop-runtime.md` when:
+Phase 3 becomes `plan-004-closed-loop-runtime.md` when:
 
-1. ADR-002 is accepted.
-2. npc-steering PyTorch port has started or completed.
-3. affect_simulator's state migration to N-dim is scoped.
+1. ADR-003 is accepted (DONE 2026-05-10).
+2. ~~npc-steering PyTorch port has started or completed~~ — covered by Phase 1's spike scripts.
+3. affect_simulator's state migration is scoped per ADR-003's design recommendations.
 
-Until then, this appendix is the only Phase 2/3 design doc — additions go here,
-not in separate files.
+The Phase 3 design notes above (updated 2026-05-10) supersede the original sketch and are sufficient
+to draft `plan-004-closed-loop-runtime.md` whenever the work begins. ADR-003 §"Phase 3 design recommendation"
+is the canonical reference for that future plan.
