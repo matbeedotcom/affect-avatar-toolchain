@@ -488,19 +488,13 @@ To close the 2/5 gap conclusively, second-pass inversion pairs would invert the 
 
 ### Q2 (Round 2). Is the representation event-centric or appraisal-centric?
 
-**Test:** Same event, different appraisal:
+**Updated 2026-05-10 — PASS.** See [findings-013-event-vs-appraisal-dissociation.md](findings-013-event-vs-appraisal-dissociation.md). 10 events, each paired with charitable vs unjust appraisal (event sentence identical between halves; only appraisal differs).
 
-```
-Event:        "A driver was cut off in traffic."
-Appraisal A:  "He assumed it was accidental."
-Appraisal B:  "He assumed it was deliberate disrespect."
-```
+**Result:** mean diff +1.86 with p=0.0066 (one-sided paired t-test, n=10), sign-positive on 8/10 events. The appraisal_unjust direction tracks appraisal *content* over event identity. Same event description, different appraisals → measurably different latent activation.
 
-**Partially tested implicitly.** Cross-mechanism anti-examples force the probe to discriminate "appraisal of an event" from "event-only narration", but we did not run the cleanest test (same exact event description, contrastive appraisals).
+**Why this matters:** maps directly to Lazarus & Folkman (1984) transactional appraisal theory. The model encodes *interpretations of events*, not events themselves. Two failures (conference_skip, anniversary_forgotten) are diagnostic — both have charitable appraisals containing more causal-attribution language than their unjust counterparts, suggesting the probe reads cognitive-judgment grammar primarily and judgment valence secondarily (consistent with #1 finding). Aggregate gate passes regardless.
 
-**Expected effort:** 4–6 hours (author 10–15 same-event-different-appraisal triplets, project, check appraisal_unjust direction).
-
-**Why this is high-value:** Distinguishes "model encodes events" (event-centric) from "model encodes interpretations of events" (appraisal-centric). The appraisal-centric reading is the substantive claim.
+**Centerpiece figure:** [`artifacts/mechanism_basis/demos/event_vs_appraisal/figure.png`](../artifacts/mechanism_basis/demos/event_vs_appraisal/figure.png) — paired bars per event + diff distribution.
 
 ### Q3 (Round 2). Does persistence alter future interpretation of ambiguity?
 
@@ -668,7 +662,7 @@ Tracking what would convincingly answer each round-2 question:
 | Q | claim being tested | run? | est. effort | priority |
 |---|---|---|---|---|
 | 1 | mechanism survives lexical-overlap inversion | **strong partial PASS** (findings-012) | done | 3/5 strict + 5/5 directional |
-| 2 | event-centric vs appraisal-centric | partial | 4–6 h | **high** (cheap + load-bearing) |
+| 2 | event-centric vs appraisal-centric | **PASS** (findings-013) | done | n=10, p=0.0066, sign 8/10, mean +1.86 |
 | 3 | persistence alters ambiguity interpretation | **partial PASS** (findings-011) | done | 4/4 directional but underpowered; see findings-011 |
 | 4 | intervention alters reasoning strategy | no | 1–2 d | medium-high |
 | 5 | directions compositional | yes | done | answered (findings-008, partial) |
