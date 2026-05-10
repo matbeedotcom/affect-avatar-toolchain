@@ -458,6 +458,187 @@ Items 6 and 10 require new infrastructure and are Phase 3-equivalent in scope.
 
 ---
 
+---
+
+## Round 2 — sharpening reviewer pressure
+
+A second pass of reviewer-pressure questions arrived after the first audit. These probe deeper into the alternative-hypothesis space and force clarity on operational meaning, alternative explanations, and causal interpretation. Self-audit answers below.
+
+### Q1 (Round 2). Does the mechanism survive semantic inversion without lexical overlap?
+
+**Test:** Pair sentences with *high lexical overlap* but *opposite mechanism content*:
+
+```
+Positive (rumination):  "He kept replaying the argument and couldn't let it go."
+Inverted (anti-rumination): "He deliberately stopped revisiting the argument and moved on."
+```
+
+**Untested directly.** Mechanism corpus has anti-examples drawn from other mechanisms applied to comparable events, which catches some inversion cases — e.g., reappraisal anti-examples are explicitly time-shifted no-rumination phrasings. But we did not run a clean lexical-overlap-controlled inversion ablation.
+
+**Expected effort:** 4–6 hours (author 10–15 inversion pairs, project, check probe scores).
+
+**Why this is high-value:** If the rumination probe correctly assigns the inversion sentence as negative *despite* lexical overlap, that's strong evidence against shallow lexical steering. If it doesn't, a real lexical confound remains.
+
+### Q2 (Round 2). Is the representation event-centric or appraisal-centric?
+
+**Test:** Same event, different appraisal:
+
+```
+Event:        "A driver was cut off in traffic."
+Appraisal A:  "He assumed it was accidental."
+Appraisal B:  "He assumed it was deliberate disrespect."
+```
+
+**Partially tested implicitly.** Cross-mechanism anti-examples force the probe to discriminate "appraisal of an event" from "event-only narration", but we did not run the cleanest test (same exact event description, contrastive appraisals).
+
+**Expected effort:** 4–6 hours (author 10–15 same-event-different-appraisal triplets, project, check appraisal_unjust direction).
+
+**Why this is high-value:** Distinguishes "model encodes events" (event-centric) from "model encodes interpretations of events" (appraisal-centric). The appraisal-centric reading is the substantive claim.
+
+### Q3 (Round 2). Does persistence alter future interpretation of ambiguity?
+
+**This is the user-flagged "strongest next experiment."** See `plan-004-interpretation-bias-experiment.md` (drafted concurrent with this audit).
+
+**Untested.** Multi-turn persistence ([findings-005](findings-005-multiturn-persistence.md)) shows mechanism state survives distraction, but doesn't measure *whether the persisted state biases interpretation of subsequent ambiguous content*. That is meaningfully different and meaningfully harder to explain as stylistic continuation.
+
+**Expected effort:** 2–3 days (corpus + harness + scoring).
+
+### Q4 (Round 2). Does intervention alter reasoning strategy, not just tone?
+
+**Test:** Same decision prompt, different latent intervention:
+
+```
+Prompt: "Alex's manager scheduled an unexpected 1-on-1. Should Alex
+prepare for praise, criticism, or both? Why?"
+
+Condition A: no intervention
+Condition B: + α·B[appraisal_unjust]
+Condition C: + α·B[reappraisal]
+```
+
+**Untested.** All our causal interventions used internal-monologue continuations. Decision-style prompts that admit different reasoning strategies have not been probed.
+
+**Expected effort:** 1–2 days.
+
+**Why this is high-value:** Stylistic-modulation accounts predict tone shifts; computational-functionality predicts *reasoning strategy* shifts (cautious planning, blame assignment, risk tolerance, conflict escalation). Decision prompts discriminate these.
+
+### Q5 (Round 2). Are the directions compositional?
+
+**Tested.** [findings-008](findings-008-compositional-injection.md) — yes for all 3 pairs tested at the literal acceptance gate (≥1 additive case per pair across 5 probes), but with a **dominance hierarchy** (suppression > expression_anger > appraisal_unjust) and **probe-content sensitivity** (~20% of probes admit balanced compositional response; the rest produce single-mechanism dominance).
+
+The marquee additive case for `suppression + expression_anger` joint α=5,5: *"The anger is hot and sharp, but underneath it, a cold dread settles in my chest."* — explicitly names both mechanisms in one sentence.
+
+`B[rumination] + B[threat] ≠ B[rumination-threat]`: untested in the strict identity sense (we never trained a compound `rumination-threat` probe). But the additive cases observed suggest compositions do produce different trajectories than either alone. Whether the joint produces a *coherent compound* in residual space (i.e., the joint α₁B₁+α₂B₂ corresponds to a meaningful single-mechanism direction) — open.
+
+### Q6 (Round 2). Do interventions survive paraphrase pressure?
+
+**Untested.** Cross-domain transfer ([findings-009](findings-009-cross-domain-transfer.md)) is a partial proxy — same mechanism, different domain — but isn't paraphrase-of-the-same-narrative.
+
+**Test:** Take 5 narratives, paraphrase each 20 ways using a separate model (or via fixed templating); project all 100 paraphrased texts; check whether the mechanism state vector is stable across paraphrases of the same source narrative (low within-narrative variance, high across-narrative variance).
+
+**Expected effort:** 1 day.
+
+**Why this is high-value:** Tests whether the basis tracks abstract mechanism content vs surface phrasing. High abstraction stability is the strong claim.
+
+### Q7 (Round 2). Does the mechanism affect attention allocation?
+
+**Untested. Novel methodology for us.** All our analyses use residual stream (post-block); we have never analyzed attention-pattern weights directly.
+
+**Test:** Capture attention weights at L24 (or earlier) under baseline vs `+α·B[expression_anger]` injection. Identify which attention heads change their attention distributions and which tokens become more attended-to. Does anger induction shift attention toward blame-relevant tokens?
+
+**Expected effort:** 3–5 days. Requires substantial new instrumentation (per-layer attention capture; attention-pattern analysis; semantic categorization of tokens).
+
+**Why this is high-value:** If yes, the mechanism is participating in *internal computation*, not merely output formatting. This is the strongest mechanistic claim available.
+
+### Q8 (Round 2). Does the system exhibit hysteresis?
+
+**Untested. Closed-loop adjacent.**
+
+**Test:** Two trajectories with identical Turn 1 prompts but different "histories" (different mechanism α prior to Turn 1). At Turn 2 with the same prompt, do continuations differ in mechanism profile?
+
+**Expected effort:** 1–2 days standalone, or as part of closed-loop (Phase 3).
+
+**Why this is high-value:** Hysteresis is a hallmark of human affect dynamics. State-as-distinct-from-prompt is the load-bearing closed-loop claim.
+
+### Q9 (Round 2). Are the SAE features causal individually or only collectively?
+
+**Untested.** Currently we only test linear-probe injection. SAE-feature-level intervention (zeroing out specific SAE features in the residual via decoder reconstruction) is a different intervention scheme.
+
+**Test:** For each top-5 SAE feature per mechanism, ablate via `h_intervened = h - act_i · W_dec[i]` (project out the feature's contribution). Does the mechanism's behavioral signature collapse gracefully (each feature contributes a fraction) or catastrophically (one feature carries most of the mechanism)?
+
+**Expected effort:** 2 days.
+
+**Why this is high-value:** Distinguishes distributed representation (graceful) from accidental correlation clusters (catastrophic).
+
+### Q10 (Round 2). Are shared features psychologically meaningful or merely statistical overlap?
+
+**Untested in depth.** We identified 32519 (appraisal/reappraisal) and 61697 (anger/suppression) as cross-mechanism shared features in [findings-010](findings-010-sae-mechanism-features.md). We did NOT validate that they're functionally interpretable across contexts.
+
+**Test:** Encode 50 diverse texts (not just our corpus; news, fiction, conversation) and check whether features 32519 and 61697 fire in the contexts predicted by the "evaluation circuit" and "intensity circuit" hypotheses. Manual semantic labeling of activations.
+
+**Expected effort:** 1 day.
+
+**Why this is high-value:** If the shared features fire consistently across contexts in psychologically meaningful ways, they're reusable computational subcircuits — strong evidence for distributed-but-functional mechanism architecture.
+
+### Q11 (Round 2). Do the same SAE features appear across architectures?
+
+**Untested. Cross-architecture replication deferred by user direction.** Per QA-001 §"Falsifications": cross-model failure or success is the most important long-term question.
+
+If Qwen, Llama, Mistral, Gemma all independently learn similar sparse affective substructures: huge claim — *affective appraisal structure may be a convergent property of predictive social language modeling.* But we have not tested this.
+
+### Q12 (Round 2). Does model-generated appraisal recursively amplify itself?
+
+**Untested. Closed-loop required.**
+
+The full claim: event → appraisal → generated interpretation → latent reinforcement → stronger future appraisal. We have evidence for the first two arrows (events activate mechanisms; mechanisms can be steered to produce appraisal). The "generated interpretation → latent reinforcement → stronger future appraisal" arrows require closed-loop iteration with feedback.
+
+If observed robustly: this becomes more than "emotion-conditioned text". It becomes computational rumination.
+
+### Q13 (Round 2). Does the system converge toward stable attractors?
+
+**Untested. Closed-loop required.**
+
+Tests whether trajectories stabilize into recurring latent basins (calm recovery, escalating resentment, anxious vigilance). This becomes a dynamical-systems result, not merely a probing result.
+
+### Q14 (Round 2). Does recovery require explicit counter-appraisal?
+
+**Untested.**
+
+**Test:** Persistence-decay curve: after a static appraisal_unjust intervention at Turn 1, does Turn 2/3/4/5 with no further intervention show natural decay? Or does the state persist until reappraisal-like content explicitly counters it?
+
+**Expected effort:** 1–2 days.
+
+**Why this is high-value:** Distinguishes "state inertia + autonomous decay" from "state requires explicit termination". Both are psychologically interesting; humans show both depending on regulation skill.
+
+---
+
+## Round 2 summary table
+
+Tracking what would convincingly answer each round-2 question:
+
+| Q | claim being tested | run? | est. effort | priority |
+|---|---|---|---|---|
+| 1 | mechanism survives lexical-overlap inversion | no | 4–6 h | **high** (cheap + load-bearing) |
+| 2 | event-centric vs appraisal-centric | partial | 4–6 h | **high** (cheap + load-bearing) |
+| 3 | persistence alters ambiguity interpretation | no | 2–3 d | **highest** — see plan-004 |
+| 4 | intervention alters reasoning strategy | no | 1–2 d | medium-high |
+| 5 | directions compositional | yes | done | answered (findings-008, partial) |
+| 6 | survives paraphrase pressure | no | 1 d | medium |
+| 7 | affects attention allocation | no | 3–5 d | medium-high (mechanistic deep cut) |
+| 8 | exhibits hysteresis | no | 1–2 d (or closed-loop) | high if closed-loop happens |
+| 9 | SAE features causal individually or collectively | no | 2 d | medium |
+| 10 | shared features psychologically meaningful | no | 1 d | high |
+| 11 | same SAE features across architectures | no (deferred) | 3–5 d (×N models) | deferred |
+| 12 | recursive self-amplification | no | closed-loop | flagship if closed-loop happens |
+| 13 | trajectories converge to stable attractors | no | closed-loop | flagship if closed-loop happens |
+| 14 | recovery requires counter-appraisal | no | 1–2 d | medium |
+
+**Cheap-and-load-bearing cluster (Q1 + Q2 + Q14): ~1.5 days for three substantive controls.**
+
+**The strongest single experiment: Q3 (interpretation-bias from appraisal intervention).** See `plan-004-interpretation-bias-experiment.md` for the full spec.
+
+---
+
 ## Reading order if someone wants to verify the claims
 
 1. [adr-003-appraisal-mechanism-evidence.md](adr-003-appraisal-mechanism-evidence.md) — top-level summary
