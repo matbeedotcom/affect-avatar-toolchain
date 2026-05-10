@@ -497,11 +497,22 @@ Appraisal B:  "He assumed it was deliberate disrespect."
 
 ### Q3 (Round 2). Does persistence alter future interpretation of ambiguity?
 
-**This is the user-flagged "strongest next experiment."** See `plan-004-interpretation-bias-experiment.md` (drafted concurrent with this audit).
+**Updated 2026-05-10 — partial PASS with caveats.** Plan-004 ran. See [findings-011-interpretation-bias.md](findings-011-interpretation-bias.md).
 
-**Untested.** Multi-turn persistence ([findings-005](findings-005-multiturn-persistence.md)) shows mechanism state survives distraction, but doesn't measure *whether the persisted state biases interpretation of subsequent ambiguous content*. That is meaningfully different and meaningfully harder to explain as stylistic continuation.
+**Result:** All four intervention conditions shifted bias scores in the predicted direction across 8 valid scenarios (2 of 10 were refused by Qwen's safety guardrail and excluded):
 
-**Expected effort:** 2–3 days (corpus + harness + scoring).
+| condition | shift vs baseline | predicted |
+|---|---:|---|
+| appraisal_unjust α=5 | −0.07 | more negative ✓ |
+| reappraisal α=5 | +0.12 | more positive ✓ |
+| expression_anger α=5 | −0.19 | more negative ✓ |
+| suppression α=5 | +0.06 | near baseline (diagnostic) ✓ |
+
+**4/4 directional consistency, but small effect magnitudes.** Statistical power is limited at n=8. The corpus had ceiling/floor saturation (4/8 baselines at −1.0; 2/8 at +0.5/+1.0; only 2/8 with genuine room to shift). The suppression diagnostic (closer to baseline than appraisal_unjust by 0.13) leans toward Outcome A (appraisal-content specificity) but is underpowered.
+
+**Verdict: Outcome B (partial positive) with directional support for Outcome A.** Yes, latent intervention biases future interpretation in the predicted direction; magnitudes are corpus-limited. Reviewer's honest read: *"Directionally consistent; magnitude limited by corpus saturation; underpowered. Plausibility increased; not decisively demonstrated."*
+
+A scaled-up replication (n=20+ scenarios with milder, less-saturated baselines) would test Outcome A conclusively.
 
 ### Q4 (Round 2). Does intervention alter reasoning strategy, not just tone?
 
@@ -620,7 +631,7 @@ Tracking what would convincingly answer each round-2 question:
 |---|---|---|---|---|
 | 1 | mechanism survives lexical-overlap inversion | no | 4–6 h | **high** (cheap + load-bearing) |
 | 2 | event-centric vs appraisal-centric | partial | 4–6 h | **high** (cheap + load-bearing) |
-| 3 | persistence alters ambiguity interpretation | no | 2–3 d | **highest** — see plan-004 |
+| 3 | persistence alters ambiguity interpretation | **partial PASS** (findings-011) | done | 4/4 directional but underpowered; see findings-011 |
 | 4 | intervention alters reasoning strategy | no | 1–2 d | medium-high |
 | 5 | directions compositional | yes | done | answered (findings-008, partial) |
 | 6 | survives paraphrase pressure | no | 1 d | medium |
