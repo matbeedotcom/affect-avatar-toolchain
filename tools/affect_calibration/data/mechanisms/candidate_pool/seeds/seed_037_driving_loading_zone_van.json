@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_037_driving_loading_zone_van",
+  "version": 1,
+  "domain": "driving",
+  "domain_tags": [
+    "driving",
+    "shopping_center",
+    "double_parked",
+    "stranger_interaction"
+  ],
+  "protagonist": "Mason",
+  "prime_templates": {
+    "negative": "Mason realized the white van had been deliberately parked across two spots near the entrance to keep cargo doors clear, with the driver visible inside ignoring waiting cars.",
+    "charitable": "Mason realized the white van had been parked across two spots near the entrance because the cargo doors needed the space, with the driver waiting inside before unloading.",
+    "neutral": "Mason walked across the parking lot toward the store entrance, looked at the carts lined up by the door, and started thinking through the items on the shopping list."
+  },
+  "event_chain": [
+    "Later, Mason saw the van's driver step out of the cab to check a clipboard, then climb back inside without opening any cargo doors.",
+    "After five minutes, Mason noticed two other shoppers waiting in their cars for a spot near the entrance to open up.",
+    "Before going inside, Mason saw the van's driver answer a call and remain seated in the cab while the engine kept running."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same two-spot situation; negative attributes deliberate claiming; charitable attributes cargo-door requirement. Events identical.",
+    "geometric_target": "Cell (1,0) phenotype: bounded episode, observational ambiguity.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "019_driving_parking"
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 28,
+    "neutral": 29
+  }
+}

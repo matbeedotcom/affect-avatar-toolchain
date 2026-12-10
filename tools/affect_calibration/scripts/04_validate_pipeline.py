@@ -258,7 +258,14 @@ def main() -> int:
 
 
 def _build_target(model_id: str):
-    """Lazy import — keeps --dry-run free of mlx + mlx-audio + ~2 GB weights."""
+    """Lazy import — keeps --dry-run free of heavyweight model loads.
+
+    Dispatch on `model_id`: HF Qwen ids route to the CUDA/PyTorch
+    `QwenTargetLLM`; everything else falls through to the MLX path.
+    """
+    if model_id.startswith("Qwen/") or "qwen3" in model_id.lower():
+        from lib.qwen_target import QwenTargetLLM  # noqa: E402
+        return QwenTargetLLM(model_id)
     from lib.mlx_target import MLXTargetLLM  # noqa: E402
     return MLXTargetLLM(model_id)
 

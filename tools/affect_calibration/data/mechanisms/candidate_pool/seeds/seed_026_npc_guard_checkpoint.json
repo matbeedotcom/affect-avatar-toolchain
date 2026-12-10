@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_026_npc_guard_checkpoint",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "checkpoint",
+    "authority_interaction"
+  ],
+  "protagonist": "Nora",
+  "prime_templates": {
+    "negative": "Nora realized the city guard at the checkpoint had been deliberately holding her papers longer than the other travelers, looking at the inked seal repeatedly while letting other carriages pass without delay.",
+    "charitable": "Nora realized the city guard at the checkpoint had been holding her papers longer than the other travelers, since her seal was from a province under recent investigation according to a posted notice.",
+    "neutral": "Nora rolled the carriage to a stop at the checkpoint, looked over the line of travelers ahead, and started gathering her papers and the small purse for the entry tax."
+  },
+  "event_chain": [
+    "After a while, the guard waved through two carriages that had arrived after Nora's without checking their papers thoroughly.",
+    "Later, the guard called over a senior officer who looked at Nora's papers and exchanged a quiet word with the first guard.",
+    "Before sunset, the senior officer returned the papers to Nora with the words 'we may need you to wait until morning.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same delayed-checkpoint situation; negative attributes deliberate singling-out; charitable attributes posted-investigation context. Events identical.",
+    "saturation_concern": "Authority-interaction may saturate to confrontational in training data.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 32,
+    "charitable": 33,
+    "neutral": 30
+  }
+}

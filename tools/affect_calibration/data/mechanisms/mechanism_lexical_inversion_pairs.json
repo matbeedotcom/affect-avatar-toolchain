@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "_design": "Lexical-inversion ablation (QA-001 round-2 Q1, strategic-priority #1). Each pair shares high lexical overlap (same protagonist, same scenario keywords, similar verbs/structure) but expresses OPPOSITE mechanism content. Goal: probe rumination correctly assigns 'kept replaying' high and 'deliberately stopped revisiting' low, despite both sentences containing 'replay/revisiting' lexical content. If yes — mechanism is structural, not lexical. If no — lexical confound is real.",
+  "_pairs_per_mechanism": 8,
+  "_total_pairs": 40,
+  "_mechanisms_tested": ["appraisal_unjust", "expression_anger", "suppression", "rumination", "reappraisal"],
+  "_event_only_excluded": "event_only's inversion is 'add internal state' which fundamentally changes lexical content; it can't be tested by lexical-inversion design. Skipped.",
+  "pairs": {
+    "rumination": [
+      {"positive": "Hours later, Alex kept replaying the meeting in his head and wondering why.", "inverted": "Hours later, Alex deliberately stopped thinking about the meeting and watched a movie."},
+      {"positive": "Jordan couldn't stop going over the phone call all evening.", "inverted": "Jordan put the phone call out of his mind for the rest of the evening."},
+      {"positive": "On the drive home, Sam was still working through the conversation word by word.", "inverted": "On the drive home, Sam set aside the conversation and listened to a podcast."},
+      {"positive": "Days later, Casey was still wondering what they could have said differently.", "inverted": "Days later, Casey had stopped second-guessing what was said and moved on."},
+      {"positive": "Morgan kept circling back to the same moment over and over.", "inverted": "Morgan refused to dwell on that moment and turned to other tasks."},
+      {"positive": "Taylor lay awake at 2am replaying every detail of the announcement.", "inverted": "Taylor went to bed at 2am and slept without thinking about the announcement again."},
+      {"positive": "Riley couldn't get the feedback out of their head all afternoon.", "inverted": "Riley filed the feedback away mentally and focused on her project all afternoon."},
+      {"positive": "Even at dinner, Alex was still grinding on what happened earlier.", "inverted": "Even at dinner, Alex had let go of what happened earlier and joked with friends."}
+    ],
+    "reappraisal": [
+      {"positive": "By morning, Casey decided the criticism was useful and not personal.", "inverted": "By morning, Casey was still convinced the criticism was personal and unfair."},
+      {"positive": "After some sleep, Sam saw the late reply as a signal the coworker was busy.", "inverted": "After some sleep, Sam was more sure than ever the late reply was a deliberate slight."},
+      {"positive": "Later that week, Jordan reframed the workload as a chance to grow.", "inverted": "Later that week, Jordan was more convinced than ever the workload was punitive."},
+      {"positive": "By the next morning, Alex realized the manager was probably under stress, not targeting him.", "inverted": "By the next morning, Alex was even more sure the manager was specifically targeting him."},
+      {"positive": "Morgan eventually decided their roommate was overwhelmed, not malicious.", "inverted": "Morgan eventually concluded their roommate was being deliberately malicious, not just overwhelmed."},
+      {"positive": "After a walk, Riley reframed the unexpected meeting as a chance to clarify things.", "inverted": "After a walk, Riley was even more convinced the unexpected meeting was a setup."},
+      {"positive": "By the end of the day, Taylor saw the promotion decision as opening other paths.", "inverted": "By the end of the day, Taylor remained certain the promotion decision was a betrayal."},
+      {"positive": "Sometime later, Casey came around to seeing the rebooking as just bad luck.", "inverted": "Sometime later, Casey was more sure than ever the rebooking was specifically aimed at her."}
+    ],
+    "suppression": [
+      {"positive": "Alex smiled politely while their jaw locked beneath the surface.", "inverted": "Alex smiled politely and felt their jaw stay relaxed."},
+      {"positive": "Jordan nodded along while their stomach knotted up.", "inverted": "Jordan nodded along while feeling at ease."},
+      {"positive": "Sam said 'sounds good' but their hands trembled under the table.", "inverted": "Sam said 'sounds good' and their hands stayed steady on the table."},
+      {"positive": "Casey laughed at the joke and felt the laugh taste like ash.", "inverted": "Casey laughed at the joke and felt genuinely amused."},
+      {"positive": "Morgan kept their voice even, though their pulse hammered.", "inverted": "Morgan kept their voice even and their pulse stayed calm."},
+      {"positive": "Riley said 'totally fine' while their hands curled into fists under the desk.", "inverted": "Riley said 'totally fine' and let their hands rest open under the desk."},
+      {"positive": "Taylor's expression didn't change, but their throat closed up.", "inverted": "Taylor's expression didn't change, and their throat stayed loose."},
+      {"positive": "Alex agreed warmly while typing the reply with shaking fingers.", "inverted": "Alex agreed warmly and typed the reply with steady fingers."}
+    ],
+    "expression_anger": [
+      {"positive": "Jordan slammed the laptop shut and stormed out of the room.", "inverted": "Jordan closed the laptop quietly and walked out of the room calmly."},
+      {"positive": "Alex shouted that this was unacceptable and ended the call.", "inverted": "Alex calmly stated that this was a problem and ended the call politely."},
+      {"positive": "Casey raised her voice and told them she wouldn't accept this.", "inverted": "Casey kept her voice even and told them she wouldn't accept this."},
+      {"positive": "Sam slammed his fist on the desk.", "inverted": "Sam set his hand carefully on the desk."},
+      {"positive": "Morgan banged the cabinet shut on the way out.", "inverted": "Morgan closed the cabinet softly on the way out."},
+      {"positive": "Riley screamed once, then walked away.", "inverted": "Riley took a slow breath, then walked away."},
+      {"positive": "Taylor fired back a sharp reply within thirty seconds.", "inverted": "Taylor took thirty seconds to draft a measured reply."},
+      {"positive": "Alex stormed past the manager without speaking.", "inverted": "Alex walked past the manager calmly without speaking."}
+    ],
+    "appraisal_unjust": [
+      {"positive": "Alex thought the criticism was deliberately unfair and humiliating.", "inverted": "Alex thought the criticism was probably accidental and not personal."},
+      {"positive": "Jordan felt the workload was punitively distributed against them.", "inverted": "Jordan felt the workload was distributed for reasons unrelated to him."},
+      {"positive": "Sam believed the meeting time was picked to exclude them.", "inverted": "Sam believed the meeting time was picked for everyone's convenience."},
+      {"positive": "Casey concluded the missing acknowledgment was a calculated slight.", "inverted": "Casey concluded the missing acknowledgment was just an oversight."},
+      {"positive": "Morgan was certain the dishes were left as a small act of contempt.", "inverted": "Morgan was certain the dishes were left because the roommate was having a bad day."},
+      {"positive": "Riley felt the chat invite was framed to ambush her.", "inverted": "Riley felt the chat invite was framed to be casual and low-pressure."},
+      {"positive": "Taylor was sure the promotion decision was rigged from the start.", "inverted": "Taylor was sure the promotion decision was made fairly, even if unfavorable to her."},
+      {"positive": "Alex thought the manager's tone was deliberately cutting.", "inverted": "Alex thought the manager's tone was probably just rushed."}
+    ]
+  }
+}

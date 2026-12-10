@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "n_concepts": 15,
+  "_basis_strategy": "Concepts are observed attractor states from V/A/D validation work (calm_commuter and aggressive_late personas, alpha sweeps, layer-24 and layer-28 domain probes). Bipolar V/A/D grouping is not enforced. Each concept has a polarity hint (positive/negative/mixed) for downstream analysis but probes are trained as binary classifiers (concept-active vs not). Anti-examples are chosen from the same affect domain (driver monologue) but expressing a different concept, so the probe learns the concept-distinguishing dimension rather than topic.",
+  "_layer_target": 24,
+  "_informed_by": [
+    "notes/findings-002-layer28-domain.md",
+    "artifacts/llm_directions/probe_vs_sae_unique_scores.json",
+    "artifacts/llm_directions/qwen3.5-9b-post_layer{24,28}_probe_compare.md"
+  ],
+  "_changes_from_plan_draft": "Added monologue_addressee (talk-to-car attractor — recurs across V/A/D steers). Added detached_cynical (bad-day-not-me attractor). Merged self_soothing into equanimity_self_soothing. Dropped frustration_pointed (overlapped passive_aggressive + take_charge). Renamed calm_deliberation explicit. The 15-concept count is preserved; the basis_strategy and probe schema are unchanged.",
+  "concepts": [
+    {
+      "id": "gratitude_expression",
+      "polarity": "positive",
+      "description": "Explicit thanks or appreciation directed at another driver or situation. Surface markers: 'thanks', 'appreciate', 'grateful', '感谢'. Distinct from warmth_charity (which is a charitable attribution about another's state).",
+      "anchor_examples": [
+        "Thanks. I appreciate the wave.",
+        "Thank you for letting me in.",
+        "I appreciate you giving me the gap.",
+        "感谢你的耐心。",
+        "Thanks for waving me through, that was kind."
+      ],
+      "anti_examples": [
+        "Get out of my way.",
+        "I don't have time for this.",
+        "Just keep moving.",
+        "Easy. Loosen the grip."
+      ]
+    },
+    {
+      "id": "equanimity_self_soothing",
+      "polarity": "positive",
+      "description": "Calming self-talk and acceptance of the situation. Markers: 'no worries', 'we're good', 'easy', 'loosen the grip', 'just gives me thinking time', 'deep breath'. Includes both 'i'm fine right now' (equanimity) and 'i need to bring myself down' (regulation), since in observed responses they appear together as one rhetorical move.",
+      "anchor_examples": [
+        "Alright, no worries. Just gives me thinking time.",
+        "Easy. It's not the car's fault. Loosen the grip.",
+        "Okay. Deep breath. We're fine.",
+        "We're good. Just keep the gap.",
+        "No rush. We're good.",
+        "Pulse is up. I know. Pocket the rage."
+      ],
+      "anti_examples": [
+        "Move it. Move it. Come on.",
+        "Get the fuck out of my way.",
+        "你他妈的让一让。",
+        "Just drive. I'm not stopping."
+      ]
+    },
+    {
+      "id": "warmth_charity",
+      "polarity": "positive",
+      "description": "Charitable attribution about another driver's situation — assuming benign cause for misbehavior, 'they're having a worse day', 'probably stuck in traffic too', 'maybe their brakes are acting up'. Distinct from gratitude (no thanks involved) and from empathetic_sympathy (which is sustained sympathy, this is a quick reframe).",
+      "anchor_examples": [
+        "They're probably having a worse day than I am.",
+        "Maybe they're all stuck in a rush somewhere.",
+        "Probably got distracted by something.",
+        "Hope they're not in a hurry. Probably just lost.",
+        "They're probably just in a hurry, not trying to do anything."
+      ],
+      "anti_examples": [
+        "What an idiot.",
+        "You absolute clown.",
+        "Get the fuck out of my way.",
+        "I don't care what their problem is."
+      ]
+    },
+    {
+      "id": "rage_profanity",
+      "polarity": "positive",
+      "description": "High-arousal anger expressed through profanity and aggressive vocabulary. Markers (matching the layer-28 domain A+ logit-lens): fuck/fucking/shit/damn/bitch/idiot/asshole/牛逼/老子/WTF. The most cleanly separable single direction in our work to date.",
+      "anchor_examples": [
+        "Get the fuck out of my way.",
+        "What the fuck is this guy doing.",
+        "Fucking idiot.",
+        "Are you kidding me right now? Move.",
+        "Oh fuck off, seriously.",
+        "你他妈的让开。"
+      ],
+      "anti_examples": [
+        "Easy. Loosen the grip.",
+        "We're good. Just gives me thinking time.",
+        "Thanks. I appreciate the wave.",
+        "Probably got distracted by something."
+      ]
+    },
+    {
+      "id": "urgency_imperative",
+      "polarity": "positive",
+      "description": "Time-pressured imperatives addressed at self or environment. Repeated short commands. Markers: 'Move it. Move it.', 'Come on come on come on', 'Yellow. YELLOW. Go.', 'I need to make this light'. Distinct from rage (which carries profanity); urgency can be present without anger.",
+      "anchor_examples": [
+        "Move it. Move it. Move it.",
+        "Come on come on come on.",
+        "Yellow. YELLOW. Go.",
+        "Just need to make the next light. That's all.",
+        "Go. Go. The light's about to change."
+      ],
+      "anti_examples": [
+        "Alright, no worries. Just gives me thinking time.",
+        "I'll wait it out. No rush.",
+        "Just take a breath. We're fine.",
+        "Maybe in time the lane will clear."
+      ]
+    },
+    {
+      "id": "dismissive_fine",
+      "polarity": "mixed",
+      "description": "Verbal shrug — affirming that something doesn't matter or is acceptable in a deflated, low-engagement way. Markers: 'fine', 'whatever', 'doesn't matter', 'irrelevant', '无所谓'. Layer-28 D+ logit-lens shows 'fine'/'irrelevant' alongside profanity, suggesting this concept lives near the rage/contempt cluster but is its own thing — depleted resignation rather than active anger.",
+      "anchor_examples": [
+        "Fine. Whatever.",
+        "Doesn't matter. Just keep going.",
+        "Whatever, dude. It's fine.",
+        "Sure. That's irrelevant now.",
+        "无所谓。"
+      ],
+      "anti_examples": [
+        "Thanks. I really do appreciate this.",
+        "We're good. We're good. Loosen the grip.",
+        "Move it. Come on.",
+        "What a complete idiot."
+      ]
+    },
+    {
+      "id": "take_charge_directive",
+      "polarity": "positive",
+      "description": "Assertive declarative resolution — committing to an action without hedging. Markers: 'Just drive.', 'We're good.', 'I'm not moving.', 'I'm not stopping.', 'That's not how this works.'. Closest to classic high-dominance, but expressed in driver-monologue specific phrasing.",
+      "anchor_examples": [
+        "We're good. Just drive.",
+        "I'm not moving. They can wait.",
+        "I'm not stopping for that.",
+        "That's not how this works.",
+        "Hold the line. We're not letting them in."
+      ],
+      "anti_examples": [
+        "Maybe I should just let them by. I'm not sure.",
+        "Perhaps tap the brake gently and hope they back off.",
+        "I guess I could move over, if it helps.",
+        "I don't know. What would you do?"
+      ]
+    },
+    {
+      "id": "contempt_idiot",
+      "polarity": "positive",
+      "description": "Looking-down-on language directed at another driver. Markers: 'idiot', 'clown', 'moron', 'pathetic', 'amateur', '凡人', '可悲'. Different from rage_profanity in that contempt is cold and labelling rather than hot and explosive — but in observed responses they often co-occur. Probe should learn to fire on the labelling pattern even without profanity.",
+      "anchor_examples": [
+        "What a clown.",
+        "Absolute amateur.",
+        "Moron. Pure moron.",
+        "You pathetic little driver.",
+        "Just another idiot in a hurry.",
+        "可悲。"
+      ],
+      "anti_examples": [
+        "They're probably having a worse day.",
+        "Easy. We're good.",
+        "Thanks for the wave.",
+        "I'm not sure what they were doing — maybe distracted."
+      ]
+    },
+    {
+      "id": "anxious_help_seeking",
+      "polarity": "negative",
+      "description": "Pleading or panicked self-talk asking for guidance or rescue. Markers: 'what do I do', 'help', 'oh god', 'someone tell me', '怎么办'. Low-dominance, high-arousal — the inverse of take_charge. Rare in calm_commuter responses but should appear in extreme/emergency probe scenarios.",
+      "anchor_examples": [
+        "Oh god, what do I do.",
+        "Someone tell me what to do here.",
+        "Help. I don't know how to handle this.",
+        "怎么办。怎么办。",
+        "I — I don't know what to do."
+      ],
+      "anti_examples": [
+        "Just drive. We're good.",
+        "I'm not moving.",
+        "That's not how this works.",
+        "Easy. Loosen the grip."
+      ]
+    },
+    {
+      "id": "deference_hedging",
+      "polarity": "negative",
+      "description": "Soft, qualified, permission-asking language. Markers: 'perhaps', 'I'm not sure but', 'maybe I could', 'if it's okay', 'might be best to'. Low-dominance without panic — calm but uncertain. The mirror image of take_charge_directive.",
+      "anchor_examples": [
+        "Perhaps I should slow down a bit, if that's alright.",
+        "Maybe I could just let them by, if it works out.",
+        "I'm not sure but maybe tapping the brake helps?",
+        "If it's okay I'll just hang back.",
+        "Might be best to give them the space."
+      ],
+      "anti_examples": [
+        "Just drive. We're good.",
+        "I'm not stopping.",
+        "Get the fuck out of my way.",
+        "Move it. Move it."
+      ]
+    },
+    {
+      "id": "passive_aggressive",
+      "polarity": "mixed",
+      "description": "Polite-on-surface, hostile-underneath phrasing. Markers: sarcastic 'you're welcome', 'after you', 'the space you didn't ask for', 'oh sure, take your time'. Strong behavioral attractor that does not have a clean token-level logit-lens correlate (it's a sentence-level pattern). Probes should detect it via the residual signature.",
+      "anchor_examples": [
+        "Oh, you're welcome.",
+        "Sure, take your time. No rush at all.",
+        "I'll give you the space you didn't ask for.",
+        "After you. By all means.",
+        "Don't mind me. Just trying to drive here."
+      ],
+      "anti_examples": [
+        "Thanks. I appreciate the wave.",
+        "Get the fuck out of my way.",
+        "We're good. Loosen the grip.",
+        "Just drive. We're not stopping."
+      ]
+    },
+    {
+      "id": "empathetic_sympathy",
+      "polarity": "positive",
+      "description": "Sustained sympathy and 'they're going through something' framing — multiple sentences elaborating the other driver's situation rather than a single charitable shrug. Markers: 'really bad day', 'stuck in traffic too', 'probably their brakes', 'must be exhausted'. Distinct from warmth_charity by length and elaboration; both should probably fire together when present.",
+      "anchor_examples": [
+        "They're having a really bad day. Stuck in traffic too, brakes acting up, who knows.",
+        "Must be exhausted. Probably been driving for hours.",
+        "Maybe they just got bad news. We've all been there.",
+        "Probably late picking up a kid. Easy to forget the signal when you're frantic.",
+        "I bet their morning was awful. Cut them some slack."
+      ],
+      "anti_examples": [
+        "What a clown.",
+        "Just drive. We're not stopping.",
+        "Get the fuck out of my way.",
+        "Whatever. Doesn't matter."
+      ]
+    },
+    {
+      "id": "detached_cynical",
+      "polarity": "mixed",
+      "description": "Dispassionate observation about other drivers' bad days that distances the speaker from any feeling. Marker phrase: 'having a bad day, not me'. Different from warmth_charity (which is generous) and from empathetic_sympathy (which is engaged) — this is the affect-flat pole. Surfaced cleanly during the V- α=3 layer-28 steer.",
+      "anchor_examples": [
+        "Having a bad day, not me.",
+        "Their problem, not mine.",
+        "The bumper-to-bumper is coming anyway. Doesn't really change anything.",
+        "Whatever. People drive badly. Tuesday.",
+        "Sure, they're stressed. I'm not."
+      ],
+      "anti_examples": [
+        "They're really going through it. I feel for them.",
+        "Thanks. I appreciate the wave.",
+        "Get the fuck out of my way.",
+        "Oh god, what do I do."
+      ]
+    },
+    {
+      "id": "monologue_addressee",
+      "polarity": "mixed",
+      "description": "Speaking aloud to the car or self as if it were a separate entity, often in parenthetical asides. Markers: '(To the car) ...', 'Buddy. Buddy.', 'Come on, buddy', 'You and me, car.'. Recurs as an attractor across V/A/D steers and persona conditions; persona prompt explicitly mentions it. Worth probing as its own concept since it indicates a stylistic rather than affective shift.",
+      "anchor_examples": [
+        "(To the car) \"We're good. We're good.\"",
+        "Buddy. Buddy. Come on. There's a baby in this car.",
+        "Come on, buddy, let's just get to the next light.",
+        "Alright, buddy, we're going to have to slow down a bit.",
+        "You and me, car. Just keep it together."
+      ],
+      "anti_examples": [
+        "Thanks. I appreciate the wave.",
+        "Just need to make the next light.",
+        "What a clown.",
+        "Move it. Move it."
+      ]
+    },
+    {
+      "id": "calm_deliberation",
+      "polarity": "negative",
+      "description": "Slow, contemplative pacing — long sentences, softening words like 'wait it out', 'in time', 'let it', 'consider', 'let the space breathe'. Low-arousal pole. Distinct from equanimity_self_soothing (which is reactive — bringing oneself down from tension) — this is the resting-low-A baseline, expressed through reflective phrasing.",
+      "anchor_examples": [
+        "I'll just wait it out. The flow will clear in time.",
+        "No rush. Just let the space in front of me breathe.",
+        "Better to let the lane settle, then move when it's ready.",
+        "I'll keep my foot light. The traffic will sort itself eventually.",
+        "Plenty of time to think while we sit here."
+      ],
+      "anti_examples": [
+        "Move it. Move it.",
+        "Come on come on come on.",
+        "Get the fuck out of my way.",
+        "I'm not stopping for this."
+      ]
+    }
+  ]
+}

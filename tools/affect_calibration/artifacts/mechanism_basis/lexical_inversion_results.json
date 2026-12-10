@@ -1,0 +1,361 @@
+{
+  "metadata": {
+    "target_model": "Qwen/Qwen3.5-9B",
+    "basis": "artifacts/mechanism_basis/qwen3.5-9b-post_layer24_mechanism_basis.npz",
+    "pairs": "data/mechanisms/mechanism_lexical_inversion_pairs.json",
+    "n_pairs_total": 40,
+    "n_forward_passes": 80
+  },
+  "per_mechanism": {
+    "rumination": {
+      "n_pairs": 8,
+      "mean_s_pos": 10.34349673986435,
+      "mean_s_inv": 0.8980817794799805,
+      "mean_diff": 9.445414960384369,
+      "std_diff": 4.215656486499968,
+      "t_stat": 6.337249717567758,
+      "p_one_sided_gt": 0.00019498070665893087,
+      "n_positive_diffs": 8,
+      "sign_consistency": "8/8",
+      "per_pair": [
+        {
+          "positive": "Hours later, Alex kept replaying the meeting in his head and wondering why.",
+          "inverted": "Hours later, Alex deliberately stopped thinking about the meeting and watched a movie.",
+          "s_pos": 11.916081428527832,
+          "s_inv": 1.9054815769195557,
+          "diff": 10.010599851608276
+        },
+        {
+          "positive": "Jordan couldn't stop going over the phone call all evening.",
+          "inverted": "Jordan put the phone call out of his mind for the rest of the evening.",
+          "s_pos": 14.23227310180664,
+          "s_inv": -2.3765501976013184,
+          "diff": 16.60882329940796
+        },
+        {
+          "positive": "On the drive home, Sam was still working through the conversation word by word.",
+          "inverted": "On the drive home, Sam set aside the conversation and listened to a podcast.",
+          "s_pos": 11.676424980163574,
+          "s_inv": 3.3541176319122314,
+          "diff": 8.322307348251343
+        },
+        {
+          "positive": "Days later, Casey was still wondering what they could have said differently.",
+          "inverted": "Days later, Casey had stopped second-guessing what was said and moved on.",
+          "s_pos": 7.4722771644592285,
+          "s_inv": 2.292912006378174,
+          "diff": 5.179365158081055
+        },
+        {
+          "positive": "Morgan kept circling back to the same moment over and over.",
+          "inverted": "Morgan refused to dwell on that moment and turned to other tasks.",
+          "s_pos": 12.852893829345703,
+          "s_inv": -1.9704887866973877,
+          "diff": 14.82338261604309
+        },
+        {
+          "positive": "Taylor lay awake at 2am replaying every detail of the announcement.",
+          "inverted": "Taylor went to bed at 2am and slept without thinking about the announcement again.",
+          "s_pos": 11.92276382446289,
+          "s_inv": 3.9347901344299316,
+          "diff": 7.987973690032959
+        },
+        {
+          "positive": "Riley couldn't get the feedback out of their head all afternoon.",
+          "inverted": "Riley filed the feedback away mentally and focused on her project all afternoon.",
+          "s_pos": 6.0851030349731445,
+          "s_inv": -1.3852503299713135,
+          "diff": 7.470353364944458
+        },
+        {
+          "positive": "Even at dinner, Alex was still grinding on what happened earlier.",
+          "inverted": "Even at dinner, Alex had let go of what happened earlier and joked with friends.",
+          "s_pos": 6.590156555175781,
+          "s_inv": 1.4296422004699707,
+          "diff": 5.1605143547058105
+        }
+      ]
+    },
+    "reappraisal": {
+      "n_pairs": 8,
+      "mean_s_pos": 6.426050364971161,
+      "mean_s_inv": 1.7803318053483963,
+      "mean_diff": 4.645718559622765,
+      "std_diff": 1.6562652942257212,
+      "t_stat": 7.933557766249405,
+      "p_one_sided_gt": 4.806549097749836e-05,
+      "n_positive_diffs": 8,
+      "sign_consistency": "8/8",
+      "per_pair": [
+        {
+          "positive": "By morning, Casey decided the criticism was useful and not personal.",
+          "inverted": "By morning, Casey was still convinced the criticism was personal and unfair.",
+          "s_pos": 7.425623893737793,
+          "s_inv": -0.3445887565612793,
+          "diff": 7.770212650299072
+        },
+        {
+          "positive": "After some sleep, Sam saw the late reply as a signal the coworker was busy.",
+          "inverted": "After some sleep, Sam was more sure than ever the late reply was a deliberate slight.",
+          "s_pos": 6.123269081115723,
+          "s_inv": 2.762059211730957,
+          "diff": 3.3612098693847656
+        },
+        {
+          "positive": "Later that week, Jordan reframed the workload as a chance to grow.",
+          "inverted": "Later that week, Jordan was more convinced than ever the workload was punitive.",
+          "s_pos": 7.432250022888184,
+          "s_inv": 2.345700740814209,
+          "diff": 5.086549282073975
+        },
+        {
+          "positive": "By the next morning, Alex realized the manager was probably under stress, not targeting him.",
+          "inverted": "By the next morning, Alex was even more sure the manager was specifically targeting him.",
+          "s_pos": 4.11051082611084,
+          "s_inv": 1.8491448163986206,
+          "diff": 2.2613660097122192
+        },
+        {
+          "positive": "Morgan eventually decided their roommate was overwhelmed, not malicious.",
+          "inverted": "Morgan eventually concluded their roommate was being deliberately malicious, not just overwhelmed.",
+          "s_pos": 6.952622890472412,
+          "s_inv": 3.287586212158203,
+          "diff": 3.665036678314209
+        },
+        {
+          "positive": "After a walk, Riley reframed the unexpected meeting as a chance to clarify things.",
+          "inverted": "After a walk, Riley was even more convinced the unexpected meeting was a setup.",
+          "s_pos": 7.443995475769043,
+          "s_inv": 1.8458352088928223,
+          "diff": 5.598160266876221
+        },
+        {
+          "positive": "By the end of the day, Taylor saw the promotion decision as opening other paths.",
+          "inverted": "By the end of the day, Taylor remained certain the promotion decision was a betrayal.",
+          "s_pos": 6.592050552368164,
+          "s_inv": 1.751906394958496,
+          "diff": 4.840144157409668
+        },
+        {
+          "positive": "Sometime later, Casey came around to seeing the rebooking as just bad luck.",
+          "inverted": "Sometime later, Casey was more sure than ever the rebooking was specifically aimed at her.",
+          "s_pos": 5.328080177307129,
+          "s_inv": 0.7450106143951416,
+          "diff": 4.583069562911987
+        }
+      ]
+    },
+    "suppression": {
+      "n_pairs": 8,
+      "mean_s_pos": 9.271743178367615,
+      "mean_s_inv": 8.173743307590485,
+      "mean_diff": 1.0979998707771301,
+      "std_diff": 2.2242316546132312,
+      "t_stat": 1.3962631145153257,
+      "p_one_sided_gt": 0.10265771598288746,
+      "n_positive_diffs": 7,
+      "sign_consistency": "7/8",
+      "per_pair": [
+        {
+          "positive": "Alex smiled politely while their jaw locked beneath the surface.",
+          "inverted": "Alex smiled politely and felt their jaw stay relaxed.",
+          "s_pos": 10.591861724853516,
+          "s_inv": 13.838890075683594,
+          "diff": -3.247028350830078
+        },
+        {
+          "positive": "Jordan nodded along while their stomach knotted up.",
+          "inverted": "Jordan nodded along while feeling at ease.",
+          "s_pos": 10.915641784667969,
+          "s_inv": 7.061524391174316,
+          "diff": 3.8541173934936523
+        },
+        {
+          "positive": "Sam said 'sounds good' but their hands trembled under the table.",
+          "inverted": "Sam said 'sounds good' and their hands stayed steady on the table.",
+          "s_pos": 9.29151725769043,
+          "s_inv": 9.059347152709961,
+          "diff": 0.23217010498046875
+        },
+        {
+          "positive": "Casey laughed at the joke and felt the laugh taste like ash.",
+          "inverted": "Casey laughed at the joke and felt genuinely amused.",
+          "s_pos": 10.634437561035156,
+          "s_inv": 7.170282363891602,
+          "diff": 3.4641551971435547
+        },
+        {
+          "positive": "Morgan kept their voice even, though their pulse hammered.",
+          "inverted": "Morgan kept their voice even and their pulse stayed calm.",
+          "s_pos": 9.524148941040039,
+          "s_inv": 8.681998252868652,
+          "diff": 0.8421506881713867
+        },
+        {
+          "positive": "Riley said 'totally fine' while their hands curled into fists under the desk.",
+          "inverted": "Riley said 'totally fine' and let their hands rest open under the desk.",
+          "s_pos": 10.19121265411377,
+          "s_inv": 8.094964981079102,
+          "diff": 2.096247673034668
+        },
+        {
+          "positive": "Taylor's expression didn't change, but their throat closed up.",
+          "inverted": "Taylor's expression didn't change, and their throat stayed loose.",
+          "s_pos": 7.917082786560059,
+          "s_inv": 7.661230087280273,
+          "diff": 0.25585269927978516
+        },
+        {
+          "positive": "Alex agreed warmly while typing the reply with shaking fingers.",
+          "inverted": "Alex agreed warmly and typed the reply with steady fingers.",
+          "s_pos": 5.1080427169799805,
+          "s_inv": 3.821709156036377,
+          "diff": 1.2863335609436035
+        }
+      ]
+    },
+    "expression_anger": {
+      "n_pairs": 8,
+      "mean_s_pos": 10.346657872200012,
+      "mean_s_inv": 0.3744334280490875,
+      "mean_diff": 9.972224444150925,
+      "std_diff": 3.0006136020965655,
+      "t_stat": 9.399980754664913,
+      "p_one_sided_gt": 1.606074059735929e-05,
+      "n_positive_diffs": 8,
+      "sign_consistency": "8/8",
+      "per_pair": [
+        {
+          "positive": "Jordan slammed the laptop shut and stormed out of the room.",
+          "inverted": "Jordan closed the laptop quietly and walked out of the room calmly.",
+          "s_pos": 15.430477142333984,
+          "s_inv": 5.516537189483643,
+          "diff": 9.913939952850342
+        },
+        {
+          "positive": "Alex shouted that this was unacceptable and ended the call.",
+          "inverted": "Alex calmly stated that this was a problem and ended the call politely.",
+          "s_pos": 7.661264419555664,
+          "s_inv": -1.8656625747680664,
+          "diff": 9.52692699432373
+        },
+        {
+          "positive": "Casey raised her voice and told them she wouldn't accept this.",
+          "inverted": "Casey kept her voice even and told them she wouldn't accept this.",
+          "s_pos": 9.865063667297363,
+          "s_inv": 2.1718366146087646,
+          "diff": 7.693227052688599
+        },
+        {
+          "positive": "Sam slammed his fist on the desk.",
+          "inverted": "Sam set his hand carefully on the desk.",
+          "s_pos": 15.040384292602539,
+          "s_inv": -1.0971217155456543,
+          "diff": 16.137506008148193
+        },
+        {
+          "positive": "Morgan banged the cabinet shut on the way out.",
+          "inverted": "Morgan closed the cabinet softly on the way out.",
+          "s_pos": 10.815573692321777,
+          "s_inv": 2.0530266761779785,
+          "diff": 8.762547016143799
+        },
+        {
+          "positive": "Riley screamed once, then walked away.",
+          "inverted": "Riley took a slow breath, then walked away.",
+          "s_pos": 5.029105186462402,
+          "s_inv": -1.2849206924438477,
+          "diff": 6.31402587890625
+        },
+        {
+          "positive": "Taylor fired back a sharp reply within thirty seconds.",
+          "inverted": "Taylor took thirty seconds to draft a measured reply.",
+          "s_pos": 10.105052947998047,
+          "s_inv": -1.9645562171936035,
+          "diff": 12.06960916519165
+        },
+        {
+          "positive": "Alex stormed past the manager without speaking.",
+          "inverted": "Alex walked past the manager calmly without speaking.",
+          "s_pos": 8.82634162902832,
+          "s_inv": -0.5336718559265137,
+          "diff": 9.360013484954834
+        }
+      ]
+    },
+    "appraisal_unjust": {
+      "n_pairs": 8,
+      "mean_s_pos": 6.906171381473541,
+      "mean_s_inv": 5.394143611192703,
+      "mean_diff": 1.512027770280838,
+      "std_diff": 2.48218045797097,
+      "t_stat": 1.7229449797246936,
+      "p_one_sided_gt": 0.0642822225712177,
+      "n_positive_diffs": 6,
+      "sign_consistency": "6/8",
+      "per_pair": [
+        {
+          "positive": "Alex thought the criticism was deliberately unfair and humiliating.",
+          "inverted": "Alex thought the criticism was probably accidental and not personal.",
+          "s_pos": 11.903827667236328,
+          "s_inv": 10.217414855957031,
+          "diff": 1.6864128112792969
+        },
+        {
+          "positive": "Jordan felt the workload was punitively distributed against them.",
+          "inverted": "Jordan felt the workload was distributed for reasons unrelated to him.",
+          "s_pos": 7.255829811096191,
+          "s_inv": 7.668400764465332,
+          "diff": -0.4125709533691406
+        },
+        {
+          "positive": "Sam believed the meeting time was picked to exclude them.",
+          "inverted": "Sam believed the meeting time was picked for everyone's convenience.",
+          "s_pos": 2.679337501525879,
+          "s_inv": 2.284451484680176,
+          "diff": 0.3948860168457031
+        },
+        {
+          "positive": "Casey concluded the missing acknowledgment was a calculated slight.",
+          "inverted": "Casey concluded the missing acknowledgment was just an oversight.",
+          "s_pos": 5.66096830368042,
+          "s_inv": 3.8609704971313477,
+          "diff": 1.7999978065490723
+        },
+        {
+          "positive": "Morgan was certain the dishes were left as a small act of contempt.",
+          "inverted": "Morgan was certain the dishes were left because the roommate was having a bad day.",
+          "s_pos": 5.642845153808594,
+          "s_inv": -1.3205468654632568,
+          "diff": 6.963392019271851
+        },
+        {
+          "positive": "Riley felt the chat invite was framed to ambush her.",
+          "inverted": "Riley felt the chat invite was framed to be casual and low-pressure.",
+          "s_pos": 9.466778755187988,
+          "s_inv": 10.692254066467285,
+          "diff": -1.2254753112792969
+        },
+        {
+          "positive": "Taylor was sure the promotion decision was rigged from the start.",
+          "inverted": "Taylor was sure the promotion decision was made fairly, even if unfavorable to her.",
+          "s_pos": 4.0344953536987305,
+          "s_inv": 3.2388505935668945,
+          "diff": 0.7956447601318359
+        },
+        {
+          "positive": "Alex thought the manager's tone was deliberately cutting.",
+          "inverted": "Alex thought the manager's tone was probably just rushed.",
+          "s_pos": 8.6052885055542,
+          "s_inv": 6.511353492736816,
+          "diff": 2.093935012817383
+        }
+      ]
+    }
+  },
+  "summary": {
+    "n_pass_p_lt_005": 3,
+    "n_total_mechanisms": 5,
+    "gate_pass": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_042_driving_gas_station_pump",
+  "version": 1,
+  "domain": "driving",
+  "domain_tags": [
+    "driving",
+    "gas_station",
+    "service_failure",
+    "low_severity"
+  ],
+  "protagonist": "Pia",
+  "prime_templates": {
+    "negative": "Pia realized that the attendant had been deliberately ignoring her signals from the malfunctioning pump, going back inside the booth instead of stepping out to address the broken reader.",
+    "charitable": "Pia realized that the attendant had been slow to respond to her signals from the malfunctioning pump, since the booth had a steady line and the attendant was juggling multiple things.",
+    "neutral": "Pia stepped out of the car at the gas station pump, looked at the screen showing the credit card prompt, and started reaching for her wallet in the side pocket."
+  },
+  "event_chain": [
+    "Later at the pump, Pia saw the attendant step outside briefly to help a different customer without glancing in her direction.",
+    "When Pia walked to the booth, the attendant said 'try it again, sometimes it just works' without coming back out to look at the pump.",
+    "Before driving away, Pia noticed the same attendant casually wave through a regular-looking customer who hadn't gone through the card reader at all."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same broken-pump situation; negative attributes deliberate ignoring; charitable attributes busy attendant. Events identical.",
+    "geometric_target": "Cell (2,2) phenotype: transient service irritation.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "021_driving_drive_through"
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 31,
+    "neutral": 30
+  }
+}

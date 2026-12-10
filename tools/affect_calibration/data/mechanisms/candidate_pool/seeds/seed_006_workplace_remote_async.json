@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_006_workplace_remote_async",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": [
+    "workplace",
+    "remote",
+    "async",
+    "timezone",
+    "visibility"
+  ],
+  "protagonist": "Damon",
+  "prime_templates": {
+    "negative": "Damon realized that decisions from the morning standup he had missed were being treated as final, with the team moving forward without his input.",
+    "charitable": "Damon realized that decisions from the morning standup he had missed were being treated as drafts, with the team awaiting his input through async channels.",
+    "neutral": "Damon opened the team channel, scrolled through the morning's discussion threads, and started reading the meeting notes that had been posted by the auto-recorder bot."
+  },
+  "event_chain": [
+    "Later, Damon saw that a design choice had been made and merged before he could review it that afternoon.",
+    "The next day, Damon's question in the team channel about the design choice received a single emoji reaction and no replies.",
+    "By the end of the week, Damon noticed his name had been removed from the design-review group as part of a 'streamlining' update."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same async-decision context; negative attributes finality + exclusion; charitable attributes drafts + waiting. Events identical.",
+    "saturation_concern": "Remote-work frustrations are a common LLM training-data theme; possible default toward 'remote work problem' framing.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 24,
+    "charitable": 25,
+    "neutral": 25
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_050_npc_ranger_rogue_scout",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "scouting",
+    "party_dynamic"
+  ],
+  "protagonist": "Vera",
+  "prime_templates": {
+    "negative": "Vera realized the rogue companion had been deliberately slipping away during scouting runs through the borderlands, leaving Vera exposed at the front while the rogue worked unseen pockets.",
+    "charitable": "Vera realized the rogue companion had been taking their own paths during scouting runs through the borderlands, since rogues operated best out of formation with wider terrain to cover.",
+    "neutral": "Vera moved through the borderland brush along the marked trail, looked at the tracks pressed into the soft mud, and started checking her bow string and the arrows in the quiver."
+  },
+  "event_chain": [
+    "Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete.",
+    "Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop.",
+    "Before the next assignment, the rogue suggested 'you take the south paths this time \u2014 they suit your style' without explaining the change."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same slipping-away pattern; negative attributes deliberate cowardice/profit; charitable attributes operating-out-of-formation. Events identical.",
+    "geometric_target": "Cell (3,1) phenotype: party-dynamic adversarial-but-episodic.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "029_npc_dungeon_companion"
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 29,
+    "neutral": 31
+  }
+}

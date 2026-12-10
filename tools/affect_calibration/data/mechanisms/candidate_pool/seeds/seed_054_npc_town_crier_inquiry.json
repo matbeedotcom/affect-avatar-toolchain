@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_054_npc_town_crier_inquiry",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "town_crier",
+    "info_gathering"
+  ],
+  "protagonist": "Yuna",
+  "prime_templates": {
+    "negative": "Yuna realized the town crier had been deliberately ignoring her questions about the recent disturbances in the lower quarter, switching topic each time while reading the daily proclamations.",
+    "charitable": "Yuna realized the town crier had been hesitant to discuss the recent disturbances in the lower quarter on the public platform, since the topic drew attention from passing officials.",
+    "neutral": "Yuna walked into the central square at the morning hour, looked at the gathering crowd around the proclamation post, and started reading the scrolls pinned to the noticeboard."
+  },
+  "event_chain": [
+    "Later, Yuna saw the crier hand off the next proclamation to a colleague and step into a side alley with a different passerby.",
+    "After a while, two figures in dark cloaks approached the crier and exchanged a few words before leaving in different directions.",
+    "Before midday, the crier returned to the platform and called Yuna over with the comment 'come back at evening bell, perhaps.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same info-gathering hesitance; negative attributes deliberate ignoring; charitable attributes officials-attention concern. Events identical.",
+    "geometric_target": "Cell (3,2) phenotype: cooperative-but-evasive info-gathering.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "025_npc_tavern_keeper"
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 29,
+    "neutral": 28
+  }
+}

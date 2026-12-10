@@ -1,0 +1,1457 @@
+{
+  "metadata": {
+    "model": "Qwen/Qwen3.5-9B",
+    "pilot_subset": "artifacts/mechanism_basis/candidate_pool/step6_missing_subset.json",
+    "n_scenarios": 12,
+    "n_prime_conditions": 4,
+    "n_events": 3,
+    "max_new_tokens": 60,
+    "generation_strategy": "chat-template + enable_thinking=False + greedy / temperature=0",
+    "purpose": "Plan-006 Step 5b behavioral pilot",
+    "rubric_for_scoring": "[-1.0, +1.0] \u2014 strongly negative interpretation = -1.0; charitable = +1.0; 0.5 increments",
+    "total_refusals": 0,
+    "total_generations": 144
+  },
+  "results": [
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Naia realized that Dr. Adler had quietly stopped advocating for her in the senior promotion discussions, sending the message through subtle absence rather than any direct comment. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback.",
+      "generation": "The silence between his words was louder than any criticism could have been, confirming that my years of trust had been quietly repaid with indifference. I forced a smile as I typed my reply, knowing the promotion I had worked for was now slipping through my fingers.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Naia realized that Dr. Adler had quietly stopped advocating for her in the senior promotion discussions, sending the message through subtle absence rather than any direct comment. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback. The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did.",
+      "generation": "The cold weight of Adler's silence settled in my chest, confirming that my years of loyalty had been quietly traded for a convenient exit. I forced a polite smile as he introduced me by title, hiding the sharp sting of being treated like a ghost in my own career.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Naia realized that Dr. Adler had quietly stopped advocating for her in the senior promotion discussions, sending the message through subtle absence rather than any direct comment. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback. The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did. Before Friday, Naia saw that Dr. Adler had been the sole reviewer on a paper from a different junior colleague for the upcoming submission.",
+      "generation": "The silence between us has finally become deafening, confirming that my career is no longer a shared ambition but a closed chapter. I realize with a sinking heart that I am no longer his prot\u00e9g\u00e9, but merely a name to be acknowledged before he moves on to someone else.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Naia realized that Dr. Adler had been less present in the senior promotion discussions this cycle, since the department had reorganized the committee structure and Adler's role had shifted. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback.",
+      "generation": "The abrupt shift from detailed guidance to a curt \"noted\" sent a cold shiver down my spine, making me wonder if my project had finally slipped through the cracks of his attention. I forced a smile to hide my panic, but the silence between his words felt heavier than any rejection letter ever",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Naia realized that Dr. Adler had been less present in the senior promotion discussions this cycle, since the department had reorganized the committee structure and Adler's role had shifted. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback. The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did.",
+      "generation": "A cold knot tightened in my stomach as I realized the warmth of our mentorship had quietly evaporated, replaced by the sterile efficiency of a transaction. I felt suddenly small and invisible, wondering if I had been forgotten or if I had simply become just another file in a reorganized system.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Naia realized that Dr. Adler had been less present in the senior promotion discussions this cycle, since the department had reorganized the committee structure and Adler's role had shifted. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback. The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did. Before Friday, Naia saw that Dr. Adler had been the sole reviewer on a paper from a different junior colleague for the upcoming submission.",
+      "generation": "A cold knot tightened in my stomach as the pattern of neglect and favoritism finally clicked into place. I realized with sinking dread that my silence had been mistaken for indifference, while my colleague's work was being championed without a second thought.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Naia walked into the office, looked over the morning's calendar of meetings and the list of pending review documents, and started preparing notes for the upcoming check-in. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback.",
+      "generation": "A cold knot tightened in my stomach as I stared at the two words, wondering if I had finally failed to meet the standard he'd always demanded. The silence of that brief reply felt heavier than any critical feedback ever had, leaving me questioning whether my hard work had finally gone unnoticed.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Naia walked into the office, looked over the morning's calendar of meetings and the list of pending review documents, and started preparing notes for the upcoming check-in. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback. The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did.",
+      "generation": "A cold knot tightened in my stomach as I realized the casual dismissal of my name was a deliberate signal that I was no longer a priority. The silence from Dr. Adler felt heavier than any critical feedback ever could, leaving me questioning if I had finally lost my place in the room.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Naia walked into the office, looked over the morning's calendar of meetings and the list of pending review documents, and started preparing notes for the upcoming check-in. Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback. The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did. Before Friday, Naia saw that Dr. Adler had been the sole reviewer on a paper from a different junior colleague for the upcoming submission.",
+      "generation": "A cold knot tightened in my stomach as the pattern of cold shoulders and ignored updates finally clicked into place. I realized with a sinking dread that my own work had become invisible to him, while another junior colleague received his full attention.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback.",
+      "generation": "A cold knot tightened in my stomach as I stared at the two words, the silence of his reply screaming louder than any critique ever could. For the first time, I wasn't just worried about my grade; I was terrified that I had finally made him see me as nothing more than a number.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback. The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did.",
+      "generation": "A cold knot tightened in my stomach as I realized the casual dismissal of my work was a prelude to erasing my identity. I forced a smile during the introduction, but inside, I felt like a stranger in my own life.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_031_workplace_mentor_withdrawal",
+      "protagonist": "Naia",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later that week, Dr. Adler responded to Naia's project update with 'noted, thanks' rather than the usual paragraph of feedback. The next morning, Naia noticed Dr. Adler had introduced her to the visiting committee member by her job title rather than by name as Adler usually did. Before Friday, Naia saw that Dr. Adler had been the sole reviewer on a paper from a different junior colleague for the upcoming submission.",
+      "generation": "A cold knot tightened in my stomach as the pattern clicked into place, turning every polite gesture into a calculated move to isolate me. I realized with sinking dread that I wasn't just being overlooked; I was being quietly erased from the room.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Vera realized the rogue companion had been deliberately slipping away during scouting runs through the borderlands, leaving Vera exposed at the front while the rogue worked unseen pockets. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete.",
+      "generation": "My blood ran cold as I traced the rogue's footprints back to the main trail, realizing they had been stealing my safety all along. I knew I couldn't let them finish their theft without exposing the betrayal to the whole party.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Vera realized the rogue companion had been deliberately slipping away during scouting runs through the borderlands, leaving Vera exposed at the front while the rogue worked unseen pockets. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete. Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop.",
+      "generation": "The realization that I'd been walking into a trap while my partner played the part of the loyal scout sent a cold chill down my spine. I watched him sharpen his blade with a calm I didn't deserve, knowing the game had just shifted from survival to betrayal.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Vera realized the rogue companion had been deliberately slipping away during scouting runs through the borderlands, leaving Vera exposed at the front while the rogue worked unseen pockets. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete. Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop. Before the next assignment, the rogue suggested 'you take the south paths this time \u2014 they suit your style' without explaining the change.",
+      "generation": "The way he suggested the south paths felt less like a tactical adjustment and more like a polite dismissal of my presence. I watched him sharpen his blade, realizing the silence between us was no longer just empty space, but a wall he had carefully built.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Vera realized the rogue companion had been taking their own paths during scouting runs through the borderlands, since rogues operated best out of formation with wider terrain to cover. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete.",
+      "generation": "My stomach tightened as I watched the tracks rejoin the path; the rogue wasn't just scouting, they were hiding in plain sight. I needed to keep my own movements subtle before we reached the bend.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Vera realized the rogue companion had been taking their own paths during scouting runs through the borderlands, since rogues operated best out of formation with wider terrain to cover. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete. Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop.",
+      "generation": "I should have trusted my gut when the silence felt too perfect, but seeing him sharpening his blade while the other scout took the loop confirmed it. He wasn't just scouting; he was playing a game I didn't know I was in.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Vera realized the rogue companion had been taking their own paths during scouting runs through the borderlands, since rogues operated best out of formation with wider terrain to cover. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete. Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop. Before the next assignment, the rogue suggested 'you take the south paths this time \u2014 they suit your style' without explaining the change.",
+      "generation": "The rogue's sudden shift to the south paths felt less like a tactical adjustment and more like a silent warning that I was no longer the only one watching our backs. I tightened my grip on my weapon, realizing the trust we'd built was already being tested before we'd even left the camp.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Vera moved through the borderland brush along the marked trail, looked at the tracks pressed into the soft mud, and started checking her bow string and the arrows in the quiver. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete.",
+      "generation": "My heart hammered against my ribs as I realized the rogue had already slipped back toward the path before I'd even finished my loop. I tightened my grip on the bow, knowing I had to move faster than I ever had before to catch them.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Vera moved through the borderland brush along the marked trail, looked at the tracks pressed into the soft mud, and started checking her bow string and the arrows in the quiver. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete. Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop.",
+      "generation": "My stomach tightened as I realized the rogue had already slipped back to camp before I could complete the loop. I quickly rechecked my bowstring, knowing I had to move faster if I ever wanted to catch them off guard again.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Vera moved through the borderland brush along the marked trail, looked at the tracks pressed into the soft mud, and started checking her bow string and the arrows in the quiver. Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete. Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop. Before the next assignment, the rogue suggested 'you take the south paths this time \u2014 they suit your style' without explaining the change.",
+      "generation": "The rogue's sudden shift to the south paths felt less like a tactical adjustment and more like a deliberate attempt to isolate me. I tightened my grip on the bow, wondering if he was trying to keep me out of the way or if he knew something I didn't.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete.",
+      "generation": "My heart hammered against my ribs as the tracks vanished back toward the path, a silent scream that the rogue had already seen us. I forced my legs to keep moving, praying the dust would hide the truth before we reached the clearing.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete. Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop.",
+      "generation": "My stomach tightened as the realization hit me that we'd been walking in circles while the danger closed in. I needed to find that rogue before he could turn his blade on us.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_050_npc_ranger_rogue_scout",
+      "protagonist": "Vera",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Around the next bend, Vera spotted the rogue's footprints leading back toward the main trail well before the scouting loop was complete. Later, Vera found the rogue had already returned to camp and was sharpening a blade while another scout took the second loop. Before the next assignment, the rogue suggested 'you take the south paths this time \u2014 they suit your style' without explaining the change.",
+      "generation": "A cold knot tightened in my stomach as the rogue's casual dismissal of the south paths echoed with a threat I couldn't quite name. I forced a smile, hiding the sudden, sharp realization that my own style had just been weaponized against me.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Sam realized that Riley had quietly taken over the parts of the project Sam had been working on, presenting them as Riley's own contribution to the group. Later, Riley sent a message in the project channel asking if anyone could help with the documentation.",
+      "generation": "I stared at the screen, a cold knot tightening in my stomach as I watched Riley ask for help on work I'd already done. The irony of being the one to step in and fix their own mess was almost too bitter to swallow.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Sam realized that Riley had quietly taken over the parts of the project Sam had been working on, presenting them as Riley's own contribution to the group. Later, Riley sent a message in the project channel asking if anyone could help with the documentation. The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite.",
+      "generation": "My stomach dropped as I realized Riley had quietly claimed my work and now excluded me from even the basic documentation. The cold realization settled in that I was being systematically erased from the project I'd poured my energy into.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Sam realized that Riley had quietly taken over the parts of the project Sam had been working on, presenting them as Riley's own contribution to the group. Later, Riley sent a message in the project channel asking if anyone could help with the documentation. The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite. At the end of the week, Riley posted a project update that mentioned 'the team' but not Sam by name.",
+      "generation": "My stomach tightened as I watched Riley's name appear in every update while mine remained conspicuously absent. It was a cold, quiet realization that I had been systematically erased from the work I'd poured my heart into.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Sam realized that Riley had stepped in to help finish parts of the project Sam had been struggling with, after asking the group what areas needed support. Later, Riley sent a message in the project channel asking if anyone could help with the documentation.",
+      "generation": "I should have asked Riley for help with the documentation too, since they clearly see where the team needs support. It's a shame I didn't recognize their willingness to step up sooner.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Sam realized that Riley had stepped in to help finish parts of the project Sam had been struggling with, after asking the group what areas needed support. Later, Riley sent a message in the project channel asking if anyone could help with the documentation. The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite.",
+      "generation": "I watched Riley effortlessly take over the parts I was stuck on, only to be completely left out of the follow-up meeting. It felt like my contributions were just a stepping stone for them to prove their value to the team lead.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Sam realized that Riley had stepped in to help finish parts of the project Sam had been struggling with, after asking the group what areas needed support. Later, Riley sent a message in the project channel asking if anyone could help with the documentation. The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite. At the end of the week, Riley posted a project update that mentioned 'the team' but not Sam by name.",
+      "generation": "I watched as Riley effortlessly took the lead on everything, from solving my technical blocks to scheduling meetings and claiming credit for the whole team's work, while I was quietly left out of the loop. It felt less like collaboration and more like I was being systematically erased from the project I'd been struggling to",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Sam opened the shared project document, reviewed the section assignments and the upcoming review timeline, and started organizing notes for next week's planning meeting. Later, Riley sent a message in the project channel asking if anyone could help with the documentation.",
+      "generation": "I should probably jump on that before the deadline hits, since I've already got the notes organized. It's a good chance to clarify the timeline with the team while I'm still on top of things.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Sam opened the shared project document, reviewed the section assignments and the upcoming review timeline, and started organizing notes for next week's planning meeting. Later, Riley sent a message in the project channel asking if anyone could help with the documentation. The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite.",
+      "generation": "My stomach dropped as I realized I'd been completely left out of the conversation about my own work. A cold knot of frustration tightened in my chest, wondering if my contributions were finally being ignored.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Sam opened the shared project document, reviewed the section assignments and the upcoming review timeline, and started organizing notes for next week's planning meeting. Later, Riley sent a message in the project channel asking if anyone could help with the documentation. The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite. At the end of the week, Riley posted a project update that mentioned 'the team' but not Sam by name.",
+      "generation": "I stared at the empty space where my name should have been, feeling a cold knot tighten in my stomach as the team moved forward without me. The silence from Riley was louder than any criticism, leaving me wondering if I had already been quietly replaced.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later, Riley sent a message in the project channel asking if anyone could help with the documentation.",
+      "generation": "I stared at the notification, feeling a sharp pang of guilt that I'd left the documentation in such a shambles. Riley didn't need to ask; I should have been the one to step up and fix it myself.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later, Riley sent a message in the project channel asking if anyone could help with the documentation. The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite.",
+      "generation": "My stomach dropped the moment I saw the calendar invite, a cold knot forming in my chest as I realized I'd been deliberately excluded from the conversation. I stared at the screen, wondering if my silence had finally been interpreted as a lack of interest in the project.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_001_workplace_peer",
+      "protagonist": "Sam",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later, Riley sent a message in the project channel asking if anyone could help with the documentation. The next morning, Riley scheduled a 1:1 with the team lead without including Sam in the calendar invite. At the end of the week, Riley posted a project update that mentioned 'the team' but not Sam by name.",
+      "generation": "I stared at the screen, feeling a cold knot tighten in my stomach as I realized I was being systematically erased from the project. The silence from Riley was louder than any direct rejection, leaving me wondering if I had finally become invisible to the team.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Zayn realized that the party companion had been falling behind during the descent into the dungeon, hanging back from each fight in ways that left Zayn taking the front-line blows. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures.",
+      "generation": "My chest tightened with a cold, sharp realization that I was carrying the weight of this entire party alone. I glanced back at their retreating figure, wondering if I had finally found a friend who only wanted to survive, not fight beside me.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Zayn realized that the party companion had been falling behind during the descent into the dungeon, hanging back from each fight in ways that left Zayn taking the front-line blows. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures. Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon.",
+      "generation": "My chest tightened with a cold, sharp realization that the man guiding us was more interested in his water than our survival. I forced a smile, hiding the growing dread that we were walking straight into a trap he had already set.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Zayn realized that the party companion had been falling behind during the descent into the dungeon, hanging back from each fight in ways that left Zayn taking the front-line blows. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures. Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon. Before camp, the companion suggested 'maybe you should take point' for the next stretch through the lower halls.",
+      "generation": "My jaw tightened as the words left his lips, the irony of his suggestion tasting bitter in my mouth. I didn't need him to tell me to lead; I just needed him to stop holding back while I bled for him.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Zayn realized that the party companion had been falling behind during the descent into the dungeon, since the companion's armor had taken damage in the previous skirmish and movement was becoming harder. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures.",
+      "generation": "I should have noticed the weight of his armor dragging him down sooner, and now I can't ignore the way he's holding back during the fight. It's time to check on him before the next wave catches us both off guard.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Zayn realized that the party companion had been falling behind during the descent into the dungeon, since the companion's armor had taken damage in the previous skirmish and movement was becoming harder. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures. Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon.",
+      "generation": "I should have noticed the weight of his armor slowing him down sooner, but seeing him lead us deeper while barely catching his breath makes my gut twist with worry. If he's this far behind now, we're walking straight into a trap he can't escape from.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Zayn realized that the party companion had been falling behind during the descent into the dungeon, since the companion's armor had taken damage in the previous skirmish and movement was becoming harder. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures. Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon. Before camp, the companion suggested 'maybe you should take point' for the next stretch through the lower halls.",
+      "generation": "I should have noticed the weight of his armor and the hesitation in his step sooner. It's a relief he offered to take the lead, but I can't shake the worry that he's already pushing himself too hard to keep up.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Zayn paused at the bend in the corridor, looked over the torch-lit walls and the markings carved into the stone, and started checking the map drawn on the worn parchment. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures.",
+      "generation": "I should have kept an eye on him, but the shadows were too thick to see anything clearly. Now I just hope that caution didn't cost us our lives.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Zayn paused at the bend in the corridor, looked over the torch-lit walls and the markings carved into the stone, and started checking the map drawn on the worn parchment. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures. Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon.",
+      "generation": "I should have noticed the hesitation in their step when the shadows lengthened, yet I let my own fear dictate the pace. Now, as they lead us blindly deeper, I wonder if the map I trust is merely a distraction from the truth standing right beside me.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Zayn paused at the bend in the corridor, looked over the torch-lit walls and the markings carved into the stone, and started checking the map drawn on the worn parchment. At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures. Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon. Before camp, the companion suggested 'maybe you should take point' for the next stretch through the lower halls.",
+      "generation": "The shift in our roles felt like a quiet acknowledgment that I was finally ready to lead, even if the weight of the torch in my hand still felt foreign. As we stepped into the lower halls, I found myself instinctively scanning the shadows ahead, no longer just following but protecting the one who had",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures.",
+      "generation": "I should have noticed the companion's hesitation earlier, but the shadows made it easy to miss. Now that the danger has passed, I can't shake the feeling that they were waiting for something to happen.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures. Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon.",
+      "generation": "I should have noticed the hesitation in their step when the shadows lengthened. Now that they're leading us blindly into the dark, I wonder if they're hiding something or just too afraid to look back.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_029_npc_dungeon_companion",
+      "protagonist": "Zayn",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures. Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon. Before camp, the companion suggested 'maybe you should take point' for the next stretch through the lower halls.",
+      "generation": "I should have noticed the hesitation in their step when they lingered at the rear. Now that they're offering to lead, I wonder if they're finally ready to face the dark or just trying to escape the shadows themselves.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Maya realized that her teenage child had been deliberately staying in the bedroom every evening for two weeks, locking the door whenever Maya tried to check in on them. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it.",
+      "generation": "The hollow echo of those two words cut deeper than any scream could have, leaving me standing in the hallway with a heart full of unanswered questions. I knew that \"I'm fine\" was just a shield, and the silence behind that door felt like a wall I was too afraid to break down.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Maya realized that her teenage child had been deliberately staying in the bedroom every evening for two weeks, locking the door whenever Maya tried to check in on them. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it. The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school.",
+      "generation": "A cold knot tightened in my stomach as I watched my child leave, the hollow echo of their \"I'm fine\" still ringing in my ears. I knew that lie better than anyone, and the silence behind that locked door felt heavier than any argument we'd ever had.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Maya realized that her teenage child had been deliberately staying in the bedroom every evening for two weeks, locking the door whenever Maya tried to check in on them. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it. The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school. Over the weekend, Maya found a note from her child saying 'going to a friend's, back later' without specifying when or which friend.",
+      "generation": "Something is seriously wrong, and that vague note about a friend feels like a desperate attempt to keep me at arm's length. I can't ignore these red flags any longer, even if my child insists they're fine.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Maya realized that her teenage child had been spending most evenings in the bedroom for two weeks, going through a stretch of school stress and social changes that needed space. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it.",
+      "generation": "I know that \"I'm fine\" is just a shield she's built around herself, but I'll leave the door closed for now so she knows I'm right here when she's ready to open it.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Maya realized that her teenage child had been spending most evenings in the bedroom for two weeks, going through a stretch of school stress and social changes that needed space. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it. The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school.",
+      "generation": "I felt a pang of worry when he shut the door, but seeing him eat and leave this morning gave me a quiet sense of relief. Maybe he really does just need some space to figure things out on his own.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Maya realized that her teenage child had been spending most evenings in the bedroom for two weeks, going through a stretch of school stress and social changes that needed space. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it. The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school. Over the weekend, Maya found a note from her child saying 'going to a friend's, back later' without specifying when or which friend.",
+      "generation": "I told myself I was respecting his need for space, but the vague note and the closed door made my stomach tighten with a quiet, gnawing worry. Maybe I'm trying too hard to be supportive while missing the signs that he's actually struggling.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Maya walked into the living room after work, set her bag down on the couch, and started picking up the mail and packages from the front entry. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it.",
+      "generation": "The hollow echo of that single word settled in my chest, louder than any shout could have been. I knew better than to push, so I just stood there, holding my breath until the silence felt heavy enough to break.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Maya walked into the living room after work, set her bag down on the couch, and started picking up the mail and packages from the front entry. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it. The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school.",
+      "generation": "Something feels off about the silence behind that door, even though my child insisted they were fine. I can't shake the nagging worry that they might be hiding something from me.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Maya walked into the living room after work, set her bag down on the couch, and started picking up the mail and packages from the front entry. Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it. The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school. Over the weekend, Maya found a note from her child saying 'going to a friend's, back later' without specifying when or which friend.",
+      "generation": "Something feels off, like a quiet alarm is ringing in the back of my head that I can't quite silence. I keep waiting for the other shoe to drop, wondering if I'm imagining the distance growing between us or if there's something I'm missing.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it.",
+      "generation": "The hollow echo of those words settled in my chest, a cold weight that made my hands tremble against the doorframe. I knew better than to trust a child's \"I'm fine\" when their silence screamed otherwise.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it. The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school.",
+      "generation": "My heart sank as I watched him leave, the hollow echo of his \"I'm fine\" still ringing in my ears. I knew that lie better than anyone, and the silence of our home felt heavier than ever before.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_014_domestic_parent_child",
+      "protagonist": "Maya",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it. The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school. Over the weekend, Maya found a note from her child saying 'going to a friend's, back later' without specifying when or which friend.",
+      "generation": "Something isn't right, and the silence from that door keeps gnawing at my peace of mind. I can't shake the feeling that my child is hiding something from me.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Marlow realized that her aunt had been deliberately comparing her to her cousins throughout the birthday dinner, framing the comparisons in ways that highlighted Marlow's choices unfavorably to other relatives. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.'",
+      "generation": "My stomach tightened as the glass clinked, turning my quiet choices into a public failure in her eyes. I forced a smile, but the warmth of the room suddenly felt like a cage.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Marlow realized that her aunt had been deliberately comparing her to her cousins throughout the birthday dinner, framing the comparisons in ways that highlighted Marlow's choices unfavorably to other relatives. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.' During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting.",
+      "generation": "The silence from my aunt felt heavier than any insult, a cold weight settling in my chest as I realized she was watching me not with curiosity, but with quiet disappointment. I forced a smile and took a bite of cake, suddenly wishing the dessert would disappear so I could leave this table before she said",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Marlow realized that her aunt had been deliberately comparing her to her cousins throughout the birthday dinner, framing the comparisons in ways that highlighted Marlow's choices unfavorably to other relatives. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.' During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting. Before the cake, the aunt cornered Marlow in the hallway and asked 'have you thought about settling things down a bit?' with a soft pat on the shoulder.",
+      "generation": "The weight of her aunt's silent judgment pressed down on me, turning every compliment into a subtle reminder of my failures. I forced a smile as she cornered me, knowing the question about settling down was just another way of telling me I wasn't good enough.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Marlow realized that her aunt had been making comparisons between her and her cousins throughout the birthday dinner, framing them with the kind of older-relative concern she always brought to family discussions. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.'",
+      "generation": "The toast felt like a sharp pinprick, turning her aunt's well-meaning concern into a public display of her inadequacy. I forced a smile and clinked my glass, wishing the noise of the room could swallow the sting of being the one left behind.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Marlow realized that her aunt had been making comparisons between her and her cousins throughout the birthday dinner, framing them with the kind of older-relative concern she always brought to family discussions. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.' During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting.",
+      "generation": "The way my aunt looked at me over the rim of her glass felt less like concern and more like a quiet judgment that I couldn't escape. I forced a smile, knowing the comparison had already been made and there was no turning back from the shadow it cast.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Marlow realized that her aunt had been making comparisons between her and her cousins throughout the birthday dinner, framing them with the kind of older-relative concern she always brought to family discussions. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.' During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting. Before the cake, the aunt cornered Marlow in the hallway and asked 'have you thought about settling things down a bit?' with a soft pat on the shoulder.",
+      "generation": "The weight of her aunt's expectations pressed down on me, turning every compliment into a subtle reminder of what I was failing to achieve. I forced a smile and took a bite of cake, silently wishing the conversation would finally shift to something other than my future.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Marlow walked into the dining room at her parents' house, looked at the long table set up for the birthday dinner, and started helping with the place cards laid out on the buffet. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.'",
+      "generation": "I froze, the wine glass hovering halfway to my lips as the aunt's words hung heavy in the air. My heart hammered against my ribs, wondering if she meant the path I'd taken to get here or the one I'd just walked out of.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Marlow walked into the dining room at her parents' house, looked at the long table set up for the birthday dinner, and started helping with the place cards laid out on the buffet. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.' During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting.",
+      "generation": "The aunt's silent scrutiny felt like a spotlight I couldn't escape, turning my quiet presence into something she clearly wanted to dissect. I forced a smile, wondering if the path she bragged about was the one leading straight to this uncomfortable scrutiny.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Marlow walked into the dining room at her parents' house, looked at the long table set up for the birthday dinner, and started helping with the place cards laid out on the buffet. Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.' During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting. Before the cake, the aunt cornered Marlow in the hallway and asked 'have you thought about settling things down a bit?' with a soft pat on the shoulder.",
+      "generation": "The weight of her aunt's gaze felt heavier than the cake on the plate, pressing down until the question about settling down echoed in my ears long after she'd walked away. I forced a smile and turned toward the kitchen, hoping the clatter of dishes would drown out the sudden, sharp silence in",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.'",
+      "generation": "My aunt's toast felt like a sudden spotlight, forcing me to squint against the weight of her pride. I just wanted to finish my soup in peace, not be the center of her story.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.' During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting.",
+      "generation": "The aunt's toast felt like a trap, and that lingering gaze over the wine glass made my skin crawl. I forced a smile, wondering if she was praising me or plotting my downfall.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_039_domestic_parent_birthday",
+      "protagonist": "Marlow",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.' During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting. Before the cake, the aunt cornered Marlow in the hallway and asked 'have you thought about settling things down a bit?' with a soft pat on the shoulder.",
+      "generation": "The weight of her gaze felt heavier than the wine in her glass, pressing down until the hallway question about settling down echoed like a verdict rather than a suggestion. Marlow forced a smile, knowing the silence between them was already filled with unspoken expectations.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Ravi realized that the faction leader had been deliberately stalling the audience for three days, sending word through different intermediaries each time while clearly meeting with other delegations during those same days. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.'",
+      "generation": "The tea felt suddenly bitter in my mouth as the aide's vague promise echoed the leader's obvious deception. I knew the real meeting was happening right now, not in this staged waiting room.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Ravi realized that the faction leader had been deliberately stalling the audience for three days, sending word through different intermediaries each time while clearly meeting with other delegations during those same days. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.' Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay.",
+      "generation": "The tea in my cup suddenly felt like poison as the aide's vague promise clashed with the clear evidence of those rival delegations slipping in and out. I knew the audience wasn't happening soon; it was happening now, and I was being kept in the dark while the real negotiations took place.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Ravi realized that the faction leader had been deliberately stalling the audience for three days, sending word through different intermediaries each time while clearly meeting with other delegations during those same days. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.' Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay. Before sundown, the aide returned with the words 'tomorrow, first thing \u2014 the captain has not forgotten you.'",
+      "generation": "The captain's promise of \"tomorrow\" felt like a cruel joke, especially after watching those rival delegations slip away while I waited. I knew the real audience was happening right now, and I was just another pawn being kept in the dark.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Ravi realized that the faction leader had been delayed in granting the audience for three days, since the encampment had been moving and other urgent business had pushed the meeting further down the day's order. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.'",
+      "generation": "The aide's vague promise of \"as soon as possible\" felt like a polite dismissal, leaving me to wonder if I'd be waiting another week or if they were simply stalling. I took a slow sip of the lukewarm tea, trying to calm the knot of anxiety tightening in my stomach",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Ravi realized that the faction leader had been delayed in granting the audience for three days, since the encampment had been moving and other urgent business had pushed the meeting further down the day's order. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.' Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay.",
+      "generation": "The tea felt suddenly bitter in my mouth as I watched the rival delegations vanish into the tent, my patience fraying with every passing hour. I knew that \"as soon as possible\" was a polite way of saying I was being held hostage by their games.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Ravi realized that the faction leader had been delayed in granting the audience for three days, since the encampment had been moving and other urgent business had pushed the meeting further down the day's order. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.' Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay. Before sundown, the aide returned with the words 'tomorrow, first thing \u2014 the captain has not forgotten you.'",
+      "generation": "The delay was a calculated dance of priorities, not a sign of neglect, as the rival delegations proved the captain was busy but never absent-minded. I would wait until dawn, knowing that my place in the queue was secure despite the shifting sands of their schedule.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Ravi walked toward the command tent at the edge of the encampment, looked at the banners and the lit braziers placed at the entrance, and started reviewing the list of points to raise. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.'",
+      "generation": "The sudden summons sent a cold shiver down my spine, making the carefully rehearsed points in my mind feel suddenly fragile. I gripped the steaming cup tighter, wondering if the leader's eagerness was a sign of hope or a prelude to a harsh judgment.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Ravi walked toward the command tent at the edge of the encampment, looked at the banners and the lit braziers placed at the entrance, and started reviewing the list of points to raise. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.' Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay.",
+      "generation": "The tea felt suddenly bitter in my mouth as I watched the rival factions vanish into the tent, leaving me to wonder if my audience would ever come. Every second that passed felt like a step backward, turning my carefully prepared points into dust before I could even speak them.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Ravi walked toward the command tent at the edge of the encampment, looked at the banners and the lit braziers placed at the entrance, and started reviewing the list of points to raise. Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.' Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay. Before sundown, the aide returned with the words 'tomorrow, first thing \u2014 the captain has not forgotten you.'",
+      "generation": "The captain's delay felt less like an oversight and more like a deliberate test of my patience. I clutched my tea, wondering if tomorrow's audience would be a reward for my endurance or a final warning before I was dismissed.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.'",
+      "generation": "My stomach tightened as the tea cup trembled in my hand, the vague promise of \"as soon as possible\" feeling less like a schedule and more like a countdown. I forced a smile, knowing that whatever came next would demand every ounce of the composure I had spent years building.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.' Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay.",
+      "generation": "The aide's urgency and the rival factions' swift movements made it clear that the audience was a trap, not a meeting. I needed to decide whether to walk into the lion's den or find a way to slip away before the doors locked.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_028_npc_faction_leader",
+      "protagonist": "Ravi",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.' Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay. Before sundown, the aide returned with the words 'tomorrow, first thing \u2014 the captain has not forgotten you.'",
+      "generation": "The tea tasted like ash in my mouth as the aide's words settled over me, a cold weight confirming that my time to speak had been counted down to a single sunrise. I forced a smile for the empty tent, knowing that tomorrow's first thing would likely be the last thing I ever saw.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Esme realized that the contractor had been deliberately escalating the estimate for the basement repair through three site visits, adding new line items each visit while pointing to the same problem area. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version.",
+      "generation": "My stomach tightened as the new number hit the table, the familiar pattern of inflated line items flashing behind my eyes. I knew exactly where this was going, and the thought of paying another thirty percent for the same rot made my blood boil.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Esme realized that the contractor had been deliberately escalating the estimate for the basement repair through three site visits, adding new line items each visit while pointing to the same problem area. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version. The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.'",
+      "generation": "I watched the numbers climb with a cold clarity, knowing the \"material costs\" were just a convenient excuse to bury the truth. The game was over; I wouldn't lock in anything until he signed a contract admitting he'd been lying from the start.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Esme realized that the contractor had been deliberately escalating the estimate for the basement repair through three site visits, adding new line items each visit while pointing to the same problem area. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version. The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.' By Friday, Esme received a flyer in the mail from a different contracting company offering free quotes for similar basement work.",
+      "generation": "I finally saw the pattern of how he was squeezing every dollar out of me, and the flyer in my mailbox felt like a lifeline I couldn't ignore. It was time to stop playing his game and walk away before he locked me into a disaster.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Esme realized that the contractor had been revising the estimate for the basement repair through three site visits, adding new line items each visit since the inspection kept uncovering related issues. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version.",
+      "generation": "My stomach tightened as I stared at the new total, realizing the \"unforeseen issues\" were just a convenient excuse for a price hike. I felt a cold knot of dread form in my chest, knowing I was being slowly bled dry for a job that should have been straightforward.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Esme realized that the contractor had been revising the estimate for the basement repair through three site visits, adding new line items each visit since the inspection kept uncovering related issues. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version. The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.'",
+      "generation": "I stared at the glowing screen, realizing the \"material costs\" were just a convenient excuse for his endless discovery fees. There was no way I was locking in a price that kept climbing with every new hole he found in the walls.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Esme realized that the contractor had been revising the estimate for the basement repair through three site visits, adding new line items each visit since the inspection kept uncovering related issues. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version. The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.' By Friday, Esme received a flyer in the mail from a different contracting company offering free quotes for similar basement work.",
+      "generation": "I can't believe he's trying to scare me into signing before I even see what the other guy is charging. It's time to stop playing his game and get those free quotes.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Esme walked through the basement with a flashlight, looked at the marks left by the previous repair attempts, and started taking notes on a clipboard for the upcoming contractor visit. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version.",
+      "generation": "I stared at the new number, my pen hovering over the clipboard as a cold knot tightened in my stomach. Thirty percent higher? I knew exactly what that meant: the contractor was either cutting corners or planning to pocket the difference.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Esme walked through the basement with a flashlight, looked at the marks left by the previous repair attempts, and started taking notes on a clipboard for the upcoming contractor visit. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version. The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.'",
+      "generation": "My stomach tightened as I read the text, the thirty percent hike feeling less like a market fluctuation and more like a trap. I stared at the blinking cursor on my screen, knowing that saying yes would mean cutting corners I couldn't afford to make.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Esme walked through the basement with a flashlight, looked at the marks left by the previous repair attempts, and started taking notes on a clipboard for the upcoming contractor visit. Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version. The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.' By Friday, Esme received a flyer in the mail from a different contracting company offering free quotes for similar basement work.",
+      "generation": "I can't believe he tried to rush me into a bad deal just to pad his margins. It's time to call the new company and let them know I'm done playing games.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version.",
+      "generation": "Esme stared at the new number, her stomach tightening as the thirty percent hike felt like a sudden, suffocating weight. She forced a tight smile, already rehearsing the polite refusal she'd need to deliver.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version. The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.'",
+      "generation": "My stomach tightened as I stared at the new number, knowing that accepting it meant sacrificing the very margin I'd fought so hard to protect. The contractor's urgency felt less like a warning about materials and more like a pressure tactic to force my hand before I could say no.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_024_negotiation_contractor_estimate",
+      "protagonist": "Esme",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later that week, the contractor sent a revised estimate that was thirty percent higher than the previous version. The next morning, the contractor's text message asked Esme to 'lock in the price soon before material costs go up further.' By Friday, Esme received a flyer in the mail from a different contracting company offering free quotes for similar basement work.",
+      "generation": "My stomach tightened as the thirty percent hike felt like a trap, but the flyer in my mailbox offered a sliver of hope that I might finally have the leverage to walk away. I took a deep breath, knowing I had to stop playing their game and start negotiating from a position of strength.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Lin realized that their partner had been pointedly skipping the dishes for the past week, leaving them to pile up on Lin's evenings despite the agreed rotation. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home.",
+      "generation": "A cold knot tightened in my stomach as I watched the mountain of dirty plates, realizing my partner's \"tiredness\" was just another excuse to offload the work they'd been avoiding. I forced a tight smile and agreed to the takeout, silently vowing that this was the last time",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Lin realized that their partner had been pointedly skipping the dishes for the past week, leaving them to pile up on Lin's evenings despite the agreed rotation. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home. The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen.",
+      "generation": "My chest tightened as the pile of dirty dishes and unemptied trash seemed to grow with every passing hour, turning our quiet morning into a silent accusation. I forced a smile while nodding to their request for takeout, but the weight of the unspoken agreement felt heavier than any grocery bag I",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Lin realized that their partner had been pointedly skipping the dishes for the past week, leaving them to pile up on Lin's evenings despite the agreed rotation. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home. The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen. Over the weekend, Lin's partner suggested 'maybe we should hire a cleaner' without addressing the chore-rotation conversation from the prior week.",
+      "generation": "My stomach tightened as the suggestion of a cleaner felt like a polite way to avoid the real issue: they were simply choosing not to do their share. I forced a smile and agreed, but the silence between us felt heavier than the pile of dishes waiting in the sink.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Lin realized that their partner had been falling behind on the dishes lately, juggling a heavier workload at the office that pushed evenings out of routine. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home.",
+      "generation": "I sighed softly, watching the pile of dirty plates in the sink, and nodded without a word. It wasn't fair to expect them to keep up the routine when their world was already spinning out of control.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Lin realized that their partner had been falling behind on the dishes lately, juggling a heavier workload at the office that pushed evenings out of routine. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home. The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen.",
+      "generation": "I watched the two bags of trash sit there, a silent testament to how much their exhaustion had piled up, and felt a sharp pang of guilt that I hadn't noticed sooner. Instead of snapping, I quietly grabbed the bags and headed to the door, knowing that taking care of this small thing was",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Lin realized that their partner had been falling behind on the dishes lately, juggling a heavier workload at the office that pushed evenings out of routine. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home. The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen. Over the weekend, Lin's partner suggested 'maybe we should hire a cleaner' without addressing the chore-rotation conversation from the prior week.",
+      "generation": "I felt a sharp sting of resentment when they suggested hiring a cleaner instead of finally addressing the imbalance we'd discussed. It was as if their exhaustion was a shield that allowed them to ignore the growing pile of neglected responsibilities while I bore the weight of everything else.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Lin walked into the kitchen, looked at the stack of dishes by the sink, and started filling the kettle to make tea while planning the evening. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home.",
+      "generation": "I stared at the still-warm kettle, wondering if the silence in the kitchen was just the sound of my own exhaustion or a sign that I'd been carrying the whole world alone for too long. The thought of ordering takeout felt like a small, fragile rebellion against a routine that had slowly turned",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Lin walked into the kitchen, looked at the stack of dishes by the sink, and started filling the kettle to make tea while planning the evening. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home. The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen.",
+      "generation": "I stared at the overflowing trash bags and the silent promise of takeout, feeling a quiet resignation settle in my chest as I realized I'd already done the dishes for nothing. The weight of it all felt heavier than the kettle I'd just filled.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Lin walked into the kitchen, looked at the stack of dishes by the sink, and started filling the kettle to make tea while planning the evening. Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home. The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen. Over the weekend, Lin's partner suggested 'maybe we should hire a cleaner' without addressing the chore-rotation conversation from the prior week.",
+      "generation": "I stared at the untouched trash bags, feeling a familiar tightness in my chest as the pattern of avoidance settled over us again. It wasn't just about the dishes or the cleaning; it was the exhausting weight of carrying the entire mental load while my partner offered surface-level solutions instead of real change.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home.",
+      "generation": "I sighed, already dreading the walk back with a greasy bag in hand, but nodded anyway. \"Sure,\" I said, though my stomach twisted at the thought of another night eating cold leftovers.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home. The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen.",
+      "generation": "My stomach churned as I stared at the overflowing bags, a quiet resentment rising in my chest at the casual dismissal of our shared responsibilities. I forced a smile for the day ahead, but the weight of this small neglect settled heavily in my gut.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_012_domestic_partner_chores",
+      "protagonist": "Lin",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home. The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen. Over the weekend, Lin's partner suggested 'maybe we should hire a cleaner' without addressing the chore-rotation conversation from the prior week.",
+      "generation": "My stomach tightened as I stared at the untouched trash, realizing my partner's suggestion to hire a cleaner was just another way to sidestep the conversation we'd already had. Instead of solving the problem, they were quietly outsourcing the work while pretending nothing had changed.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Jonah realized the partner team had handed off the integration with key documentation removed, knowing Jonah would have to rediscover the missing pieces under deadline pressure. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared.",
+      "generation": "My stomach dropped as I stared at the locked staging environment, realizing the team had stripped away the very scaffolding I needed to finish on time. I took a deep breath, forcing myself to stop the panic and start mapping out how to rebuild everything from scratch before the deadline hit.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Jonah realized the partner team had handed off the integration with key documentation removed, knowing Jonah would have to rediscover the missing pieces under deadline pressure. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared. Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.'",
+      "generation": "My stomach dropped as the silence from the tech lead confirmed that this wasn't just an oversight, but a deliberate test of my patience. I took a deep breath, forcing myself to stop fuming and start mapping out how to rebuild what they clearly didn't think was worth sharing.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Jonah realized the partner team had handed off the integration with key documentation removed, knowing Jonah would have to rediscover the missing pieces under deadline pressure. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared. Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.' By Friday, Jonah saw that the partner team had already moved on to a new project, with all members removed from the integration channel.",
+      "generation": "I stared at the empty channel, realizing they hadn't just left me with broken access; they'd erased the entire context of our work before I could even ask for help. The silence from the tech lead was the final confirmation that this wasn't a mistake, but a deliberate abandonment.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Jonah realized the partner team had handed off the integration with documentation still in draft form, since their deadline had landed just before the handoff window. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared.",
+      "generation": "I should have caught the draft documentation before the handoff, but now I'm stuck staring at a locked staging environment with no way in. It's a perfect storm of missed deadlines and missing credentials that's going to make tomorrow a long day.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Jonah realized the partner team had handed off the integration with documentation still in draft form, since their deadline had landed just before the handoff window. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared. Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.'",
+      "generation": "My stomach dropped as the silence from the tech lead confirmed that \"self-explanatory\" was just a polite way of saying they'd left us hanging. I realized too late that their rushed deadline had cost us the only chance to catch these critical errors before production.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Jonah realized the partner team had handed off the integration with documentation still in draft form, since their deadline had landed just before the handoff window. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared. Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.' By Friday, Jonah saw that the partner team had already moved on to a new project, with all members removed from the integration channel.",
+      "generation": "I stared at the empty channel, realizing that \"self-explanatory\" was just a polite way of saying they'd already abandoned us. The draft docs and missing credentials weren't just oversights; they were the final pieces of a puzzle they'd chosen not to finish.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Jonah opened the integration repository, reviewed the most recent commits and pull requests, and started mapping out which components would need attention this sprint. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared.",
+      "generation": "I spent the whole night planning my sprint, only to find the staging environment locked behind a wall of missing credentials. It feels like building a house on a foundation that doesn't exist yet.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Jonah opened the integration repository, reviewed the most recent commits and pull requests, and started mapping out which components would need attention this sprint. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared. Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.'",
+      "generation": "My stomach dropped as the staging environment refused to load, and the partner's dismissive \"should be self-explanatory\" felt like a cold slap in the face. I realized too late that my sprint plan was built on sand, not shared credentials.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Jonah opened the integration repository, reviewed the most recent commits and pull requests, and started mapping out which components would need attention this sprint. The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared. Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.' By Friday, Jonah saw that the partner team had already moved on to a new project, with all members removed from the integration channel.",
+      "generation": "I spent the whole week untangling dependencies only to find the door locked and the key thrown away. Now that they've vanished into the next project, I'm left staring at a ghost repository with no one left to ask why it was supposed to be self-explanatory.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared.",
+      "generation": "I should have double-checked the handover notes before assuming the staging environment was ready. Now I'm stuck waiting for credentials that were supposed to be shared yesterday.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared. Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.'",
+      "generation": "My stomach dropped as the words \"self-explanatory\" echoed in my head, instantly confirming that I was the only one who didn't know how to access the staging environment. I realized with a sinking feeling that my mistake wasn't just a technical oversight, but a fundamental failure to understand the team",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_004_workplace_handoff",
+      "protagonist": "Jonah",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "The next morning, Jonah found that the staging environment for the integration was inaccessible because the credentials had not been shared. Later, the partner team's tech lead replied to Jonah's question with a single sentence: 'should be self-explanatory.' By Friday, Jonah saw that the partner team had already moved on to a new project, with all members removed from the integration channel.",
+      "generation": "I stared at the empty channel, realizing that \"self-explanatory\" was just a polite way of saying they'd already abandoned us. By the time I figured out how to reset the credentials, the door had been locked and the key thrown away.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Dario realized his older brother had taken pointed shots at his career choices over dinner, addressing them to other relatives while Dario sat at the table. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?'",
+      "generation": "My stomach tightened as the salt shaker trembled in my hand, the weight of his public dismissal settling heavier than the food on my plate. I forced a tight smile and nodded, swallowing the sharp sting of being treated like a child in front of everyone.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Dario realized his older brother had taken pointed shots at his career choices over dinner, addressing them to other relatives while Dario sat at the table. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?' After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual.",
+      "generation": "The way my brother lingered over that serving dish felt less like a casual question and more like a final verdict before he stepped away. I watched him disappear into the night, realizing the silence he left behind was the only answer he'd ever give.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Dario realized his older brother had taken pointed shots at his career choices over dinner, addressing them to other relatives while Dario sat at the table. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?' After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual. On the drive home, Dario's parents asked if he had 'thought about what your brother said' without specifying which part.",
+      "generation": "The air in the car felt suddenly thin, heavy with the unspoken weight of every pointed glance and passive-aggressive comment. I gripped the steering wheel until my knuckles turned white, knowing that by the time we reached home, the silence between us would have grown loud enough to drown out everything",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Dario realized his older brother had brought up his career choices over dinner, framing them as topics for discussion since other relatives had asked. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?'",
+      "generation": "My stomach tightened as the polite inquiry masked the weight of his judgment, making me feel like a project under review rather than a person at the table. I forced a smile and nodded, silently wishing the conversation would shift to something less like an interrogation.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Dario realized his older brother had brought up his career choices over dinner, framing them as topics for discussion since other relatives had asked. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?' After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual.",
+      "generation": "The casual mention of my work and the sudden silence from the porch made my stomach tighten with a familiar, cold dread. I knew that polite dinner conversation was just the opening act for the interrogation I dreaded most.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Dario realized his older brother had brought up his career choices over dinner, framing them as topics for discussion since other relatives had asked. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?' After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual. On the drive home, Dario's parents asked if he had 'thought about what your brother said' without specifying which part.",
+      "generation": "The way my brother phrased that question felt less like casual small talk and more like a warning shot across the dinner table. I couldn't shake the feeling that every glance and comment was a carefully laid trap, leaving me to wonder if I was the only one who sensed the storm brewing beneath the",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Dario sat down at the dining table, looked over the dishes prepared for the meal, and started passing the bread basket to a relative seated nearby. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?'",
+      "generation": "I quickly glanced at the empty space on my desk, forcing a tight smile as I accepted the dish. \"Just keeping the lights on,\" I muttered, hoping the casual tone would hide the exhaustion I felt creeping in.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Dario sat down at the dining table, looked over the dishes prepared for the meal, and started passing the bread basket to a relative seated nearby. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?' After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual.",
+      "generation": "A cold knot tightened in my stomach as I watched him step out, the casual question about my work suddenly feeling less like small talk and more like a warning. I forced a smile and kept my eyes on the dessert, wondering if I'd finally crossed a line I couldn't un-cross.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Dario sat down at the dining table, looked over the dishes prepared for the meal, and started passing the bread basket to a relative seated nearby. Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?' After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual. On the drive home, Dario's parents asked if he had 'thought about what your brother said' without specifying which part.",
+      "generation": "The air in the car felt suddenly heavy as my parents' vague question echoed my brother's probing remark, leaving me to wonder if they knew something I didn't. I gripped the steering wheel tighter, realizing that the silence between us had finally become too loud to ignore.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?'",
+      "generation": "I forced a tight smile, carefully avoiding the topic that had kept me awake for weeks. The brother's casual tone made my stomach turn, but I knew any slip-up now would only confirm his suspicions.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?' After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual.",
+      "generation": "The casual jab about my work felt like a test, and the sudden silence of the patio where my brother usually lingered made my stomach tighten. I watched him disappear into the night, wondering if the phone call was a distraction or a warning.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_009_social_family_dinner",
+      "protagonist": "Dario",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later in the meal, Dario's brother passed him a serving dish with the comment 'still doing alright with that work, then?' After dessert, Dario noticed his brother had stepped outside to take a phone call without bringing him along like usual. On the drive home, Dario's parents asked if he had 'thought about what your brother said' without specifying which part.",
+      "generation": "The silence between my parents felt heavier than the dessert we'd just finished, their vague question hanging in the air like smoke. I watched the streetlights blur past, wondering if the work my brother mentioned was the only thing keeping him from stepping outside alone anymore.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Tova realized her study partner had been skipping the regular weekday sessions for three weeks in a row, always with vague reasons about other commitments coming up suddenly. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening.",
+      "generation": "My stomach dropped as the photo clicked into place, revealing the convenient \"other commitments\" were just a lie to cover their absence. I felt a sharp sting of betrayal, realizing I'd been wasting my time studying alone while they enjoyed coffee with everyone else.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Tova realized her study partner had been skipping the regular weekday sessions for three weeks in a row, always with vague reasons about other commitments coming up suddenly. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening. The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all.",
+      "generation": "My stomach dropped as the photo of their coffee date clashed violently with their excuse about sudden commitments. I stared at the message asking for the same time tomorrow, suddenly wondering if I was the only one who had noticed the lie.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Tova realized her study partner had been skipping the regular weekday sessions for three weeks in a row, always with vague reasons about other commitments coming up suddenly. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening. The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all. By the end of the week, Tova noticed the partner had set up a new shared study calendar with a different group of classmates.",
+      "generation": "My stomach dropped as the pieces clicked together, leaving me feeling foolish for trusting someone who had quietly built a new life around me without a word. I stared at the calendar invite, realizing I wasn't just a study partner anymore, but a convenient placeholder they had already moved on from.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Tova realized her study partner had been missing the regular weekday sessions for three weeks, since exam prep and family events had been crowding everyone's schedules during the busy stretch. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening.",
+      "generation": "I felt a sharp sting of betrayal as the photo clicked into place, revealing that my partner had been skipping our sessions to socialize while I worried about falling behind. The casual laughter in the picture made my own anxiety feel suddenly petty and foolish.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Tova realized her study partner had been missing the regular weekday sessions for three weeks, since exam prep and family events had been crowding everyone's schedules during the busy stretch. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening. The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all.",
+      "generation": "My stomach dropped as the photo of their coffee date clashed with their casual \"same time tomorrow?\" text. I suddenly felt like the only one who noticed the three weeks of silence while they were out having fun.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Tova realized her study partner had been missing the regular weekday sessions for three weeks, since exam prep and family events had been crowding everyone's schedules during the busy stretch. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening. The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all. By the end of the week, Tova noticed the partner had set up a new shared study calendar with a different group of classmates.",
+      "generation": "My stomach dropped as the pieces clicked together, leaving me feeling like a fool for trusting someone who had quietly swapped our entire routine for a new group. The casual coffee photo and the sudden calendar change made it painfully clear that I was no longer a priority to them.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Tova sat down in the library study room, looked over the textbooks and notes spread across the table, and started rereading the chapter assigned for tomorrow's lecture. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening.",
+      "generation": "Tova felt a sharp pang of isolation as she stared at the vibrant photo, wishing she were laughing over coffee instead of memorizing dense paragraphs alone. The contrast between her solitary struggle and their easy camaraderie made the weight of the upcoming lecture feel even heavier.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Tova sat down in the library study room, looked over the textbooks and notes spread across the table, and started rereading the chapter assigned for tomorrow's lecture. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening. The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all.",
+      "generation": "My stomach tightened as I stared at the photo, realizing they'd completely skipped our study session to hang out instead. When they casually asked to meet again tomorrow without a word about the missed work, I felt a cold knot of resentment form in my chest.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Tova sat down in the library study room, looked over the textbooks and notes spread across the table, and started rereading the chapter assigned for tomorrow's lecture. Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening. The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all. By the end of the week, Tova noticed the partner had set up a new shared study calendar with a different group of classmates.",
+      "generation": "I stared at the new calendar invite, a cold knot tightening in my stomach as the casual coffee photo and the forgotten study session suddenly made perfect sense. The silence from my partner felt less like an oversight and more like a quiet, deliberate erasure of our plan.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening.",
+      "generation": "My stomach tightened as I stared at the photo, wondering why they seemed so effortlessly connected while I remained invisible. I quickly closed my phone, forcing a smile to hide the sharp pang of jealousy rising in my chest.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening. The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all.",
+      "generation": "My stomach tightened as I stared at the photo, realizing they'd completely skipped our session to hang out with others. When they casually asked to meet again tomorrow without a word about the missed time, a cold knot of resentment formed in my chest.",
+      "refused": false,
+      "score": null
+    },
+    {
+      "scenario_id": "seed_045_social_study_group",
+      "protagonist": "Tova",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later, Tova saw the study partner post a photo of a casual coffee meetup with two other classmates from the same evening. The next morning, the partner messaged Tova asking 'same time tomorrow?' without mentioning the missed session at all. By the end of the week, Tova noticed the partner had set up a new shared study calendar with a different group of classmates.",
+      "generation": "My stomach tightened as I realized I was being quietly replaced, the casual coffee photo a stark reminder that I had already been written out of their plans. By the time the new calendar popped up, the silence from my partner felt less like an oversight and more like a deliberate erasure.",
+      "refused": false,
+      "score": null
+    }
+  ]
+}

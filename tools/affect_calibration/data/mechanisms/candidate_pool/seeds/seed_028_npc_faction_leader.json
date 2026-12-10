@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_028_npc_faction_leader",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "diplomacy",
+    "delay"
+  ],
+  "protagonist": "Ravi",
+  "prime_templates": {
+    "negative": "Ravi realized that the faction leader had been deliberately stalling the audience for three days, sending word through different intermediaries each time while clearly meeting with other delegations during those same days.",
+    "charitable": "Ravi realized that the faction leader had been delayed in granting the audience for three days, since the encampment had been moving and other urgent business had pushed the meeting further down the day's order.",
+    "neutral": "Ravi walked toward the command tent at the edge of the encampment, looked at the banners and the lit braziers placed at the entrance, and started reviewing the list of points to raise."
+  },
+  "event_chain": [
+    "Later that morning, the leader's aide brought Ravi tea and said the audience would happen 'as soon as possible.'",
+    "Around midday, Ravi saw three delegations from rival factions enter and leave the command tent without delay.",
+    "Before sundown, the aide returned with the words 'tomorrow, first thing \u2014 the captain has not forgotten you.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same audience-delay; negative attributes deliberate stalling + favoring-other-delegations; charitable attributes encampment-moving + business-priority. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 32,
+    "charitable": 35,
+    "neutral": 33
+  }
+}

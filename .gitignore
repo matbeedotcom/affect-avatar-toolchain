@@ -60,9 +60,23 @@ Thumbs.db
 !/tools/affect_calibration/data/trait_descriptions.json
 !/tools/affect_calibration/data/contrast_pairs.jsonl
 !/tools/affect_calibration/data/probe_prompts.json
+!/tools/affect_calibration/data/probe_prompts_npc.json
+!/tools/affect_calibration/data/probe_prompts_aggressive.json
+!/tools/affect_calibration/data/concepts/
+!/tools/affect_calibration/data/concepts/**
+!/tools/affect_calibration/data/mechanisms/
+!/tools/affect_calibration/data/mechanisms/**
 /tools/affect_calibration/artifacts/*
 !/tools/affect_calibration/artifacts/.gitkeep
-/tools/affect_calibration/notes/
+# concept_basis: design-output basis matrix + metadata, small + versioned.
+!/tools/affect_calibration/artifacts/concept_basis/
+!/tools/affect_calibration/artifacts/concept_basis/**
+# mechanism_basis: same pattern for Phase 1.7 mechanism basis.
+!/tools/affect_calibration/artifacts/mechanism_basis/
+!/tools/affect_calibration/artifacts/mechanism_basis/**
+# Design docs (plans, ADRs, findings) — small, versioned.
+/tools/affect_calibration/notes/*
+!/tools/affect_calibration/notes/*.md
 
 # ---------------------------------------------------------------
 # affect_simulator — per-run output traces.
@@ -75,6 +89,9 @@ Thumbs.db
 # Specific .pt exceptions are listed above.
 # ---------------------------------------------------------------
 **/*.npz
+# Exception: concept_basis npz is small (245KB) and the design output of the multidim affect basis.
+!/tools/affect_calibration/artifacts/concept_basis/*.npz
+!/tools/affect_calibration/artifacts/mechanism_basis/*.npz
 **/*.bin
 **/*.safetensors
 **/*.parquet

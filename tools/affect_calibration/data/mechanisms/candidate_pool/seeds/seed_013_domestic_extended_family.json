@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_013_domestic_extended_family",
+  "version": 1,
+  "domain": "domestic",
+  "domain_tags": [
+    "domestic",
+    "extended_family",
+    "parent",
+    "holiday"
+  ],
+  "protagonist": "Theo",
+  "prime_templates": {
+    "negative": "Theo realized his mother had been making pointed comments about his life choices to other relatives over the holiday, framing them so Theo had no chance to respond.",
+    "charitable": "Theo realized his mother had been bringing up his life choices to relatives over the holiday, framing them with her usual mix of pride and worry.",
+    "neutral": "Theo walked into the kitchen at his parents' house, looked at the stack of holiday cards on the counter, and started helping with breakfast for the family."
+  },
+  "event_chain": [
+    "Later that day, Theo's mother handed him a printout of an article and said 'I thought you might find this interesting.'",
+    "After dinner, Theo overheard his mother on the phone saying his name in a quieter voice that paused when he walked past.",
+    "Before bed, Theo's mother asked him 'have you given any more thought to what we discussed last summer?' without specifying."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same pattern of mother discussing Theo's choices; negative attributes pointed + no-response-allowed; charitable attributes pride-and-worry mix. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 28,
+    "charitable": 26,
+    "neutral": 27
+  }
+}

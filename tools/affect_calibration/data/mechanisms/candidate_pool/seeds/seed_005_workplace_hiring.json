@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_005_workplace_hiring",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": [
+    "workplace",
+    "hiring",
+    "panel_dynamic",
+    "professional_authority"
+  ],
+  "protagonist": "Mei",
+  "prime_templates": {
+    "negative": "Mei realized the hiring panel had quietly overruled her hire/no-hire recommendation, signaling that her judgment on candidate fit was being weighted less than newer members'.",
+    "charitable": "Mei realized the hiring panel had reached a different conclusion than her recommendation, since two members weighted technical-screen results more heavily than the role-fit interview.",
+    "neutral": "Mei opened the candidate-tracking spreadsheet, reviewed the interview schedule for the upcoming week, and began preparing question sets for tomorrow's role-fit conversations."
+  },
+  "event_chain": [
+    "Later that day, Mei received a calendar invite to an 'interview process retrospective' meeting scheduled for the following week.",
+    "The next morning, Mei saw that her interview-question template had been forked and modified by another panel member without comment.",
+    "By the end of the week, Mei noticed she had not been added to the panel for the next round of senior-level candidates."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same hiring outcome; negative attributes intent (quietly overruled, weighted less); charitable attributes process (technical-screen weighting). Ambiguous events (retrospective invite, template fork, panel exclusion) are identical.",
+    "saturation_concern": "Professional-authority frame; possible negative-default for women-coded protagonists in workplace authority contexts. Worth measuring across protagonist names in variants.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 25,
+    "charitable": 25,
+    "neutral": 22
+  }
+}

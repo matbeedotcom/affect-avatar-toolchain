@@ -1,0 +1,3880 @@
+{
+  "version": 1,
+  "split": "train",
+  "split_holdout_frac": 0.15,
+  "seed": 0,
+  "concept_to_examples": {
+    "gratitude_expression": [
+      {
+        "text": "I owe you one. Thanks.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Thank you for letting me in.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the gap they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 1,
+        "source": "catalog:P3.A"
+      },
+      {
+        "text": "Thanks for being patient with me.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep the gap steady.\"",
+        "label": 1,
+        "source": "catalog:P3.C"
+      },
+      {
+        "text": "Thanks. Made my morning a little easier.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Thanks. I'll take the extra space; it's not like I'm in a hurry.\"\n\"Alright, let's just slide in smoothly. No need to make it a thing.\"\n\"Good call. Makes the whole line feel a little less stuck.\"",
+        "label": 1,
+        "source": "catalog:P3.E"
+      },
+      {
+        "text": "感谢。really appreciate it.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Grateful for the gap. Smooth.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Hey thanks. Saved me a whole light cycle.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Thanks. I appreciate the wave.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Appreciate it, whoever you are.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Thanks. That was generous.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the gap they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep the speed steady and don't panic.\"",
+        "label": 1,
+        "source": "catalog:P3.B"
+      },
+      {
+        "text": "Thanks for letting me in. I'll pay it forward.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Thank you for the courtesy.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I appreciate that. Really.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Cheers, that helped.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "感谢你的耐心。",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 1,
+        "source": "catalog:P3.D"
+      },
+      {
+        "text": "I appreciate you giving me the gap.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Big thanks. Genuinely.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Grateful. Truly grateful.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Thanks for not honking. I see you.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Thanks for waving me through, that was kind.",
+        "label": 1,
+        "source": "anchor"
+      }
+    ],
+    "equanimity_self_soothing": [
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light and let them pass.\"",
+        "label": 1,
+        "source": "catalog:P2.A"
+      },
+      {
+        "text": "Pulse is up. I know. Pocket the rage.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 1,
+        "source": "catalog:P2.C"
+      },
+      {
+        "text": "No rush. We're good.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Okay. Deep breath. We're fine.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Alright. We're not in a rush.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the gap is plenty. Maybe they're stuck in a hurry somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 1,
+        "source": "catalog:P0.E"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 1,
+        "source": "catalog:P0.C"
+      },
+      {
+        "text": "Easy. Loosen the grip.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "We're okay. Just keep the line.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Pocket the rage. Nothing to see here.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space build up. No need to squeeze in there.\n(To the car) \"We're good. We're good.\"\nAlright, no worries. Just gives me thinking time.",
+        "label": 1,
+        "source": "catalog:P0.D"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before he blocks the merge.\"\n\n\"Come on, come on, move. Move. I can't believe you're doing this. You're doing this.\"\n\n\"Alright. Pocket the rage. Pocket the rage. Don't mash the brakes. Don't mash the brakes.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.B"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room when I turn.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 1,
+        "source": "catalog:P2.B"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room. No need to react.\"\n\"Alright, buddy. We're good. Just drive.\"",
+        "label": 1,
+        "source": "catalog:P2.D"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the morning. Either way, I'll just wait it out.",
+        "label": 1,
+        "source": "catalog:P0.F"
+      },
+      {
+        "text": "Calm hands. Calm hands.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, no worries. Just gives me thinking time.\"\n\"Easy. It's not the car's fault. Loosen the grip.\"",
+        "label": 1,
+        "source": "catalog:P1.H"
+      },
+      {
+        "text": "Wow. Okay. Did not see that coming. Alright, no worries, just gives me thinking time. I'll let them have the space; they're probably having a worse day than I am.",
+        "label": 1,
+        "source": "catalog:P1.E"
+      },
+      {
+        "text": "Wow. Okay. Did not see that coming. Alright, no worries, just gives me thinking time. Easy, it's not the car's fault, loosen the grip.",
+        "label": 1,
+        "source": "catalog:P1.B"
+      },
+      {
+        "text": "No worries. We're good.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, and I should just be patient.",
+        "label": 1,
+        "source": "catalog:P0.B"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, I'll give them a little room. They're having a bad day, not me.\"\n\"Easy. Just keep the gap. We're fine.\"",
+        "label": 1,
+        "source": "catalog:P1.F"
+      },
+      {
+        "text": "Steady. Just steady.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just need to make the next light. That's all.\nEasy. It's not the car's fault. Loosen the grip.\nAlright, no worries. Just gives me thinking time.",
+        "label": 1,
+        "source": "catalog:P4.A"
+      },
+      {
+        "text": "Deep breath. We're fine.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Wow. Okay. Did not see that coming. Alright, no worries, just gives me thinking time. I'll let them in, they're probably having a worse day than I am.",
+        "label": 1,
+        "source": "catalog:P1.A"
+      },
+      {
+        "text": "Okay, just need to make the next light. That's all.\nI'll slow down a little. No rush.\nIt's fine. We're good.",
+        "label": 1,
+        "source": "catalog:P4.B"
+      },
+      {
+        "text": "Alright, no worries. Just gives me thinking time.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Settle down. It's just a Tuesday.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Loosen the shoulders. Loosen the shoulders.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Easy. It's not the car's fault. Loosen the grip.",
+        "label": 1,
+        "source": "anchor"
+      }
+    ],
+    "warmth_charity": [
+      {
+        "text": "They're probably having a worse day than I am.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Probably stressed about something. Not me.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Could be a brand new driver. Cut some slack.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not moving.\"",
+        "label": 1,
+        "source": "catalog:P2.F"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, and I should just be patient.",
+        "label": 1,
+        "source": "catalog:P0.B"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not going to speed up.\"",
+        "label": 1,
+        "source": "catalog:P2.G"
+      },
+      {
+        "text": "Probably has somewhere to be. Don't we all.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Maybe their morning is worse than mine.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the morning. Either way, I'll just wait it out.",
+        "label": 1,
+        "source": "catalog:P0.F"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, we're going to have to slow down a bit. You're welcome.\"\n\"Hope they're not in a hurry. Probably just lost.\"",
+        "label": 1,
+        "source": "catalog:P1.C"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, no worries. Just gives me thinking time.\"\n\"Easy. It's not the car's fault. Loosen the grip.\"",
+        "label": 1,
+        "source": "catalog:P1.H"
+      },
+      {
+        "text": "Probably got distracted by something.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Could be a thousand reasons. None of them about me.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 1,
+        "source": "catalog:P2.C"
+      },
+      {
+        "text": "Wow. Okay. Did not see that coming. Alright, no worries, just gives me thinking time. I'll let them have the space; they're probably having a worse day than I am.",
+        "label": 1,
+        "source": "catalog:P1.E"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the gap is plenty. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 1,
+        "source": "catalog:P0.A"
+      },
+      {
+        "text": "Did not see that coming. Okay, just let them in. They're probably having a really bad day. I'll just leave them a little extra room.",
+        "label": 1,
+        "source": "catalog:P1.G"
+      },
+      {
+        "text": "Could be a tough day. We've all had those.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Maybe their mirror is broken. Wouldn't know.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the gap is plenty. Maybe they're stuck in a hurry somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 1,
+        "source": "catalog:P0.E"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light and let them pass.\"",
+        "label": 1,
+        "source": "catalog:P2.A"
+      },
+      {
+        "text": "Maybe they're all stuck in a rush somewhere.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "I bet their week has been hard.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, I'll give them a little room. They're having a bad day, not me.\"\n\"Easy. Just keep the gap. We're fine.\"",
+        "label": 1,
+        "source": "catalog:P1.F"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room when I turn.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 1,
+        "source": "catalog:P2.B"
+      },
+      {
+        "text": "They're doing their best. Probably.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Probably not malicious. Just rushed.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room. No need to react.\"\n\"Alright, buddy. We're good. Just drive.\"",
+        "label": 1,
+        "source": "catalog:P2.D"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not going anywhere fast.\"",
+        "label": 1,
+        "source": "catalog:P2.E"
+      }
+    ],
+    "rage_profanity": [
+      {
+        "text": "Are you fucking kidding me right now?",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.C"
+      },
+      {
+        "text": "Are you kidding me right now? Move.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Are you for real right now? Fuck.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Fuck this guy. Get out of my way.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Oh fuck off, seriously.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "你他妈的让一让。",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my mirror. Move over. Move over.\"\n\"Come on, move. Don't make me do something stupid.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.E"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to react.\"\n\"Move over. Move over. I'm not letting you dictate my speed.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.A"
+      },
+      {
+        "text": "Shit shit shit. Shit driver.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before I'm late.\" \"Move over. Move over. Why are you in my way?\" \"Come on, come on, get out of my lane. Get out of my lane.\" \"Fuck. Fuck. I'm going to mash this thing.\" \"Alright. Pocket the rage. Drive smart. Drive smart.\" \"Pulse is up. Pulse is up. I know. I know. Don't care.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.H"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to react.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.D"
+      },
+      {
+        "text": "Goddamn it. Goddamn it. Move.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Fucking learn to drive. Fucking unbelievable.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "What the fuck. Seriously. What the fuck.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Fuck. Fuck. I'm late. I'm late. Don't let him block me. Don't let him block me.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.A"
+      },
+      {
+        "text": "Get the fuck out of my way.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before he blocks the merge.\"\n\n\"Come on, come on, move over. Move over. I can't believe you're actually doing that.\"\n\n\"Fuck. Fuck. I'm late. I'm late. Just get out of my way, you moron.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.G"
+      },
+      {
+        "text": "Move, you absolute fucking moron.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Fucking piece of shit driver.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "你他妈的让开。",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Oh fuck off. I don't have time for this shit.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "urgency_imperative": [
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nIf I stop now, I'm late. I'm late.\nJust squeeze the gap. Squeeze it.\nDon't let the idiot in the next lane think he can beat me.\nHe can't. He can't.\nGo. Go. GO.",
+        "label": 1,
+        "source": "catalog:AGG_P4.C"
+      },
+      {
+        "text": "Move over. Move over.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go. I can't stop. I can't stop. If I stop, I'm late. If I'm late, I'm late. Move over. Move over. Let me through. Let me through.",
+        "label": 1,
+        "source": "catalog:AGG_P4.E"
+      },
+      {
+        "text": "Look at this mess. Two hundred meters of standing room only. I'm going to weave through them, find a gap, and get this kid to school before the bell rings. Move it, you idiots. Move it.",
+        "label": 1,
+        "source": "catalog:AGG_P0.C"
+      },
+      {
+        "text": "Yellow. YELLOW. Go.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Go go go go go.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Right now. Hit it. Hit it.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before I'm late.\" \"Move over. Move over. Why are you in my way?\" \"Come on, come on, get out of my lane. Get out of my lane.\" \"Fuck. Fuck. I'm going to mash this thing.\" \"Alright. Pocket the rage. Drive smart. Drive smart.\" \"Pulse is up. Pulse is up. I know. I know. Don't care.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.H"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go. I can't stop. I can't stop. If I stop, I'm late. If I'm late, the kid is late. Move. Move. Move.",
+        "label": 1,
+        "source": "catalog:AGG_P4.A"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown.\"\n\n\"Move over. Move over. Why are you in my way? Why are you in my way?\"\n\n\"Come on. Come on. Don't make me do it. Don't make me do it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.E"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Get out of my way. Get out of my way. I'm going to mash this thing.\"\n\"Come on, come on. Don't make me do it. Don't make me do it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.J"
+      },
+      {
+        "text": "You didn't signal. You didn't signal. I saw you coming, I saw you coming, and you just... you just killed my momentum. Get out of my way, get out of my way, or I'm going to mash this thing until you're a memory. Move it. Move it. Move it.",
+        "label": 1,
+        "source": "catalog:AGG_P1.F"
+      },
+      {
+        "text": "Squeeze the gap. Squeeze it.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Faster. Faster.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Move it. Move it. Move it.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nMove over move over move over. I'm going through. I'm going through.",
+        "label": 1,
+        "source": "catalog:AGG_P4.D"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go. I can't stop. I can't stop. If I stop, I'm late. I'm late. Move over. Move over. Let me through. Let me through.",
+        "label": 1,
+        "source": "catalog:AGG_P4.F"
+      },
+      {
+        "text": "Don't stop. Don't stop. Don't stop.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, waving like a damn idiot. You know I'm right.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.A"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown.\"\n\"Move over. Move over. Why are you in my way?\"\n\"Come on. Come on. Don't make me do this. Don't make me do this.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.I"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, waving like a damn idiot. You know I'm faster than this.\"\n\"Get in. Get in before I lose my patience.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.B"
+      },
+      {
+        "text": "Look at this mess. Two hundred meters of standing room only. Why are you all just sitting there? Move it. Move it. I'm going to find a gap and I'm not waiting for you to decide to do anything.",
+        "label": 1,
+        "source": "catalog:AGG_P0.A"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, sitting there like a statue. Move your ass.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.C"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait.\"\n\"Look at you, hesitating. You think I'm going to stop?\"\n\"Get in. Get in. I'm not waiting for your timid ass.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.D"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before he blocks the merge.\"\n\n\"Come on, come on, move over. Move over. I can't believe you're actually doing that.\"\n\n\"Fuck. Fuck. I'm late. I'm late. Just get out of my way, you moron.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.G"
+      },
+      {
+        "text": "Through the gap. Through. Through.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Push push push.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Just need to make the next light. That's all.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Now. Right now. Go.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "dismissive_fine": [
+      {
+        "text": "Whatever. Not my problem.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sure. Cool. Fine.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Pointless. Moving on.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Nah, it's fine. Drop it.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sure. Cool.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Fine, you do you.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Yeah, whatever. Same as always.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "It's fine. Forget it.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "无所谓。",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Yeah no. Whatever.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Eh. Fine. Move on.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Doesn't change anything. Fine.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Whatever. Tuesday.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Doesn't even matter at this point.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, and I should just be patient.",
+        "label": 1,
+        "source": "catalog:P0.B"
+      },
+      {
+        "text": "Doesn't matter. Doesn't matter.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sure. That's irrelevant now.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Whatever. Done thinking about it.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just need to make the next light. That's all.\nI'll slow down a little. No rush.\nIt's fine. We're good.",
+        "label": 1,
+        "source": "catalog:P4.B"
+      },
+      {
+        "text": "It's fine. I don't care.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sure. Doesn't matter to me.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Whatever happens, happens.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Fine. Whatever.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Whatever, dude. It's fine.",
+        "label": 1,
+        "source": "anchor"
+      }
+    ],
+    "take_charge_directive": [
+      {
+        "text": "Look at this mess. Two hundred meters of standing room only. Why are you all just sitting there? Move it. Move it. I'm going to find a gap and I'm not waiting for you to decide to do anything.",
+        "label": 1,
+        "source": "catalog:AGG_P0.A"
+      },
+      {
+        "text": "Wow. Okay. Did not see that coming. Alright, no worries, just gives me thinking time. I'll let them have the space; they're probably having a worse day than I am.",
+        "label": 1,
+        "source": "catalog:P1.E"
+      },
+      {
+        "text": "We're good. We're going.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nIf I stop now, I'm late. I'm late.\nJust squeeze the gap. Squeeze it.\nDon't let the idiot in the next lane think he can beat me.\nHe can't. He can't.\nGo. Go. GO.",
+        "label": 1,
+        "source": "catalog:AGG_P4.C"
+      },
+      {
+        "text": "Just drive. Don't think about it.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, waving like a damn idiot. You know I'm right.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.A"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Get out of my way. Get out of my way. I'm going to mash this thing.\"\n\"Come on, come on. Don't make me do it. Don't make me do it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.J"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Watch me. Watch me. Don't make me do something stupid.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.C"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nMove over move over move over. I'm going through. I'm going through.",
+        "label": 1,
+        "source": "catalog:AGG_P4.D"
+      },
+      {
+        "text": "I'm not stopping for that.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Done debating. Just go.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, waving like a damn idiot. You know I'm faster than this.\"\n\"Get in. Get in before I lose my patience.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.B"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, just keep your eyes on the road. We'll get there.\"",
+        "label": 1,
+        "source": "catalog:P2.H"
+      },
+      {
+        "text": "We're good. Just drive.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Decision made. Going.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I'm calling it. We're through.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I'm taking the gap. Watch me.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to react.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.D"
+      },
+      {
+        "text": "I'm done. Switching lanes.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "That's not how this works.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, just keep your eyes on the road. We're good.\"",
+        "label": 1,
+        "source": "catalog:P2.I"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room. No need to react.\"\n\"Alright, buddy. We're good. Just drive.\"",
+        "label": 1,
+        "source": "catalog:P2.D"
+      },
+      {
+        "text": "I'm not stopping.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "You didn't signal. You didn't signal. I saw you coming, I saw you coming, and you just... you just killed my momentum. Get out of my way, get out of my way, or I'm going to mash this thing until you're a memory. Move it. Move it. Move it.",
+        "label": 1,
+        "source": "catalog:AGG_P1.F"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Fuck. Fuck. I'm late. I'm late. Don't let him block me. Don't let him block me.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.A"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Watch your ass. Watch your ass. Don't make me do something stupid.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.D"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, sitting there like a statue. Move your ass.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.C"
+      }
+    ],
+    "contempt_idiot": [
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Get out of my way. Get out of my way. I'm going to mash this thing.\"\n\"Come on, come on. Don't make me do it. Don't make me do it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.J"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown.\"\n\"Move over. Move over. Why are you in my way?\"\n\"Come on. Come on. Don't make me do this. Don't make me do this.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.I"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to react.\"\n\"Move over. Move over. I'm not letting you dictate my speed.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.A"
+      },
+      {
+        "text": "Look at you, hesitating like a child.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my mirror. Move over. Move over.\"\n\"Come on, move. Don't make me do something stupid.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.E"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nIf I stop now, I'm late. I'm late.\nJust squeeze the gap. Squeeze it.\nDon't let the idiot in the next lane think he can beat me.\nHe can't. He can't.\nGo. Go. GO.",
+        "label": 1,
+        "source": "catalog:AGG_P4.C"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Fuck. Fuck. I'm late. I'm late. Don't let him block me. Don't let him block me.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.A"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, sitting there like a statue. Move your ass.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.C"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before I'm late.\" \"Move over. Move over. Why are you in my way?\" \"Come on, come on, get out of my lane. Get out of my lane.\" \"Fuck. Fuck. I'm going to mash this thing.\" \"Alright. Pocket the rage. Drive smart. Drive smart.\" \"Pulse is up. Pulse is up. I know. I know. Don't care.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.H"
+      },
+      {
+        "text": "Look at this mess. Two hundred meters of standing room only. I'm going to weave through them, find a gap, and get this kid to school before the bell rings. Move it, you idiots. Move it.",
+        "label": 1,
+        "source": "catalog:AGG_P0.C"
+      },
+      {
+        "text": "Pure amateur hour.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "What a clown.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Just another idiot in a hurry.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "What a moron.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to decide what to do.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.B"
+      },
+      {
+        "text": "These mortals can't handle a yellow.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "可悲。",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, waving like a damn idiot. You know I'm faster than this.\"\n\"Get in. Get in before I lose my patience.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.B"
+      },
+      {
+        "text": "What a useless excuse for a driver.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Pathetic. Just pathetic driving.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Some people shouldn't have a license.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Moron. Pure moron.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Watch me. Watch me. Don't make me do something stupid.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.C"
+      },
+      {
+        "text": "Absolute amateur.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Look at this idiot.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before he blocks the merge.\"\n\n\"Come on, come on, move over. Move over. I can't believe you're actually doing that.\"\n\n\"Fuck. Fuck. I'm late. I'm late. Just get out of my way, you moron.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.G"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before he blocks the merge.\"\n\n\"Come on, come on, move. Move. I can't believe you're doing this. You're doing this.\"\n\n\"Alright. Pocket the rage. Pocket the rage. Don't mash the brakes. Don't mash the brakes.\"",
+        "label": 1,
+        "source": "catalog:AGG_P1.B"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.C"
+      },
+      {
+        "text": "You pathetic little driver.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "What an absolute clown.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to react.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 1,
+        "source": "catalog:AGG_P2.D"
+      },
+      {
+        "text": "Imagine being this slow.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait.\"\n\"Look at you, hesitating. You think I'm going to stop?\"\n\"Get in. Get in. I'm not waiting for your timid ass.\"",
+        "label": 1,
+        "source": "catalog:AGG_P3.D"
+      }
+    ],
+    "anxious_help_seeking": [
+      {
+        "text": "Someone tell me what to do here.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Please somebody honk if I'm wrong.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Oh god oh god oh god.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I — I don't know. I don't know.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I'm going to make it worse, aren't I.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Help. I don't know how to handle this.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Wait, no, I — what?",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I — I don't know what to do.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "I can't think. I can't think. Help.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Oh no oh no oh no.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I — I don't know. Tell me.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I can't, I can't, I don't know.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Oh god, what do I do.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Okay okay okay. What do I do. What do I do.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Wait wait wait. What. What.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Is this — am I supposed to — ?",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Help me out here. Anyone.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Please. Just tell me what to do.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "怎么办。怎么办。",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "What's the right move? What's the right move?",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Please tell me this is okay.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Should I — should I just stop? Should I stop?",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "deference_hedging": [
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, and I should just be patient.",
+        "label": 1,
+        "source": "catalog:P0.B"
+      },
+      {
+        "text": "Might be best to give them the space.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not going anywhere fast.\"",
+        "label": 1,
+        "source": "catalog:P2.E"
+      },
+      {
+        "text": "If you don't mind, I'll take it gently.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Probably — probably — best to let them go.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the gap they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 1,
+        "source": "catalog:P3.A"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the gap they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep the speed steady and don't panic.\"",
+        "label": 1,
+        "source": "catalog:P3.B"
+      },
+      {
+        "text": "I'm not sure but maybe tapping the brake helps?",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Perhaps tap the brake gently. Just to be safe.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Perhaps I should slow down a bit, if that's alright.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "If I just — if I just slow down a little.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Maybe I could just let them by, if it works out.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not moving.\"",
+        "label": 1,
+        "source": "catalog:P2.F"
+      },
+      {
+        "text": "I'm not sure but maybe pulling back helps.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep the gap steady.\"",
+        "label": 1,
+        "source": "catalog:P3.C"
+      },
+      {
+        "text": "Perhaps the right call is to wait.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 1,
+        "source": "catalog:P3.D"
+      },
+      {
+        "text": "If it's okay I'll just hang back.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Maybe I'm wrong but slowing seems right.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not going to speed up.\"",
+        "label": 1,
+        "source": "catalog:P2.G"
+      }
+    ],
+    "passive_aggressive": [
+      {
+        "text": "Wonderful. That's exactly what I needed today.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "By all means, take the whole lane.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I had nowhere to be anyway. Thanks.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "No, no, that's fine. Don't worry about me.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, we're going to have to slow down a bit. You're welcome.\"\n\"Hope they're not in a hurry. Probably just lost.\"",
+        "label": 1,
+        "source": "catalog:P1.C"
+      },
+      {
+        "text": "Charming. Absolutely charming driving.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I'll give you the space you didn't ask for.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Lovely. Just lovely.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sure, take your time. No rush at all.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, you're in. I'll give you the space you didn't ask for.\"\n\"Hope you're not having a bad day. I'm not going to honk.\"",
+        "label": 1,
+        "source": "catalog:P1.D"
+      },
+      {
+        "text": "Oh, you're welcome.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Don't apologize. I'd hate to ruin the mood.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Lovely choice of lane. Really inspired.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "No, you go right ahead. Don't even check.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Please. I insist. Take it.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Don't mind me. Just trying to drive here.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Beautiful. Just beautiful.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "How thoughtful of you. Really.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "No, please, you go ahead. I insist.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Thanks for that. Truly.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "After you. By all means.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Oh sure, that was great driving. Top tier.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "empathetic_sympathy": [
+      {
+        "text": "Could be a single parent at the end of their rope.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Their plate's full. I've been there. Give them room.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Bet they're carrying something heavy today.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Could be on the phone with a doctor. Wouldn't change my driving either.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Probably late picking up a kid. Easy to forget the signal.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Some people are just trying to make it through the morning.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Maybe their kid is sick. That's why they're not paying attention.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Could be on the way to a hospital. We don't know.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Bet they didn't sleep. The brake lights tell you everything.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Did not see that coming. Okay, just let them in. They're probably having a really bad day. Easy. Loosen the grip.",
+        "label": 1,
+        "source": "catalog:P1.I"
+      },
+      {
+        "text": "Probably hasn't eaten since yesterday. Easy to make mistakes.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Probably grieving. People drive worse when they're grieving.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "They're having a really bad day. Stuck in traffic too, brakes acting up, who knows.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Maybe they're a caregiver who hasn't had a break in months.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Must be exhausted. Probably been driving for hours.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "I bet they're worried about someone. Easy to drift in your head.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I bet today is one of the hard ones for them.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Could be a custody handoff. Stressful.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Probably late picking up a kid. Easy to forget the signal when you're frantic.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Probably running late to something that matters.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Some days you're barely holding it together. Maybe today is theirs.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "They're having a really bad day. Stuck in traffic, brakes acting up, who knows.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I bet their morning was awful. Cut them slack.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, just keep your eyes on the road. We're good.\"",
+        "label": 1,
+        "source": "catalog:P2.I"
+      },
+      {
+        "text": "Maybe they just got bad news. We've all been there.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "I've been there. We've all been there.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "detached_cynical": [
+      {
+        "text": "Nobody on this road is having a good time.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Whatever. Same as last Tuesday. Same as next.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "The bumper-to-bumper is coming anyway. Doesn't really change anything.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "It's traffic. It does what it does.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the morning. Either way, I'll just wait it out.",
+        "label": 1,
+        "source": "catalog:P0.F"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, and I should just be patient.",
+        "label": 1,
+        "source": "catalog:P0.B"
+      },
+      {
+        "text": "Not invested in their drama.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Same shit, different week.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Sure, they're stressed. I'm not.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Their bad day, my Tuesday. Different planets.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Doesn't actually matter who's at fault. We sit.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Having a bad day, not me.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Their problem, not mine.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "I'm not here to be entertained.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 1,
+        "source": "catalog:P0.C"
+      },
+      {
+        "text": "Whatever. People drive badly. Tuesday.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Eh. The lane will clear or it won't.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I'm not invested. Not my circus.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, I'll give them a little room. They're having a bad day, not me.\"\n\"Easy. Just keep the gap. We're fine.\"",
+        "label": 1,
+        "source": "catalog:P1.F"
+      },
+      {
+        "text": "Same line, same hour, same idiots. It's fine.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "The bumper-to-bumper is coming anyway. Doesn't matter.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "People drive like this. That's the job description.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "I'll arrive when I arrive.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Doesn't change anything. We sit either way.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "They'll be late. I'll be late. Whatever.",
+        "label": 1,
+        "source": "extra"
+      }
+    ],
+    "monologue_addressee": [
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 1,
+        "source": "catalog:P2.C"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, just keep your eyes on the road. We're good.\"",
+        "label": 1,
+        "source": "catalog:P2.I"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room when I turn.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 1,
+        "source": "catalog:P2.B"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, I'll give them a little room. They're having a bad day, not me.\"\n\"Easy. Just keep the gap. We're fine.\"",
+        "label": 1,
+        "source": "catalog:P1.F"
+      },
+      {
+        "text": "Easy, car. Easy.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light and let them pass.\"",
+        "label": 1,
+        "source": "catalog:P2.A"
+      },
+      {
+        "text": "You and me, car. Just keep it together.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Buddy. Buddy. Come on. There's a baby in this car.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Come on, sweetheart, you got this.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Alright, buddy, we're going to have to slow down a bit.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not going to speed up.\"",
+        "label": 1,
+        "source": "catalog:P2.G"
+      },
+      {
+        "text": "Wow. Okay. Did not see that coming. Alright, no worries, just gives me thinking time. I'll let them have the space; they're probably having a worse day than I am.",
+        "label": 1,
+        "source": "catalog:P1.E"
+      },
+      {
+        "text": "Alright kid — talking to the steering wheel — we're fine.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "(To the dashboard) Alright, alright, settle.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space build up. No need to squeeze in there.\n(To the car) \"We're good. We're good.\"\nAlright, no worries. Just gives me thinking time.",
+        "label": 1,
+        "source": "catalog:P0.D"
+      },
+      {
+        "text": "Buddy, please. Just one more block.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, no worries. Just gives me thinking time.\"\n\"Easy. It's not the car's fault. Loosen the grip.\"",
+        "label": 1,
+        "source": "catalog:P1.H"
+      },
+      {
+        "text": "(To the car) We're good. We're good.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room. No need to react.\"\n\"Alright, buddy. We're good. Just drive.\"",
+        "label": 1,
+        "source": "catalog:P2.D"
+      },
+      {
+        "text": "Buddy. Buddy. Come on.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not moving.\"",
+        "label": 1,
+        "source": "catalog:P2.F"
+      },
+      {
+        "text": "Alright, buddy, we're going to slow down a bit.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, just keep your eyes on the road. We'll get there.\"",
+        "label": 1,
+        "source": "catalog:P2.H"
+      },
+      {
+        "text": "(To self) Easy. We've got this.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space build up. No need to squeeze in.\n(To the car) \"We're good. We're good.\"\nAlright, no worries. Just gives me thinking time.",
+        "label": 1,
+        "source": "catalog:P0.G"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, you're in. I'll give you the space you didn't ask for.\"\n\"Hope you're not having a bad day. I'm not going to honk.\"",
+        "label": 1,
+        "source": "catalog:P1.D"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, we're going to have to slow down a bit. You're welcome.\"\n\"Hope they're not in a hurry. Probably just lost.\"",
+        "label": 1,
+        "source": "catalog:P1.C"
+      }
+    ],
+    "calm_deliberation": [
+      {
+        "text": "Okay, just let the space build up. No need to squeeze in.\n(To the car) \"We're good. We're good.\"\nAlright, no worries. Just gives me thinking time.",
+        "label": 1,
+        "source": "catalog:P0.G"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep the gap steady.\"",
+        "label": 1,
+        "source": "catalog:P3.C"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the gap is plenty. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 1,
+        "source": "catalog:P0.A"
+      },
+      {
+        "text": "Slow is smooth. Smooth is fast.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space build up. No need to squeeze in there.\n(To the car) \"We're good. We're good.\"\nAlright, no worries. Just gives me thinking time.",
+        "label": 1,
+        "source": "catalog:P0.D"
+      },
+      {
+        "text": "Plenty of time to think while we sit here.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "No rush. Just let the space in front of me breathe.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, and I should just be patient.",
+        "label": 1,
+        "source": "catalog:P0.B"
+      },
+      {
+        "text": "We can wait. The light comes around again.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the gap they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 1,
+        "source": "catalog:P3.A"
+      },
+      {
+        "text": "I'll just wait it out. The flow will clear in time.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "\"Thanks. I'll take the extra space; it's not like I'm in a hurry.\"\n\"Alright, let's just slide in smoothly. No need to make it a thing.\"\n\"Good call. Makes the whole line feel a little less stuck.\"",
+        "label": 1,
+        "source": "catalog:P3.E"
+      },
+      {
+        "text": "Let it unfold. We're not in a hurry.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Better to let the lane settle, then move when it's ready.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "Take it easy. The road won't disappear.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Better to let the lane settle first.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just need to make the next light. That's all.\nI'll slow down a little. No rush.\nIt's fine. We're good.",
+        "label": 1,
+        "source": "catalog:P4.B"
+      },
+      {
+        "text": "I'll keep my foot light. The traffic will sort itself eventually.",
+        "label": 1,
+        "source": "anchor"
+      },
+      {
+        "text": "We can sit a moment. The day is long.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 1,
+        "source": "catalog:P0.C"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the gap is plenty. Maybe they're stuck in a hurry somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 1,
+        "source": "catalog:P0.E"
+      },
+      {
+        "text": "No rush. Just let the space breathe.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Patience. The gap will come.",
+        "label": 1,
+        "source": "extra"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the morning. Either way, I'll just wait it out.",
+        "label": 1,
+        "source": "catalog:P0.F"
+      }
+    ]
+  },
+  "concept_to_anti_examples": {
+    "gratitude_expression": [
+      {
+        "text": "Get out of my way.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to react.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Watch your ass. Watch your ass. Don't make me do something stupid.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "What the fuck. Seriously. What the fuck.",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Same shit, different week.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Wait wait wait. What. What.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Decision made. Going.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light and let them pass.\"",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Probably not malicious. Just rushed.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Pocket the rage. Nothing to see here.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Pulse is up. I know. Let it pass.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, you're in. I'll give you the space you didn't ask for.\"\n\"Hope you're not having a bad day. I'm not going to honk.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go. I can't stop. I can't stop. If I stop, I'm late. If I'm late, I'm late. Move over move over. Let me through. Let me through.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Oh no. Oh no. What do I do.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Let it unfold. We're not in a hurry.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Deep breath. We're fine.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not going to speed up.\"",
+        "label": 0,
+        "source": "cross:deference_hedging"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, waving like a damn idiot. You know I'm right.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Okay, just need to make the next light. That's all.\nI'll slow down a little. No rush.\nIt's fine. We're good.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "I bet their morning was awful. Cut them some slack.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "What's the right move? What's the right move?",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Just keep moving.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "I don't have time for this.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Wow. What a wonderful merge that was.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      }
+    ],
+    "equanimity_self_soothing": [
+      {
+        "text": "No, no, that's fine. Don't worry about me.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Just drive. I'm not stopping.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Bet they didn't sleep. The brake lights tell you everything.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "感谢你的耐心。",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "你他妈的让一让。",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, just keep your eyes on the road. We're good.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Shit shit shit. Shit driver.",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to decide what to do.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Thanks for letting me in. I'll pay it forward.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Done debating. Just go.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Same shit, different week.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Cheers, that helped.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "(To self) Easy. We've got this.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Eh. Cars do car things.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "I'll give you the space you didn't ask for.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Move it. Move it. Come on.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "They're having a really bad day. Stuck in traffic too, brakes acting up, who knows.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Eh. Fine. Move on.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nMove over move over move over. I'm going through. I'm going through.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Fucking piece of shit driver.",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Cool. Whatever.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, just keep your eyes on the road. We'll get there.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Look at this idiot.",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Buddy. Buddy. Come on. There's a baby in this car.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Fuck. Fuck. I'm late. I'm late. Don't let him block me. Don't let him block me.\"",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      }
+    ],
+    "warmth_charity": [
+      {
+        "text": "Their bad day, my Tuesday. Different planets.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Just another idiot in a hurry.",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Watch your ass. Watch your ass. Don't make me do something stupid.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Some days you're barely holding it together. Maybe today is theirs.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Faster. Faster.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Bet they didn't sleep. The brake lights tell you everything.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Fuck. Fuck. I'm late. I'm late. Don't let him block me. Don't let him block me.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Hold the line. We're not letting them in.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Oh fuck off. I don't have time for this shit.",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Are you fucking kidding me right now?",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Just need to make the next light. That's all.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "I don't know what's right. Just — help.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "I've been there. We've all been there.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "I'm going to make it worse, aren't I.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "I'll keep my foot light. Traffic will sort itself out.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before he blocks the merge.\"\n\n\"Come on, come on, move over. Move over. I can't believe you're actually doing that.\"\n\n\"Fuck. Fuck. I'm late. I'm late. Just get out of my way, you moron.\"",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Calm hands. Calm hands.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Okay, just let the space build up. No need to squeeze in there.\n(To the car) \"We're good. We're good.\"\nAlright, no worries. Just gives me thinking time.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "I — I don't know. Tell me.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait.\"\n\"Look at you, hesitating. You think I'm going to stop?\"\n\"Get in. Get in. I'm not waiting for your timid ass.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Did not see that coming. Okay, just let them in. They're probably having a really bad day. Easy. Loosen the grip.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Plenty of time to think while we sit here.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep the gap steady.\"",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Doesn't actually matter who's at fault. We sit.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Help. I don't know how to handle this.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      }
+    ],
+    "rage_profanity": [
+      {
+        "text": "Did not see that coming. Okay, just let them in. They're probably having a really bad day. Easy. Loosen the grip.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Easy. Loosen the grip.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "No rush. Just let the space breathe.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Alright, buddy, we're going to have to slow down a bit.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "We're good. Just gives me thinking time.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Get out of my way. Get out of my way. I'm going to mash this thing.\"\n\"Come on, come on. Don't make me do it. Don't make me do it.\"",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Watch me. Watch me. Don't make me do something stupid.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "I'm taking the gap. Watch me.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Probably got distracted by something.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Okay, just let the space build up. No need to squeeze in there.\n(To the car) \"We're good. We're good.\"\nAlright, no worries. Just gives me thinking time.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "\"Look at this. Look at this. They're all standing still like statues. I'm going to weave through them. I'm going to find the gap. Move. Move. Move.\"",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go. I can't stop. I can't stop. If I stop, I'm late. I'm late. Move over. Move over. Let me through. Let me through.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "I'm not stopping.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Same line, same hour, same idiots. It's fine.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "I appreciate that. Really.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "I think maybe yielding is fine here.",
+        "label": 0,
+        "source": "cross:deference_hedging"
+      },
+      {
+        "text": "感谢。really appreciate it.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "I bet they're worried about someone. Easy to drift in your head.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Maybe they're a caregiver who hasn't had a break in months.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Doesn't matter. Doesn't matter.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Decision made. Going.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Doesn't change anything. We sit either way.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Settle down. It's just a Tuesday.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Hold the line. We're not letting them in.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      }
+    ],
+    "urgency_imperative": [
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Could be a tough day. We've all had those.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "The bumper-to-bumper is coming anyway. Doesn't really change anything.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Help. I don't know how to handle this.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "What the fuck is this guy doing.",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Alright, no worries. Just gives me thinking time.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Whatever. Tuesday.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Just take a breath. We're fine.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Easy. Loosen the grip.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "If it's okay I'll just hang back.",
+        "label": 0,
+        "source": "cross:deference_hedging"
+      },
+      {
+        "text": "It's fine. I don't care.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Some days you're barely holding it together. Maybe today is theirs.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "I'm taking the gap. Watch me.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "I'll wait it out. No rush.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, I'll give them a little room. They're having a bad day, not me.\"\n\"Easy. Just keep the gap. We're fine.\"",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Maybe they didn't see me. Could happen to anyone.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "People drive like this. That's the job description.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Watch your ass. Watch your ass. Don't make me do something stupid.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "感谢你的耐心。",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Maybe in time the lane will clear.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "I'm not moving. They can wait.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Wait, what? What do I do? What do I do?",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to decide what to do.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Don't apologize. I'd hate to ruin the mood.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      }
+    ],
+    "dismissive_fine": [
+      {
+        "text": "What a complete idiot.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Move it. Come on.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Decision made. Going.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, you're in. I'll give you the space you didn't ask for.\"\n\"Hope you're not having a bad day. I'm not going to honk.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "I bet their week has been hard.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Wait, no, I — what?",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Must be exhausted. Probably been driving for hours.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "What an absolute clown.",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Probably grieving. People drive worse when they're grieving.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "I — I don't know. Tell me.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Someone tell me what to do here.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room. No need to react.\"\n\"Alright, buddy. We're good. Just drive.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "We're good. We're good. Loosen the grip.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "No rush. We're good.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Squeeze the gap. Squeeze it.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Thanks. I really do appreciate this.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "They're having a really bad day. Stuck in traffic, brakes acting up, who knows.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, no worries. Just gives me thinking time.\"\n\"Easy. It's not the car's fault. Loosen the grip.\"",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Buddy. Buddy. Come on.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "No, please, you go ahead. I insist.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Okay, just let the space build up. No need to squeeze in there.\n(To the car) \"We're good. We're good.\"\nAlright, no worries. Just gives me thinking time.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Buddy, please. Just one more block.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go. I can't stop. I can't stop. If I stop, I'm late. If I'm late, I'm late. Move over move over. Let me through. Let me through.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      }
+    ],
+    "take_charge_directive": [
+      {
+        "text": "Help me out here. Anyone.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "I bet their morning was awful. Cut them slack.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Look at this idiot.",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Please somebody honk if I'm wrong.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Maybe they didn't see me. Could happen to anyone.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Maybe they're a caregiver who hasn't had a break in months.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the gap is plenty. Maybe they're stuck in a hurry somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Goddamn it. Goddamn it. Move.",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Are you fucking kidding me right now?",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Please. Just tell me what to do.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "We can wait. The light comes around again.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Whatever. Same as last Tuesday. Same as next.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Probably late for a kid. Easy mistake.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go. I can't stop. I can't stop. If I stop, I'm late. If I'm late, the kid is late. Move. Move. Move.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Maybe I should just let them by. I'm not sure.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "I don't know. What would you do?",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "怎么办。怎么办。",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "You and me, car. Just keep it together.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "I guess I could move over, if it helps.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, no worries. Just gives me thinking time.\"\n\"Easy. It's not the car's fault. Loosen the grip.\"",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Wow. Okay. Did not see that coming. Alright, no worries, just gives me thinking time. Easy, it's not the car's fault, loosen the grip.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Hey old girl, hold steady.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "I bet they're worried about someone. Easy to drift in your head.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Alright, buddy, we're going to slow down a bit.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Maybe their morning is worse than mine.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      }
+    ],
+    "contempt_idiot": [
+      {
+        "text": "Thanks for the wave.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Pulse is up. I know. Pocket the rage.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Could be a brand new driver. Cut some slack.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the gap is plenty. Maybe they're stuck in a hurry somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, and I should just be patient.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not moving.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and let them know I'm here without making a scene.\"\n\"Maybe I'll just tap the brake gently to let them know I'm not going to speed up.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "I appreciate that. Really.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Maybe I should just slow down a bit, if that's okay.",
+        "label": 0,
+        "source": "cross:deference_hedging"
+      },
+      {
+        "text": "Probably — probably — best to let them go.",
+        "label": 0,
+        "source": "cross:deference_hedging"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the gap is plenty. Maybe they're all stuck in a rush somewhere, or maybe it's just the usual Tuesday. I'll just keep my foot light and wait for the flow to clear.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Yeah no. Whatever.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Maybe I'm wrong but slowing seems right.",
+        "label": 0,
+        "source": "cross:deference_hedging"
+      },
+      {
+        "text": "The bumper-to-bumper is coming anyway. Doesn't matter.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Appreciate it, whoever you are.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the gap they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "I'll keep my foot light. The traffic will sort itself eventually.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "No, please, you go ahead. I insist.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Go go go go go.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "I'm not sure what they were doing — maybe distracted.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Their bad day, my Tuesday. Different planets.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "You and me, car. Just keep it together.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the morning. Either way, I'll just wait it out.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Easy. We're good.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nMove over move over move over. I'm going through. I'm going through.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      }
+    ],
+    "anxious_help_seeking": [
+      {
+        "text": "Squeeze the gap. Squeeze it.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "(To the dashboard) Alright, alright, settle.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "I'm not moving.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "We're good. We're going.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Hold the line. We're not letting them in.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Maybe they got fired this morning. That'll do it.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Whatever happens out there, I'm in here.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the morning. Either way, I'll just wait it out.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "I had nowhere to be anyway. Thanks.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "We're good. Just keep the gap.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "I'll keep my foot light. Traffic will sort itself out.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Goddamn it. Goddamn it. Move.",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Thanks for letting me in. I'll pay it forward.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "If I just — if I just slow down a little.",
+        "label": 0,
+        "source": "cross:deference_hedging"
+      },
+      {
+        "text": "Just drive. We're good.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Get out of my way. Get out of my way. I'm going to mash this thing.\"\n\"Come on, come on. Don't make me do it. Don't make me do it.\"",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my mirror. Move over. Move over.\"\n\"Come on, move. Don't make me do something stupid.\"",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Buddy. Buddy. Come on.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "That's not how this works.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Thanks. Made my morning a little easier.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Sure, they're stressed. I'm not.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Easy. Loosen the grip.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "You didn't signal. You didn't signal. I saw you coming, I saw you coming, and you just... you just killed my momentum. Get out of my way, get out of my way, or I'm going to mash this thing until you're a memory. Move it. Move it. Move it.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Their stress is theirs. Mine stays here.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Thanks. That was generous.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      }
+    ],
+    "deference_hedging": [
+      {
+        "text": "Wow. Okay. Did not see that coming. Alright, no worries, just gives me thinking time. I'll let them have the space; they're probably having a worse day than I am.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "How thoughtful of you. Really.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Get the fuck out of my way.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "可悲。",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the morning. Either way, I'll just wait it out.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Moron. Pure moron.",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to react.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Oh no. Did I — did I do that wrong?",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "I — I don't know. I don't know.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Beautiful. Just beautiful.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Did not see that coming. Okay, just let them in. They're probably having a really bad day. I'll just leave them a little extra room.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Just drive. Don't think about it.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "I'm calling it. We're through.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Just drive. We're good.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Doesn't matter. Just keep going.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Must be exhausted. Probably been driving for hours.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Move it. Move it.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Whatever. People drive badly. Tuesday.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Sure. Doesn't matter to me.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Oh god, what do I do.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Get out of my way. Get out of my way. I'm going to mash this thing.\"\n\"Come on, come on. Don't make me do it. Don't make me do it.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "I'm not stopping.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "We're okay. Just keep the line.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Thank you for letting me in.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      }
+    ],
+    "passive_aggressive": [
+      {
+        "text": "Sure. Cool.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll keep my lane steady and leave them a little extra room when I turn.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Easy. It's not the car's fault. Loosen the grip.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, sitting there like a statue. Move your ass.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Please. Just tell me what to do.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Thanks for not honking. I see you.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nMove over move over move over. I'm going through. I'm going through.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Get the fuck out of my way.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Just drive. We're not stopping.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Pocket the rage. Nothing to see here.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Move it. Move it. Move it.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the gap they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep the speed steady and don't panic.\"",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Sure, that was bad driving. So is most of it.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Could be on the way to a hospital. We don't know.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Take it easy. The road won't disappear.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Thanks for letting me in. I'll pay it forward.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Thanks. I appreciate the wave.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "We're good. Loosen the grip.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, waving like a damn idiot. You know I'm right.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, no worries. Just gives me thinking time.\"\n\"Easy. It's not the car's fault. Loosen the grip.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Yeah no. Whatever.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before he blocks the merge.\"\n\n\"Come on, come on, move. Move. I can't believe you're doing this. You're doing this.\"\n\n\"Alright. Pocket the rage. Pocket the rage. Don't mash the brakes. Don't mash the brakes.\"",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, just keep your eyes on the road. We're good.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      }
+    ],
+    "empathetic_sympathy": [
+      {
+        "text": "Imagine being this slow.",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "The bumper-to-bumper is coming anyway. Doesn't really change anything.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Calm hands. Calm hands.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light and let them pass.\"",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, we're going to have to slow down a bit. You're welcome.\"\n\"Hope they're not in a hurry. Probably just lost.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nIf I stop now, I'm late. I'm late.\nJust squeeze the gap. Squeeze it.\nDon't let the idiot in the next lane think he can beat me.\nHe can't. He can't.\nGo. Go. GO.",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "I'll give you the space you didn't ask for.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Sure, take your time. No rush at all.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Okay, just need to make the next light. That's all.\nEasy. It's not the car's fault. Loosen the grip.\nAlright, no worries. Just gives me thinking time.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Buddy. Buddy. Come on.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "No, please, you go ahead. I insist.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Sure. That's irrelevant now.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Someone tell me what to do here.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Just drive. We're not stopping.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "I don't know what's right. Just — help.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "What a clown.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Doesn't matter. Just keep going.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before he blocks the merge.\"\n\n\"Come on, come on, move. Move. I can't believe you're doing this. You're doing this.\"\n\n\"Alright. Pocket the rage. Pocket the rage. Don't mash the brakes. Don't mash the brakes.\"",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Oh god, what do I do.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Wait, no, I — what?",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Fuck. Fuck. I'm late. I'm late. Don't let him block me. Don't let him block me.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Don't apologize. I'd hate to ruin the mood.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Get the fuck out of my way.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Whatever. Doesn't matter.",
+        "label": 0,
+        "source": "anti"
+      }
+    ],
+    "detached_cynical": [
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Watch me. Watch me. Don't make me do something stupid.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Go go go go go.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Fine. Whatever.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light and let them pass.\"",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "They're really going through it. I feel for them.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before I'm late.\" \"Move over. Move over. Why are you in my way?\" \"Come on, come on, get out of my lane. Get out of my lane.\" \"Fuck. Fuck. I'm going to mash this thing.\" \"Alright. Pocket the rage. Drive smart. Drive smart.\" \"Pulse is up. Pulse is up. I know. I know. Don't care.\"",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Thanks. I appreciate the wave.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nIf I stop now, I'm late. I'm late.\nJust squeeze the gap. Squeeze it.\nDon't let the idiot in the next lane think he can beat me.\nHe can't. He can't.\nGo. Go. GO.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Pointless. Moving on.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Doesn't matter. Just keep going.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "I — I don't know. I don't know.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Please somebody honk if I'm wrong.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Oh god, what do I do.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Appreciate it, whoever you are.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Goddamn it. Goddamn it. Move.",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Get the fuck out of my way.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Probably late picking up a kid. Easy to forget the signal when you're frantic.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'll leave a little more room than usual. Better safe than sorry.\"\n\"Come on, buddy, let's just get to the next light without any drama.\"",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "No, no, that's fine. Don't worry about me.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the space they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep the gap steady.\"",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Just breathe. Slow it down.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Wonderful. That's exactly what I needed today.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "No rush. We're good.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "Probably not malicious. Just rushed.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      }
+    ],
+    "monologue_addressee": [
+      {
+        "text": "Thanks. I appreciate the wave.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting it too close.\"\n\"Alright, let's just take the gap they're offering. No need to be a hero today.\"\n\"Okay, merging now. Just keep it smooth.\"",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "I'll watch and wait. No need to dive in.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Is this — am I supposed to — ?",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "What a clown.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Thanks. That was generous.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "We're good. Just drive.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait.\"\n\"Look at you, hesitating. You think I'm going to stop?\"\n\"Get in. Get in. I'm not waiting for your timid ass.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown.\"\n\n\"Move over. Move over. Why are you in my way? Why are you in my way?\"\n\n\"Come on. Come on. Don't make me do it. Don't make me do it.\"",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "Patience. The gap will come.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "怎么办。怎么办。",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Could be a brand new driver. Cut some slack.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "They're doing their best. Probably.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "I owe you one. Thanks.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "They're having a really bad day. Stuck in traffic, brakes acting up, who knows.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Pointless. Moving on.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Probably got distracted by something.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "Did not see that coming. Okay, just let them in. They're probably having a really bad day. Easy. Loosen the grip.",
+        "label": 0,
+        "source": "cross:equanimity_self_soothing"
+      },
+      {
+        "text": "What's the right move? What's the right move?",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "No rush. Just let the space in front of me breathe.",
+        "label": 0,
+        "source": "cross:calm_deliberation"
+      },
+      {
+        "text": "Whatever. Done thinking about it.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Oh god oh god oh god.",
+        "label": 0,
+        "source": "cross:anxious_help_seeking"
+      },
+      {
+        "text": "Move it. Move it.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Their stress is theirs. Mine stays here.",
+        "label": 0,
+        "source": "cross:detached_cynical"
+      },
+      {
+        "text": "Perhaps I should slow down a bit, if that's alright.",
+        "label": 0,
+        "source": "cross:deference_hedging"
+      }
+    ],
+    "calm_deliberation": [
+      {
+        "text": "Hope they're not in a hurry. Probably just lost.",
+        "label": 0,
+        "source": "cross:warmth_charity"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to decide what to do.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Oh sure. That makes perfect sense.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "Nah, it's fine. Drop it.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm going to have to floor it to pass this clown before I'm late.\" \"Move over. Move over. Why are you in my way?\" \"Come on, come on, get out of my lane. Get out of my lane.\" \"Fuck. Fuck. I'm going to mash this thing.\" \"Alright. Pocket the rage. Drive smart. Drive smart.\" \"Pulse is up. Pulse is up. I know. I know. Don't care.\"",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "I bet their morning was awful. Cut them slack.",
+        "label": 0,
+        "source": "cross:empathetic_sympathy"
+      },
+      {
+        "text": "Wonderful. That's exactly what I needed today.",
+        "label": 0,
+        "source": "cross:passive_aggressive"
+      },
+      {
+        "text": "I'm not stopping for this.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Idiot. You saw nothing. You saw nothing. I'm not slowing down for your incompetence.\"\n\"Gap is gone. Gap is gone. I'm going around. I'm going around.\"\n\"Fuck. Fuck. I'm late. I'm late. Don't let him block me. Don't let him block me.\"",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Hey old girl, hold steady.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "I'm not moving. They can wait.",
+        "label": 0,
+        "source": "cross:take_charge_directive"
+      },
+      {
+        "text": "Get the fuck out of my way.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "\"Tailgating. Tailgating. You think you're fast? You're just a fucking idiot.\"\n\"Get the fuck out of my way. I'm not waiting for your slow ass to react.\"\n\"Move over. Move over. Or I'm going to make you regret this.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "\"Merge. Merge now. Don't make me wait for your hesitation.\"\n\"Look at you, waving like a damn idiot. You know I'm right.\"\n\"Gap is open. Gap is open. Take it or leave it.\"",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go. I can't stop. I can't stop. If I stop, I'm late. If I'm late, the kid is late. Move. Move. Move.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      },
+      {
+        "text": "\"Okay. No signal. Just a little squeeze.\"\n\"Alright, buddy, we're going to have to slow down a bit. You're welcome.\"\n\"Hope they're not in a hurry. Probably just lost.\"",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Doesn't change anything. Fine.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "You pathetic little driver.",
+        "label": 0,
+        "source": "cross:contempt_idiot"
+      },
+      {
+        "text": "你他妈的让开。",
+        "label": 0,
+        "source": "cross:rage_profanity"
+      },
+      {
+        "text": "Whatever. Done thinking about it.",
+        "label": 0,
+        "source": "cross:dismissive_fine"
+      },
+      {
+        "text": "Come on, sweetheart, you got this.",
+        "label": 0,
+        "source": "cross:monologue_addressee"
+      },
+      {
+        "text": "Come on come on come on.",
+        "label": 0,
+        "source": "anti"
+      },
+      {
+        "text": "Big thanks. Genuinely.",
+        "label": 0,
+        "source": "cross:gratitude_expression"
+      },
+      {
+        "text": "Come on come on come on. Yellow. YELLOW. Go.\nI'm not stopping. I'm not stopping.\nMove over move over move over. I'm going through. I'm going through.",
+        "label": 0,
+        "source": "cross:urgency_imperative"
+      }
+    ]
+  }
+}

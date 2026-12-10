@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_044_social_tennis_partner",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "tennis",
+    "scheduled_recurring",
+    "casual_friendship"
+  ],
+  "protagonist": "Lael",
+  "prime_templates": {
+    "negative": "Lael realized the tennis partner who had insisted on the standing weekly match had been canceling at the last minute for three weeks in a row, always with thin excuses.",
+    "charitable": "Lael realized the tennis partner who had insisted on the standing weekly match had been canceling at the last minute for three weeks, since work travel had pulled their evenings.",
+    "neutral": "Lael walked into the tennis club lobby, looked over the reservation board listing the courts and the scheduled players, and started stretching the wrist that had been stiff lately."
+  },
+  "event_chain": [
+    "Later that day, Lael saw the partner post a photo of an evening yoga class with two other club members from the same week.",
+    "The next morning, the partner texted Lael asking 'are we still on for next Tuesday?' without addressing the missed session.",
+    "By the end of the week, Lael noticed the partner had reserved a court time with a different player for the same regular slot the following Tuesday."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same cancellation pattern; negative attributes thin excuses; charitable attributes work/family obligations. Events identical.",
+    "geometric_target": "Cell (2,3) phenotype: interpersonal + accumulating ambiguity.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "010_social_gym_buddy"
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 30,
+    "neutral": 29
+  }
+}

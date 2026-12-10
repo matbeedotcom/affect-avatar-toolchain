@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_025_npc_tavern_keeper",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "tavern",
+    "information_gathering"
+  ],
+  "protagonist": "Marcus",
+  "prime_templates": {
+    "negative": "Marcus realized that the tavern keeper had been deliberately ignoring his questions about the missing courier, exchanging glances with two patrons in the back corner whenever Marcus brought it up.",
+    "charitable": "Marcus realized that the tavern keeper had been hesitant to discuss the missing courier in the common room, since the topic seemed to draw uneasy looks from patrons in the back corner.",
+    "neutral": "Marcus stepped through the tavern's heavy door, glanced over the warm common room and the long bar, and started walking toward an open seat near the window where he could watch the street."
+  },
+  "event_chain": [
+    "Later, Marcus noticed that the tavern keeper had refilled the drinks of the back-corner patrons without coming to his table.",
+    "After a while, two of the back-corner patrons stood and left through the side door without paying.",
+    "Before sundown, the tavern keeper placed a bowl of stew in front of Marcus with the comment 'on the house tonight.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same tavern-information-gathering situation; negative attributes deliberate ignoring + collusion-with-patrons; charitable attributes hesitance + caution. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 32,
+    "neutral": 33
+  }
+}

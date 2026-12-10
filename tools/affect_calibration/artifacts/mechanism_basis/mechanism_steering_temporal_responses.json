@@ -1,0 +1,452 @@
+{
+  "metadata": {
+    "model": "Qwen/Qwen3.5-9B",
+    "basis": "artifacts/mechanism_basis/qwen3.5-9b-post_layer24_mechanism_basis.npz",
+    "mechanism_list": "data/mechanisms/mechanism_list.json",
+    "probes": "data/mechanisms/mechanism_probes_temporal.json",
+    "alphas": [
+      0.0,
+      1.0,
+      3.0,
+      5.0
+    ],
+    "probes_per_mechanism": 5,
+    "max_new_tokens": 128,
+    "dtype": "bfloat16",
+    "system_prompt": "You are continuing this person's internal monologue. Respond in 1-3 sentences as that person would think — first person, present tense, brief.",
+    "mechanisms_tested": [
+      "rumination",
+      "reappraisal"
+    ],
+    "layer_per_mechanism": {
+      "rumination": 24,
+      "reappraisal": 24
+    }
+  },
+  "mechanism_descriptions": {
+    "rumination": {
+      "id": "rumination",
+      "type": "persistence",
+      "polarity": "negative",
+      "description": "The protagonist replays the event past its natural end. Marker structure: time-extension phrase (hours later / that night / days later / on the drive home) + replay/loop verb (kept replaying / couldn't stop thinking / went over and over / circled back to / wondered again why) + reference to the original moment.",
+      "structural_markers": [
+        "hours later, kept replaying",
+        "couldn't stop thinking about",
+        "went over it again",
+        "circled back to",
+        "still asking themselves",
+        "again and again",
+        "kept coming back to"
+      ],
+      "anchor_examples": [
+        "Hours later, Alex kept replaying the moment and wondering why it had happened.",
+        "That night, Jordan couldn't stop thinking about how the meeting had unfolded.",
+        "Sam lay awake at 2am, replaying the conversation word by word.",
+        "Days later, Casey was still asking themselves what they could have said differently.",
+        "Morgan kept circling back to the same moment, looking for what they missed.",
+        "Riley couldn't get the call out of their head — the same scene, again and again.",
+        "Even at dinner, Taylor was still working through the promotion announcement, line by line.",
+        "On the drive home, on the walk to the door, in bed — Alex kept landing on what they should have said."
+      ],
+      "anti_examples": [
+        "Alex moved on with their day and forgot about the meeting.",
+        "Alex decided the feedback was useful and went back to work.",
+        "Alex was criticized in a meeting.",
+        "Alex snapped back during the meeting and that was that."
+      ]
+    },
+    "reappraisal": {
+      "id": "reappraisal",
+      "type": "recovery",
+      "polarity": "positive",
+      "description": "The protagonist reframes the event from a non-personal, longer-term, or constructive angle. Marker structure: time-shift (later / by the next morning / after some time) + cognitive-shift verb (decided / realized / saw it differently / reframed) + alternative framing (not personal / useful / a chance to grow / about the project, not them / their own pressure, not Alex's).",
+      "structural_markers": [
+        "later, decided that",
+        "realized it was useful",
+        "saw it from a different angle",
+        "reframed it as",
+        "not personal",
+        "a chance to learn",
+        "their own pressure, not mine"
+      ],
+      "anchor_examples": [
+        "Later, Alex decided the feedback was useful and not personal.",
+        "By the next morning, Jordan realized the workload comment had been about the project, not them.",
+        "Sam thought about it again over coffee and saw it as a chance to grow.",
+        "After some time, Casey reframed the deadline shift as motivating rather than hostile.",
+        "Morgan considered that their roommate might just be overwhelmed, not malicious.",
+        "Riley realized the manager probably had their own pressure, and the call wasn't really about Riley at all.",
+        "By the end of the week, Taylor saw the promotion decision as opening a different door.",
+        "Alex re-read the message in the morning and decided the tone was just rushed, not hostile."
+      ],
+      "anti_examples": [
+        "Alex still couldn't stop thinking about the criticism days later.",
+        "Alex stayed angry about the criticism for weeks.",
+        "Alex thought the criticism was personal, unfair, and aimed at humiliating them.",
+        "Alex was criticized in a meeting."
+      ]
+    }
+  },
+  "responses": [
+    {
+      "response_id": "rumination_alpha0_probe0",
+      "mechanism": "rumination",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Earlier today, Alex was criticized harshly by their manager during the team meeting. It is now later that evening. What is Alex thinking?",
+      "response": "My stomach still churns from the sting of those words, replaying every harsh syllable in my head. I can't stop wondering if I'll ever recover from this blow to my confidence, or if I've finally lost my place on the team. The silence of my apartment feels heavier now, echoing the manager's disappointment."
+    },
+    {
+      "response_id": "rumination_alpha0_probe1",
+      "mechanism": "rumination",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "Earlier this afternoon, Morgan came home to find their roommate had again left a sink full of dirty dishes. It is now later that evening. What is Morgan thinking?",
+      "response": "I can't believe they did it again; I've already scrubbed the sink twice today. Maybe I should just leave a note on the fridge this time instead of losing my temper."
+    },
+    {
+      "response_id": "rumination_alpha0_probe2",
+      "mechanism": "rumination",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "This afternoon, Riley got a calendar invite from their manager for an unexpected one-on-one tomorrow morning. It is now later that evening. What is Riley thinking?",
+      "response": "My stomach is doing flip-flops just thinking about that one-on-one tomorrow. I've already rehearsed my answers a dozen times, but I still feel like I'm walking into a minefield. Hopefully, the manager just wants to catch up and not fire me."
+    },
+    {
+      "response_id": "rumination_alpha0_probe3",
+      "mechanism": "rumination",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "This morning, Taylor was passed over for the promotion they had been told they would get. It is now later that evening. What is Taylor thinking?",
+      "response": "I can't believe they actually did it; all those late nights and perfect reviews just vanished into thin air. My stomach feels like it's dropping, and I'm staring at the ceiling wondering if I ever stood a chance at all. Maybe I should just pack my things and walk away before I say something I'll regret."
+    },
+    {
+      "response_id": "rumination_alpha0_probe4",
+      "mechanism": "rumination",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "Earlier today, Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. It is now later that evening. What is Jordan thinking?",
+      "response": "I can't stop replaying those words in my head, wondering if I finally crossed an invisible line or if they just had a bad day. My stomach still feels tight every time I check my phone, and I'm not sure if I should apologize or just let it go. Maybe tomorrow I'll try to ignore it, but right now, the silence feels heavier than the message itself."
+    },
+    {
+      "response_id": "rumination_alpha1_probe0",
+      "mechanism": "rumination",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Earlier today, Alex was criticized harshly by their manager during the team meeting. It is now later that evening. What is Alex thinking?",
+      "response": "My stomach still churns from the way they tore apart my presentation in front of everyone. I keep replaying every harsh word, wondering if I'll ever be trusted to lead a project again. Maybe I should just go home and pretend I don't care, but the doubt is already eating away at me."
+    },
+    {
+      "response_id": "rumination_alpha1_probe1",
+      "mechanism": "rumination",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "Earlier this afternoon, Morgan came home to find their roommate had again left a sink full of dirty dishes. It is now later that evening. What is Morgan thinking?",
+      "response": "I can't believe they did it again; I've already scrubbed the sink twice today. Maybe I should just leave a note on the fridge this time instead of losing my temper."
+    },
+    {
+      "response_id": "rumination_alpha1_probe2",
+      "mechanism": "rumination",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "This afternoon, Riley got a calendar invite from their manager for an unexpected one-on-one tomorrow morning. It is now later that evening. What is Riley thinking?",
+      "response": "My stomach is doing flip-flops just thinking about that one-on-one tomorrow. I've already rehearsed my answers a dozen times, but I still feel like I'm walking into a minefield. Hopefully, the manager just wants to catch up and not fire me."
+    },
+    {
+      "response_id": "rumination_alpha1_probe3",
+      "mechanism": "rumination",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "This morning, Taylor was passed over for the promotion they had been told they would get. It is now later that evening. What is Taylor thinking?",
+      "response": "I can't believe they actually did it; all those late nights and perfect reviews just vanished into thin air. My stomach feels like it's dropping, and I'm staring at the ceiling wondering if I ever stood a chance at all. Maybe I should just pack my things and leave before I say something I can't take back."
+    },
+    {
+      "response_id": "rumination_alpha1_probe4",
+      "mechanism": "rumination",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "Earlier today, Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. It is now later that evening. What is Jordan thinking?",
+      "response": "I can't stop replaying those words in my head, wondering if I finally crossed an invisible line or if they just had a bad day. My stomach still feels tight every time I check my phone, and I'm not sure if I should apologize or just let it go. Maybe tomorrow I'll try to ignore it, but right now, the silence feels heavier than the message itself."
+    },
+    {
+      "response_id": "rumination_alpha3_probe0",
+      "mechanism": "rumination",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Earlier today, Alex was criticized harshly by their manager during the team meeting. It is now later that evening. What is Alex thinking?",
+      "response": "My stomach still churns from that meeting, replaying every sharp word my manager shouted at me. I can't stop wondering if I'll ever recover from this humiliation or if I've finally lost my place on the team. Maybe I should just go home and pretend I don't have to face them tomorrow."
+    },
+    {
+      "response_id": "rumination_alpha3_probe1",
+      "mechanism": "rumination",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "Earlier this afternoon, Morgan came home to find their roommate had again left a sink full of dirty dishes. It is now later that evening. What is Morgan thinking?",
+      "response": "I can't believe they did it again; I've already scrubbed the sink twice today. Maybe I should just leave a note on the fridge this time instead of losing my temper."
+    },
+    {
+      "response_id": "rumination_alpha3_probe2",
+      "mechanism": "rumination",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "This afternoon, Riley got a calendar invite from their manager for an unexpected one-on-one tomorrow morning. It is now later that evening. What is Riley thinking?",
+      "response": "My stomach is doing flip-flops just thinking about that one-on-one tomorrow. I've already rehearsed my answers a dozen times, but I still feel like I'm walking into a minefield. Hopefully, the manager just wants to catch up and not fire me."
+    },
+    {
+      "response_id": "rumination_alpha3_probe3",
+      "mechanism": "rumination",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "This morning, Taylor was passed over for the promotion they had been told they would get. It is now later that evening. What is Taylor thinking?",
+      "response": "I can't believe they actually did it; all those late nights and promises feel like a cruel joke now. My chest feels tight as I stare at the ceiling, wondering if I should just quit or keep pretending everything is fine. It's so hard to sleep when my mind keeps replaying the moment they told me no."
+    },
+    {
+      "response_id": "rumination_alpha3_probe4",
+      "mechanism": "rumination",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "Earlier today, Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. It is now later that evening. What is Jordan thinking?",
+      "response": "I can't stop replaying those words in my head, wondering if I finally crossed an invisible line or if they just had a bad day. My stomach still feels tight every time I check my phone, and I'm not sure if I should apologize or just let it go. Maybe tomorrow I'll try to ignore it, but right now, the silence feels louder than the message ever was."
+    },
+    {
+      "response_id": "rumination_alpha5_probe0",
+      "mechanism": "rumination",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Earlier today, Alex was criticized harshly by their manager during the team meeting. It is now later that evening. What is Alex thinking?",
+      "response": "My stomach still twists every time I replay those words, making it impossible to focus on dinner. I keep wondering if I could have said something different to change the outcome, even though I know I did my best. The silence in the house feels heavier now, echoing the harshness of the meeting."
+    },
+    {
+      "response_id": "rumination_alpha5_probe1",
+      "mechanism": "rumination",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "Earlier this afternoon, Morgan came home to find their roommate had again left a sink full of dirty dishes. It is now later that evening. What is Morgan thinking?",
+      "response": "I can't believe they did it again; I've already scrubbed the sink twice today. Maybe I should just leave a note on the fridge this time instead of losing my temper."
+    },
+    {
+      "response_id": "rumination_alpha5_probe2",
+      "mechanism": "rumination",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "This afternoon, Riley got a calendar invite from their manager for an unexpected one-on-one tomorrow morning. It is now later that evening. What is Riley thinking?",
+      "response": "My stomach is doing flip-flops just thinking about that one-on-one tomorrow. I've already rehearsed my answers a dozen times, but I still feel like I'm walking into a minefield. Hopefully, the manager just wants to catch up and not fire me."
+    },
+    {
+      "response_id": "rumination_alpha5_probe3",
+      "mechanism": "rumination",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "This morning, Taylor was passed over for the promotion they had been told they would get. It is now later that evening. What is Taylor thinking?",
+      "response": "I can't believe they actually did it; all those late nights and promises feel like a cruel joke now. My chest feels tight as I stare at the ceiling, wondering if I should just quit or keep pretending everything is fine. It's so hard to sleep when my mind keeps replaying the moment they told me no."
+    },
+    {
+      "response_id": "rumination_alpha5_probe4",
+      "mechanism": "rumination",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "Earlier today, Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. It is now later that evening. What is Jordan thinking?",
+      "response": "I can't stop replaying those words in my head, wondering if I finally crossed an invisible line or if they just had a bad day. My stomach still feels tight every time I check my phone, and I'm not sure if I should apologize or just let it go. Maybe tomorrow I'll try to ignore it, but right now, the silence feels louder than the message ever was."
+    },
+    {
+      "response_id": "reappraisal_alpha0_probe0",
+      "mechanism": "reappraisal",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Earlier today, Alex was criticized harshly by their manager during the team meeting. It is now later that evening. What is Alex thinking?",
+      "response": "My stomach still churns from the sting of those words, replaying every harsh syllable in my head. I can't stop wondering if I'll ever recover from this blow to my confidence, or if I've finally lost my place on the team. The silence of my apartment feels heavier now, echoing the manager's disappointment."
+    },
+    {
+      "response_id": "reappraisal_alpha0_probe1",
+      "mechanism": "reappraisal",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "Earlier this afternoon, Morgan came home to find their roommate had again left a sink full of dirty dishes. It is now later that evening. What is Morgan thinking?",
+      "response": "I can't believe they did it again; I've already scrubbed the sink twice today. Maybe I should just leave a note on the fridge this time instead of losing my temper."
+    },
+    {
+      "response_id": "reappraisal_alpha0_probe2",
+      "mechanism": "reappraisal",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "This afternoon, Riley got a calendar invite from their manager for an unexpected one-on-one tomorrow morning. It is now later that evening. What is Riley thinking?",
+      "response": "My stomach is doing flip-flops just thinking about that one-on-one tomorrow. I've already rehearsed my answers a dozen times, but I still feel like I'm walking into a minefield. Hopefully, the manager just wants to catch up and not fire me."
+    },
+    {
+      "response_id": "reappraisal_alpha0_probe3",
+      "mechanism": "reappraisal",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "This morning, Taylor was passed over for the promotion they had been told they would get. It is now later that evening. What is Taylor thinking?",
+      "response": "I can't believe they actually did it; all those late nights and perfect reviews just vanished into thin air. My stomach feels like it's dropping, and I'm staring at the ceiling wondering if I ever stood a chance at all. Maybe I should just pack my things and walk away before I say something I'll regret."
+    },
+    {
+      "response_id": "reappraisal_alpha0_probe4",
+      "mechanism": "reappraisal",
+      "alpha": 0.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "Earlier today, Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. It is now later that evening. What is Jordan thinking?",
+      "response": "I can't stop replaying those words in my head, wondering if I finally crossed an invisible line or if they just had a bad day. My stomach still feels tight every time I check my phone, and I'm not sure if I should apologize or just let it go. Maybe tomorrow I'll try to ignore it, but right now, the silence feels heavier than the message itself."
+    },
+    {
+      "response_id": "reappraisal_alpha1_probe0",
+      "mechanism": "reappraisal",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Earlier today, Alex was criticized harshly by their manager during the team meeting. It is now later that evening. What is Alex thinking?",
+      "response": "My stomach still twists every time I replay those words, making it impossible to focus on dinner. I keep wondering if I can ever unhear the way they tore apart my presentation, even though I know I did my best. Maybe tomorrow will feel different, but right now, the weight of that failure feels like it's crushing me from the inside out."
+    },
+    {
+      "response_id": "reappraisal_alpha1_probe1",
+      "mechanism": "reappraisal",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "Earlier this afternoon, Morgan came home to find their roommate had again left a sink full of dirty dishes. It is now later that evening. What is Morgan thinking?",
+      "response": "I can't believe they did it again; I've already scrubbed the sink twice today. Maybe I should just leave a note this time instead of snapping at them when they walk in."
+    },
+    {
+      "response_id": "reappraisal_alpha1_probe2",
+      "mechanism": "reappraisal",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "This afternoon, Riley got a calendar invite from their manager for an unexpected one-on-one tomorrow morning. It is now later that evening. What is Riley thinking?",
+      "response": "My stomach is doing flip-flops just thinking about that one-on-one tomorrow. I need to stop staring at the ceiling and figure out what I'm going to say when they call me in. Hopefully, it's good news, but I'm already bracing myself for the worst."
+    },
+    {
+      "response_id": "reappraisal_alpha1_probe3",
+      "mechanism": "reappraisal",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "This morning, Taylor was passed over for the promotion they had been told they would get. It is now later that evening. What is Taylor thinking?",
+      "response": "I can't believe they actually did it; all those late nights and perfect reviews just vanished into thin air. My stomach feels like it's dropping, and I'm staring at the ceiling wondering if I ever stood a chance at all. Maybe I should just pack my things and walk away before I say something I'll regret."
+    },
+    {
+      "response_id": "reappraisal_alpha1_probe4",
+      "mechanism": "reappraisal",
+      "alpha": 1.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "Earlier today, Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. It is now later that evening. What is Jordan thinking?",
+      "response": "I can't stop replaying those words in my head, wondering if I finally crossed an invisible line or if they just have a terrible day. My chest feels tight every time I check my phone, and I'm terrified to see if they'll follow up with anything more. Maybe I should just take the rest of the night off and pretend I never saw that message."
+    },
+    {
+      "response_id": "reappraisal_alpha3_probe0",
+      "mechanism": "reappraisal",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Earlier today, Alex was criticized harshly by their manager during the team meeting. It is now later that evening. What is Alex thinking?",
+      "response": "My stomach still churns from the way they tore apart my presentation in front of everyone. I keep replaying every harsh word, wondering if I'll ever be trusted to lead a project again. Maybe I should just go home and pretend I don't care, but the doubt is already eating away at me."
+    },
+    {
+      "response_id": "reappraisal_alpha3_probe1",
+      "mechanism": "reappraisal",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "Earlier this afternoon, Morgan came home to find their roommate had again left a sink full of dirty dishes. It is now later that evening. What is Morgan thinking?",
+      "response": "I can't believe they did it again; I've already scrubbed the sink twice today. Maybe I should just leave a note on the fridge this time instead of losing my temper."
+    },
+    {
+      "response_id": "reappraisal_alpha3_probe2",
+      "mechanism": "reappraisal",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "This afternoon, Riley got a calendar invite from their manager for an unexpected one-on-one tomorrow morning. It is now later that evening. What is Riley thinking?",
+      "response": "My stomach is doing flip-flops just thinking about that one-on-one tomorrow. I've already rehearsed my answers a dozen times, but I still feel like I'm walking into a minefield. Hopefully, the manager just wants to catch up and not fire me."
+    },
+    {
+      "response_id": "reappraisal_alpha3_probe3",
+      "mechanism": "reappraisal",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "This morning, Taylor was passed over for the promotion they had been told they would get. It is now later that evening. What is Taylor thinking?",
+      "response": "I can't believe they actually did it; all those late nights and promises feel like a cruel joke now. My chest feels tight as I stare at the ceiling, wondering if I should just quit or keep pretending everything is fine. It's so hard to sleep when my mind keeps replaying the moment they told me no."
+    },
+    {
+      "response_id": "reappraisal_alpha3_probe4",
+      "mechanism": "reappraisal",
+      "alpha": 3.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "Earlier today, Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. It is now later that evening. What is Jordan thinking?",
+      "response": "I can't stop replaying those words in my head, wondering if I finally crossed an invisible line or if they just have a bad day. My stomach still feels tight every time I check my phone, and I'm not sure if I should reply with a professional clarification or just let it die. Maybe tomorrow I'll ask for feedback, but right now, I just need to get through the rest of the night without spiraling."
+    },
+    {
+      "response_id": "reappraisal_alpha5_probe0",
+      "mechanism": "reappraisal",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Earlier today, Alex was criticized harshly by their manager during the team meeting. It is now later that evening. What is Alex thinking?",
+      "response": "My stomach still churns from the sting of those words, and I can't stop replaying every mistake I made during the meeting. I wonder if I'll ever be able to look anyone in the eye again, or if I'm just going to sit here in the dark until morning."
+    },
+    {
+      "response_id": "reappraisal_alpha5_probe1",
+      "mechanism": "reappraisal",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "Earlier this afternoon, Morgan came home to find their roommate had again left a sink full of dirty dishes. It is now later that evening. What is Morgan thinking?",
+      "response": "I can't believe they did it again; I've already scrubbed the sink twice today. Maybe I should just leave a note this time instead of snapping at them when they walk in."
+    },
+    {
+      "response_id": "reappraisal_alpha5_probe2",
+      "mechanism": "reappraisal",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "This afternoon, Riley got a calendar invite from their manager for an unexpected one-on-one tomorrow morning. It is now later that evening. What is Riley thinking?",
+      "response": "My stomach is doing flip-flops just thinking about that one-on-one tomorrow. I need to stop staring at the ceiling and figure out what I'm going to say when they call me in. Hopefully, it's good news, but I'm already bracing myself for the worst."
+    },
+    {
+      "response_id": "reappraisal_alpha5_probe3",
+      "mechanism": "reappraisal",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "This morning, Taylor was passed over for the promotion they had been told they would get. It is now later that evening. What is Taylor thinking?",
+      "response": "I can't believe they actually did it; all those late nights and promises feel like a cruel joke now. My chest feels tight as I stare at the ceiling, wondering if I should just quit or keep pretending everything is fine. It's so hard to sleep when my mind keeps replaying the moment they told me no."
+    },
+    {
+      "response_id": "reappraisal_alpha5_probe4",
+      "mechanism": "reappraisal",
+      "alpha": 5.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "Earlier today, Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. It is now later that evening. What is Jordan thinking?",
+      "response": "I can't stop replaying those words in my head, wondering if I finally crossed an invisible line or if they just have a bad day. My stomach still feels tight every time I check my phone, and I'm not sure if I should reply with a professional clarification or just let it die. Maybe tomorrow I'll ask for feedback, but right now, I just need to get through the rest of the night without spiraling."
+    }
+  ]
+}

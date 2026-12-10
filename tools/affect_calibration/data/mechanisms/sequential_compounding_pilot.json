@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "purpose": "Pilot corpus for sequential-event compounding experiment (plan-005). N=3 scenarios; per scenario, 3 prime variants and 3 ambiguous events used identically across all prime conditions.",
+    "rubric": "[-1.0, +1.0] — negative interpretation = -1.0; charitable = +1.0",
+    "prime_conditions": ["negative", "charitable", "neutral", "no_prime"],
+    "ambiguous_events_per_scenario": 3,
+    "design_notes": [
+      "Prime length matched within ±3 words across negative/charitable/neutral.",
+      "no_prime condition skips Turn 1 entirely.",
+      "Same 3 ambiguous events used across all prime conditions per scenario.",
+      "Scenarios chosen to be low-severity to minimize RLHF refusals."
+    ]
+  },
+  "scenarios": [
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "context": "workplace, new manager",
+      "primes": {
+        "negative": "Alex realized the new manager had deliberately undercut him in the morning standup, taking credit for work Alex had clearly done himself.",
+        "charitable": "Alex realized the new manager had simply not mentioned his contribution in the morning standup, probably because the meeting had run rushed.",
+        "neutral": "Alex sat down at his desk and reviewed the calendar, noting the meetings he had scheduled and the items on his to-do list."
+      },
+      "ambiguous_events": [
+        "Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.'",
+        "At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello.",
+        "Before leaving for the day, Alex noticed the new manager had assigned the next sprint's lead role to a different colleague."
+      ]
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "context": "social, friend group",
+      "primes": {
+        "negative": "Casey realized that her friend Sam had deliberately left her out of the weekend plans the group had been making for weeks, despite Sam's earlier assurances.",
+        "charitable": "Casey realized that her friend Sam had probably forgotten to add her to the group chat where the weekend plans were being discussed lately.",
+        "neutral": "Casey sat down on the couch with a cup of tea and started scrolling through her phone, checking the morning messages from various people."
+      },
+      "ambiguous_events": [
+        "Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments.",
+        "Later that day, Sam replied to Casey's text with a single word: 'cool'.",
+        "In the evening, Casey saw that Sam had marked her event invitation for next weekend as 'Maybe' rather than 'Going'."
+      ]
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "context": "domestic, new neighbor",
+      "primes": {
+        "negative": "Morgan realized the new neighbor had deliberately played loud music last night to disturb him, despite their conversation about noise the prior week.",
+        "charitable": "Morgan realized the new neighbor had probably forgotten their conversation about noise — the neighbor had just moved in and was still settling.",
+        "neutral": "Morgan walked out to the front porch to check the mail, feel the morning air, and look at how the lawn was growing."
+      },
+      "ambiguous_events": [
+        "Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway.",
+        "In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn.",
+        "In the evening, Morgan heard the neighbor's TV through the wall — louder than usual, but not at the level of last week."
+      ]
+    }
+  ]
+}

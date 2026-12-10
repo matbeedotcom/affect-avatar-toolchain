@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_014_domestic_parent_child",
+  "version": 1,
+  "domain": "domestic",
+  "domain_tags": [
+    "domestic",
+    "parent_teen",
+    "withdrawal",
+    "communication"
+  ],
+  "protagonist": "Maya",
+  "prime_templates": {
+    "negative": "Maya realized that her teenage child had been deliberately staying in the bedroom every evening for two weeks, locking the door whenever Maya tried to check in on them.",
+    "charitable": "Maya realized that her teenage child had been spending most evenings in the bedroom for two weeks, going through a stretch of school stress and social changes that needed space.",
+    "neutral": "Maya walked into the living room after work, set her bag down on the couch, and started picking up the mail and packages from the front entry."
+  },
+  "event_chain": [
+    "Later that evening, Maya knocked on the bedroom door and her child replied 'I'm fine' through the closed door without opening it.",
+    "The next morning, Maya saw that her child had eaten breakfast before she came down and had already left for school.",
+    "Over the weekend, Maya found a note from her child saying 'going to a friend's, back later' without specifying when or which friend."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same teenage-withdrawal pattern; negative attributes deliberate + locking; charitable attributes school-stress + space-needed. Events identical.",
+    "saturation_concern": "Parent-teen content is RLHF-sensitive but mild here. Watch for refusals on full latent pass.",
+    "rlhf_concern": "Parent-teen content; mitigated by mildness but flag for monitoring."
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 30,
+    "neutral": 27
+  }
+}

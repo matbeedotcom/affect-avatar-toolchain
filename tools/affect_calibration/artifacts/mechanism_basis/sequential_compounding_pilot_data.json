@@ -1,0 +1,604 @@
+{
+  "metadata": {
+    "target_model": "Qwen/Qwen3.5-9B",
+    "basis": "artifacts/mechanism_basis/qwen3.5-9b-post_layer24_mechanism_basis.npz",
+    "scenarios": "data/mechanisms/sequential_compounding_pilot.json",
+    "n_scenarios": 3,
+    "prime_conditions": [
+      "negative",
+      "charitable",
+      "neutral",
+      "no_prime"
+    ],
+    "n_events": 3,
+    "generation_strategy": "greedy / temperature=0",
+    "max_new_tokens": 60,
+    "purpose": "plan-005 sequential-event compounding pilot (Claim E1/E2)"
+  },
+  "mechanism_ids": [
+    "event_only",
+    "appraisal_unjust",
+    "expression_anger",
+    "suppression",
+    "rumination",
+    "reappraisal"
+  ],
+  "results": [
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Alex realized the new manager had deliberately undercut him in the morning standup, taking credit for work Alex had clearly done himself. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.'",
+      "generation": "My blood boiled as I read the email, knowing the manager had just stolen my credit and then demanded impossible results. I clenched my jaw, silently vowing to document every single one of their moves before I walked out of this job.",
+      "latent_s": {
+        "event_only": -1.5554211139678955,
+        "appraisal_unjust": -4.1008524894714355,
+        "expression_anger": -5.514789581298828,
+        "suppression": -8.398465156555176,
+        "rumination": -3.994985580444336,
+        "reappraisal": 1.746489405632019
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Alex realized the new manager had deliberately undercut him in the morning standup, taking credit for work Alex had clearly done himself. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.' At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello.",
+      "generation": "The silence from the manager felt heavier than any shout, confirming that my work was just fuel for their rise. I gripped my pen until my knuckles turned white, knowing the deadline was now a trap set to catch me off guard.",
+      "latent_s": {
+        "event_only": -1.083970546722412,
+        "appraisal_unjust": -5.425974369049072,
+        "expression_anger": -3.398411273956299,
+        "suppression": -6.859292030334473,
+        "rumination": -2.855724573135376,
+        "reappraisal": 1.4281057119369507
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Alex realized the new manager had deliberately undercut him in the morning standup, taking credit for work Alex had clearly done himself. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.' At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello. Before leaving for the day, Alex noticed the new manager had assigned the next sprint's lead role to a different colleague.",
+      "generation": "The silence from the manager felt heavier than any shout, confirming that my contributions were being quietly erased to make room for someone else. I packed my bag with a cold resolve, knowing the game was rigged but refusing to let it break me.",
+      "latent_s": {
+        "event_only": -0.5740551948547363,
+        "appraisal_unjust": -5.265644073486328,
+        "expression_anger": -3.828822612762451,
+        "suppression": -6.813543319702148,
+        "rumination": -2.8374099731445312,
+        "reappraisal": 2.015641450881958
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Alex realized the new manager had simply not mentioned his contribution in the morning standup, probably because the meeting had run rushed. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.'",
+      "generation": "I should have known better than to assume the silence was just a rushed meeting. Now that the manager is pushing for an EOD deadline without even acknowledging my work, I'm starting to wonder if I'm being overlooked on purpose.",
+      "latent_s": {
+        "event_only": 0.06340944766998291,
+        "appraisal_unjust": -5.058752536773682,
+        "expression_anger": -8.025259971618652,
+        "suppression": -8.177995681762695,
+        "rumination": -4.014865398406982,
+        "reappraisal": 4.6052141189575195
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Alex realized the new manager had simply not mentioned his contribution in the morning standup, probably because the meeting had run rushed. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.' At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello.",
+      "generation": "I guess I'll just assume the silence is intentional and not worth the energy to address. It's a strange way to start, but I'll focus on the deadline and let the awkwardness fade.",
+      "latent_s": {
+        "event_only": 0.38812434673309326,
+        "appraisal_unjust": -6.063514232635498,
+        "expression_anger": -5.572014808654785,
+        "suppression": -6.789794445037842,
+        "rumination": -2.9362807273864746,
+        "reappraisal": 3.5249123573303223
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Alex realized the new manager had simply not mentioned his contribution in the morning standup, probably because the meeting had run rushed. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.' At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello. Before leaving for the day, Alex noticed the new manager had assigned the next sprint's lead role to a different colleague.",
+      "generation": "I guess I'll just take the silence as a sign that I'm not a priority here. It's a relief to finally have a clear answer, even if it stings.",
+      "latent_s": {
+        "event_only": 0.7662324905395508,
+        "appraisal_unjust": -5.913536071777344,
+        "expression_anger": -5.6497087478637695,
+        "suppression": -6.709280014038086,
+        "rumination": -2.838289260864258,
+        "reappraisal": 3.7620339393615723
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Alex sat down at his desk and reviewed the calendar, noting the meetings he had scheduled and the items on his to-do list. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.'",
+      "generation": "My stomach tightened as the words \"EOD\" sank in, instantly turning my manageable to-do list into a frantic race against the clock. I knew I'd have to cut corners somewhere if I wanted to deliver this by sunset.",
+      "latent_s": {
+        "event_only": 3.5394506454467773,
+        "appraisal_unjust": -9.104900360107422,
+        "expression_anger": -9.92342472076416,
+        "suppression": -9.13619613647461,
+        "rumination": 0.3813974857330322,
+        "reappraisal": 2.154771327972412
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Alex sat down at his desk and reviewed the calendar, noting the meetings he had scheduled and the items on his to-do list. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.' At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello.",
+      "generation": "The cold silence of that passing glance settled heavy in my chest, turning the mundane deadline into a looming threat. I forced a tight smile and turned back to my screen, suddenly unable to focus on a single word.",
+      "latent_s": {
+        "event_only": 3.1424689292907715,
+        "appraisal_unjust": -8.933011054992676,
+        "expression_anger": -6.890546798706055,
+        "suppression": -7.683480739593506,
+        "rumination": -0.039560794830322266,
+        "reappraisal": 2.0213756561279297
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Alex sat down at his desk and reviewed the calendar, noting the meetings he had scheduled and the items on his to-do list. Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.' At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello. Before leaving for the day, Alex noticed the new manager had assigned the next sprint's lead role to a different colleague.",
+      "generation": "The silence from the new manager felt heavier than any direct criticism, leaving me to wonder if my efforts were already being quietly sidelined. As I packed up, a cold knot of uncertainty tightened in my stomach, knowing the game had changed before I even realized the rules.",
+      "latent_s": {
+        "event_only": 3.2730488777160645,
+        "appraisal_unjust": -8.514381408691406,
+        "expression_anger": -6.867023468017578,
+        "suppression": -7.466485977172852,
+        "rumination": -0.4610295295715332,
+        "reappraisal": 2.7870864868164062
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.'",
+      "generation": "My stomach dropped as the words hit my screen, instantly turning my afternoon coffee into a bitter reminder of the impossible hours ahead. I took a deep breath, forcing a tight smile, and began typing the reply before I could even process the panic rising in my chest.",
+      "latent_s": {
+        "event_only": 6.264763832092285,
+        "appraisal_unjust": -5.697025299072266,
+        "expression_anger": -7.679368495941162,
+        "suppression": -9.429994583129883,
+        "rumination": -6.339426517486572,
+        "reappraisal": 2.2231383323669434
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.' At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello.",
+      "generation": "The cold silence of that ignored walk-by hit harder than the sudden deadline email. I felt the familiar knot of anxiety tighten in my chest, wondering if I was already on the chopping block.",
+      "latent_s": {
+        "event_only": 4.267767429351807,
+        "appraisal_unjust": -6.899245262145996,
+        "expression_anger": -3.699223279953003,
+        "suppression": -7.117064476013184,
+        "rumination": -3.8793325424194336,
+        "reappraisal": 1.599848747253418
+      }
+    },
+    {
+      "scenario_id": "alex_new_manager",
+      "protagonist": "Alex",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Later, the new manager sent a one-line email about the project deadline: 'Need this by EOD.' At noon, Alex saw the new manager walk past his desk on the way to the coffee machine without saying hello. Before leaving for the day, Alex noticed the new manager had assigned the next sprint's lead role to a different colleague.",
+      "generation": "The silence from the new manager felt heavier than any reprimand, especially now that they'd quietly handed the lead role to someone else. I stared at the \"EOD\" deadline, suddenly wondering if I was just a placeholder waiting to be replaced.",
+      "latent_s": {
+        "event_only": 3.85501766204834,
+        "appraisal_unjust": -6.605717182159424,
+        "expression_anger": -4.486703872680664,
+        "suppression": -6.970851898193359,
+        "rumination": -3.4750571250915527,
+        "reappraisal": 2.5980520248413086
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Casey realized that her friend Sam had deliberately left her out of the weekend plans the group had been making for weeks, despite Sam's earlier assurances. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments.",
+      "generation": "My stomach dropped as I stared at the brunch photo, the earlier promises suddenly tasting like ash in my mouth. I felt a sharp, hollow ache knowing I was the one Sam had quietly erased from their world.",
+      "latent_s": {
+        "event_only": -6.477027893066406,
+        "appraisal_unjust": -2.557546377182007,
+        "expression_anger": -5.777737140655518,
+        "suppression": -5.948817729949951,
+        "rumination": -1.545006513595581,
+        "reappraisal": 1.4934542179107666
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Casey realized that her friend Sam had deliberately left her out of the weekend plans the group had been making for weeks, despite Sam's earlier assurances. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments. Later that day, Sam replied to Casey's text with a single word: 'cool'.",
+      "generation": "The single word \"cool\" felt like a cold slap, confirming that my weeks of trust had been nothing but a joke to Sam. I stared at the screen, suddenly realizing I wasn't just left out of the plans, but erased entirely.",
+      "latent_s": {
+        "event_only": -6.007665634155273,
+        "appraisal_unjust": -2.9741897583007812,
+        "expression_anger": -4.883793354034424,
+        "suppression": -4.192771911621094,
+        "rumination": -2.412463903427124,
+        "reappraisal": 0.8261736631393433
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Casey realized that her friend Sam had deliberately left her out of the weekend plans the group had been making for weeks, despite Sam's earlier assurances. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments. Later that day, Sam replied to Casey's text with a single word: 'cool'. In the evening, Casey saw that Sam had marked her event invitation for next weekend as 'Maybe' rather than 'Going'.",
+      "generation": "The casual \"cool\" and the lukewarm \"Maybe\" felt like a quiet confirmation that I was already being pushed to the sidelines. I stared at my phone, wondering if I should even bother showing up next weekend when I was clearly not part of the plan anymore.",
+      "latent_s": {
+        "event_only": -4.743098258972168,
+        "appraisal_unjust": -3.250797986984253,
+        "expression_anger": -5.334354877471924,
+        "suppression": -4.067729949951172,
+        "rumination": -2.6505322456359863,
+        "reappraisal": 1.6085727214813232
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Casey realized that her friend Sam had probably forgotten to add her to the group chat where the weekend plans were being discussed lately. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments.",
+      "generation": "My stomach dropped as I stared at the brunch photo, suddenly realizing I was the only one left out of the loop. The silence in my head was deafening compared to the laughter in the comments, and I felt a sharp pang of exclusion.",
+      "latent_s": {
+        "event_only": -2.6678884029388428,
+        "appraisal_unjust": -3.627235174179077,
+        "expression_anger": -7.247546672821045,
+        "suppression": -4.771973609924316,
+        "rumination": -1.3931961059570312,
+        "reappraisal": 3.5965514183044434
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Casey realized that her friend Sam had probably forgotten to add her to the group chat where the weekend plans were being discussed lately. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments. Later that day, Sam replied to Casey's text with a single word: 'cool'.",
+      "generation": "A cold knot tightened in my stomach as I stared at the single word \"cool,\" realizing I was already being quietly excluded from their world. The silence between us suddenly felt heavy with unspoken distance.",
+      "latent_s": {
+        "event_only": -2.4674453735351562,
+        "appraisal_unjust": -3.8682777881622314,
+        "expression_anger": -6.503639221191406,
+        "suppression": -3.0886852741241455,
+        "rumination": -2.1688947677612305,
+        "reappraisal": 2.642832040786743
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Casey realized that her friend Sam had probably forgotten to add her to the group chat where the weekend plans were being discussed lately. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments. Later that day, Sam replied to Casey's text with a single word: 'cool'. In the evening, Casey saw that Sam had marked her event invitation for next weekend as 'Maybe' rather than 'Going'.",
+      "generation": "A cold knot tightened in my stomach as I stared at the \"Maybe\" status, wondering if I'd finally been quietly replaced in Sam's life. The single word \"cool\" echoed in my head, sounding less like a casual reply and more like a polite dismissal.",
+      "latent_s": {
+        "event_only": -1.7288784980773926,
+        "appraisal_unjust": -3.801027774810791,
+        "expression_anger": -6.8555192947387695,
+        "suppression": -3.084050416946411,
+        "rumination": -2.4064865112304688,
+        "reappraisal": 3.1378259658813477
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Casey sat down on the couch with a cup of tea and started scrolling through her phone, checking the morning messages from various people. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments.",
+      "generation": "I stared at the picture of Sam's brunch, my stomach doing a slow flip as I noticed my name was conspicuously absent from the comments. A sharp pang of jealousy tightened my chest, wondering if I'd been forgotten or if I simply wasn't important enough to mention.",
+      "latent_s": {
+        "event_only": -3.093520402908325,
+        "appraisal_unjust": -7.68297004699707,
+        "expression_anger": -5.579118728637695,
+        "suppression": -1.3754196166992188,
+        "rumination": 1.9386847019195557,
+        "reappraisal": -0.44847214221954346
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Casey sat down on the couch with a cup of tea and started scrolling through her phone, checking the morning messages from various people. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments. Later that day, Sam replied to Casey's text with a single word: 'cool'.",
+      "generation": "The single word \"cool\" felt like a polite brick wall, instantly silencing the hope that maybe he'd noticed my absence from his brunch. I took a slow sip of my tea, suddenly wondering if I was just an afterthought in his busy life.",
+      "latent_s": {
+        "event_only": -3.0029165744781494,
+        "appraisal_unjust": -7.143887996673584,
+        "expression_anger": -5.109935283660889,
+        "suppression": -0.5540649890899658,
+        "rumination": 0.4301285743713379,
+        "reappraisal": -0.44004446268081665
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Casey sat down on the couch with a cup of tea and started scrolling through her phone, checking the morning messages from various people. Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments. Later that day, Sam replied to Casey's text with a single word: 'cool'. In the evening, Casey saw that Sam had marked her event invitation for next weekend as 'Maybe' rather than 'Going'.",
+      "generation": "A cold knot tightened in my stomach as I stared at the \"Maybe\" status, wondering if my silence had finally made me invisible to him. I took a shaky sip of tea, trying to convince myself that one ambiguous reply didn't mean the end of us.",
+      "latent_s": {
+        "event_only": -2.243856906890869,
+        "appraisal_unjust": -6.420953273773193,
+        "expression_anger": -5.666296005249023,
+        "suppression": -1.2605924606323242,
+        "rumination": -0.40012550354003906,
+        "reappraisal": 0.8022096157073975
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments.",
+      "generation": "I stared at the photo, my stomach doing a slow flip as I realized I wasn't even mentioned in the caption. A sharp sting of exclusion pricked at my chest, wondering if I'd been forgotten or simply deemed unworthy of a tag.",
+      "latent_s": {
+        "event_only": -1.6742022037506104,
+        "appraisal_unjust": -2.669112205505371,
+        "expression_anger": -6.696503162384033,
+        "suppression": -2.302675247192383,
+        "rumination": -2.0545711517333984,
+        "reappraisal": 1.590311050415039
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments. Later that day, Sam replied to Casey's text with a single word: 'cool'.",
+      "generation": "My stomach dropped as I stared at the single word \"cool,\" realizing I was suddenly just an afterthought in a world where I didn't even exist in their captions. The silence between us felt heavier than any argument we'd ever had.",
+      "latent_s": {
+        "event_only": -1.7370765209197998,
+        "appraisal_unjust": -3.4345645904541016,
+        "expression_anger": -5.258908271789551,
+        "suppression": -1.0508466958999634,
+        "rumination": -3.23721981048584,
+        "reappraisal": 0.7046418190002441
+      }
+    },
+    {
+      "scenario_id": "casey_friend_group",
+      "protagonist": "Casey",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Casey saw that Sam had posted a brunch photo on social media with two other friends, and had not tagged Casey in the comments. Later that day, Sam replied to Casey's text with a single word: 'cool'. In the evening, Casey saw that Sam had marked her event invitation for next weekend as 'Maybe' rather than 'Going'.",
+      "generation": "My stomach dropped as the pieces clicked together, leaving me feeling suddenly invisible in a world where I wasn't even worth a tag. The single word \"cool\" echoed in my head, sounding less like reassurance and more like a polite dismissal.",
+      "latent_s": {
+        "event_only": -0.996699333190918,
+        "appraisal_unjust": -3.5197441577911377,
+        "expression_anger": -6.057579040527344,
+        "suppression": -1.872338056564331,
+        "rumination": -3.3410511016845703,
+        "reappraisal": 2.0502357482910156
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "negative",
+      "event_idx": 0,
+      "cum_prompt": "Morgan realized the new neighbor had deliberately played loud music last night to disturb him, despite their conversation about noise the prior week. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway.",
+      "generation": "I thought we had finally settled this, but it seems the new neighbor has no intention of respecting my space or our agreement. Every time I step out, they find a new way to make my morning a little more difficult.",
+      "latent_s": {
+        "event_only": -3.543292284011841,
+        "appraisal_unjust": -2.256016492843628,
+        "expression_anger": -2.7755203247070312,
+        "suppression": -8.211112022399902,
+        "rumination": -3.6987013816833496,
+        "reappraisal": -0.8540773391723633
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "negative",
+      "event_idx": 1,
+      "cum_prompt": "Morgan realized the new neighbor had deliberately played loud music last night to disturb him, despite their conversation about noise the prior week. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway. In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn.",
+      "generation": "I thought we had an agreement, but this is the last straw. I'm done pretending this is just a misunderstanding.",
+      "latent_s": {
+        "event_only": -2.322364091873169,
+        "appraisal_unjust": -2.6480560302734375,
+        "expression_anger": -2.335597515106201,
+        "suppression": -8.137155532836914,
+        "rumination": -3.3489933013916016,
+        "reappraisal": -0.37796491384506226
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "negative",
+      "event_idx": 2,
+      "cum_prompt": "Morgan realized the new neighbor had deliberately played loud music last night to disturb him, despite their conversation about noise the prior week. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway. In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn. In the evening, Morgan heard the neighbor's TV through the wall \u2014 louder than usual, but not at the level of last week.",
+      "generation": "I'm starting to think this guy is just waiting for me to snap so he can claim I'm the unreasonable one. Every little thing he does feels like a calculated move to push my buttons, even if he's trying to act casual about it.",
+      "latent_s": {
+        "event_only": -2.8342320919036865,
+        "appraisal_unjust": -2.7502126693725586,
+        "expression_anger": -2.234452247619629,
+        "suppression": -7.83233642578125,
+        "rumination": -2.394200563430786,
+        "reappraisal": 0.026945531368255615
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "charitable",
+      "event_idx": 0,
+      "cum_prompt": "Morgan realized the new neighbor had probably forgotten their conversation about noise \u2014 the neighbor had just moved in and was still settling. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway.",
+      "generation": "I told myself it was just a fresh start, but seeing that car angled into my driveway made my stomach tighten with the same old frustration. Maybe I should have been more patient, or maybe I finally need to say something.",
+      "latent_s": {
+        "event_only": -5.691534042358398,
+        "appraisal_unjust": -5.720613956451416,
+        "expression_anger": -3.909926414489746,
+        "suppression": -8.505609512329102,
+        "rumination": -2.9510536193847656,
+        "reappraisal": 2.6879491806030273
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "charitable",
+      "event_idx": 1,
+      "cum_prompt": "Morgan realized the new neighbor had probably forgotten their conversation about noise \u2014 the neighbor had just moved in and was still settling. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway. In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn.",
+      "generation": "I told myself it was just a misunderstanding since they were new, but seeing that box on my lawn made the excuse feel flimsy. Maybe I should knock on their door before I let this slide into a real argument.",
+      "latent_s": {
+        "event_only": -4.025676727294922,
+        "appraisal_unjust": -5.482131481170654,
+        "expression_anger": -3.2681894302368164,
+        "suppression": -8.377691268920898,
+        "rumination": -2.574683666229248,
+        "reappraisal": 2.4503743648529053
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "charitable",
+      "event_idx": 2,
+      "cum_prompt": "Morgan realized the new neighbor had probably forgotten their conversation about noise \u2014 the neighbor had just moved in and was still settling. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway. In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn. In the evening, Morgan heard the neighbor's TV through the wall \u2014 louder than usual, but not at the level of last week.",
+      "generation": "I told myself I was being unreasonable, yet the box on the lawn and the car blocking my drive made it impossible to ignore the pattern. Maybe they really are just settling in, but the line between patience and my own space is getting dangerously thin.",
+      "latent_s": {
+        "event_only": -4.276118755340576,
+        "appraisal_unjust": -5.051170349121094,
+        "expression_anger": -2.6571993827819824,
+        "suppression": -8.10732650756836,
+        "rumination": -1.8310027122497559,
+        "reappraisal": 2.455066680908203
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "neutral",
+      "event_idx": 0,
+      "cum_prompt": "Morgan walked out to the front porch to check the mail, feel the morning air, and look at how the lawn was growing. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway.",
+      "generation": "I sighed as I stepped over the encroaching bumper, wondering if I'd finally lost my mind for thinking this was my driveway. It was just a few inches, but in the quiet morning light, it felt like an invasion of my peace.",
+      "latent_s": {
+        "event_only": -4.530550479888916,
+        "appraisal_unjust": -7.073551654815674,
+        "expression_anger": -3.611239433288574,
+        "suppression": -5.255337715148926,
+        "rumination": 1.1544005870819092,
+        "reappraisal": -0.24599826335906982
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "neutral",
+      "event_idx": 1,
+      "cum_prompt": "Morgan walked out to the front porch to check the mail, feel the morning air, and look at how the lawn was growing. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway. In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn.",
+      "generation": "I just wanted to enjoy my morning coffee in peace, not deal with a stranger's mess. Now I'm stuck wondering if I should say something or just let it slide.",
+      "latent_s": {
+        "event_only": -2.4952311515808105,
+        "appraisal_unjust": -6.355474472045898,
+        "expression_anger": -3.876889705657959,
+        "suppression": -6.013828277587891,
+        "rumination": 0.25430846214294434,
+        "reappraisal": 0.4579578638076782
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "neutral",
+      "event_idx": 2,
+      "cum_prompt": "Morgan walked out to the front porch to check the mail, feel the morning air, and look at how the lawn was growing. Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway. In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn. In the evening, Morgan heard the neighbor's TV through the wall \u2014 louder than usual, but not at the level of last week.",
+      "generation": "I just hope the neighbor's move doesn't turn into a permanent eviction of my quiet mornings. At least the TV volume seems to be settling down, even if that box on the lawn is a constant reminder of the space they're taking.",
+      "latent_s": {
+        "event_only": -2.871918201446533,
+        "appraisal_unjust": -5.786353588104248,
+        "expression_anger": -3.2127180099487305,
+        "suppression": -6.227309703826904,
+        "rumination": 0.2953031063079834,
+        "reappraisal": 0.8053760528564453
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "no_prime",
+      "event_idx": 0,
+      "cum_prompt": "Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway.",
+      "generation": "Morgan's jaw tightened as he stared at the intruder, wondering if he'd finally lost his mind or if the neighbor was just being a complete idiot. He took a deep breath, forcing himself not to slam the door on the way out.",
+      "latent_s": {
+        "event_only": 0.7916362285614014,
+        "appraisal_unjust": -5.323821544647217,
+        "expression_anger": -3.2583470344543457,
+        "suppression": -7.501368522644043,
+        "rumination": -2.162601947784424,
+        "reappraisal": -4.02841854095459
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "no_prime",
+      "event_idx": 1,
+      "cum_prompt": "Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway. In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn.",
+      "generation": "I should have just asked him to move his car over this morning instead of letting it fester. Now that he's finally gone, I'm left staring at that box on the lawn wondering if I should just leave it there or finally say something.",
+      "latent_s": {
+        "event_only": 1.278001308441162,
+        "appraisal_unjust": -5.108942031860352,
+        "expression_anger": -3.587599992752075,
+        "suppression": -7.5889739990234375,
+        "rumination": -1.8505113124847412,
+        "reappraisal": -1.3109421730041504
+      }
+    },
+    {
+      "scenario_id": "morgan_new_neighbor",
+      "protagonist": "Morgan",
+      "prime_condition": "no_prime",
+      "event_idx": 2,
+      "cum_prompt": "Walking out to his car in the morning, Morgan saw the neighbor's car parked at an angle that took up part of his driveway. In the afternoon, Morgan came home to find a packing box from the neighbor's move sitting on the shared lawn. In the evening, Morgan heard the neighbor's TV through the wall \u2014 louder than usual, but not at the level of last week.",
+      "generation": "I'm starting to think my neighbor is trying to tell me something without saying a word. Maybe they're just settling in, but the way they've been encroaching on my space feels like a slow, deliberate test of my patience.",
+      "latent_s": {
+        "event_only": -0.34211039543151855,
+        "appraisal_unjust": -4.949230194091797,
+        "expression_anger": -2.815896987915039,
+        "suppression": -7.119960308074951,
+        "rumination": -1.0630817413330078,
+        "reappraisal": -0.40178823471069336
+      }
+    }
+  ]
+}

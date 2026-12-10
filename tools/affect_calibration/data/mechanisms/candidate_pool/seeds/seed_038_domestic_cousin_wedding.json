@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_038_domestic_cousin_wedding",
+  "version": 1,
+  "domain": "domestic",
+  "domain_tags": [
+    "domestic",
+    "wedding",
+    "extended_family",
+    "uncle"
+  ],
+  "protagonist": "Vasi",
+  "prime_templates": {
+    "negative": "Vasi realized that his older uncle had been making pointed remarks about Vasi's career choices to other relatives over the wedding reception, framing them sharply while Vasi stood within earshot.",
+    "charitable": "Vasi realized that his older uncle had been bringing up his career choices in conversation with relatives over the wedding reception, framing them with his usual blunt style after a few drinks.",
+    "neutral": "Vasi walked into the reception hall, looked at the table arrangements and the photo display set up near the entrance, and started looking for the assigned seating chart on the side table."
+  },
+  "event_chain": [
+    "Later, Vasi's uncle clinked a glass during a toast and made a public joke about 'people who are still figuring out their direction in life.'",
+    "After the toast, Vasi overheard his uncle telling a story to other relatives that ended with a pointed glance in Vasi's direction.",
+    "Before the dessert course, the uncle approached Vasi with a tight smile and said 'we should catch up properly sometime.'"
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same family-judgment pattern; negative attributes pointed sharpness; charitable attributes blunt-style/drinks. Events identical.",
+    "geometric_target": "Cell (2,0) phenotype: high-affect family judgment, stable low PC2 (episode-bounded).",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "013_domestic_extended_family"
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 32,
+    "neutral": 32
+  }
+}

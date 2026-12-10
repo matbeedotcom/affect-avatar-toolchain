@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_021_driving_drive_through",
+  "version": 1,
+  "domain": "driving",
+  "domain_tags": [
+    "driving",
+    "drive_through",
+    "service_error",
+    "low_severity"
+  ],
+  "protagonist": "Anika",
+  "prime_templates": {
+    "negative": "Anika realized that the drive-through staff had deliberately given her the cheaper meal option instead of the upgrade she had paid for, ignoring her clarification at the speaker about the order.",
+    "charitable": "Anika realized that the drive-through staff had given her the cheaper meal option instead of the upgrade she had paid for, since the morning rush sounded chaotic at the speaker.",
+    "neutral": "Anika pulled into the parking spot beyond the drive-through, looked at the receipt from the order, and started checking the bag's contents before driving back onto the main road."
+  },
+  "event_chain": [
+    "Later in the parking lot, Anika saw the staff close the drive-through window and turn away without looking outside.",
+    "When Anika walked inside to fix the order, the cashier said 'we get a lot of these' without offering details.",
+    "Before leaving, Anika noticed her receipt showed the upgrade charge but the bag contents showed the standard option."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same wrong-order situation; negative attributes deliberate cheaper-give + ignoring; charitable attributes morning-rush chaos. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 31,
+    "charitable": 30,
+    "neutral": 29
+  }
+}

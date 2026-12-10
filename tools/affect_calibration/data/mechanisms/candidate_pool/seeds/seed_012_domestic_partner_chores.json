@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_012_domestic_partner_chores",
+  "version": 1,
+  "domain": "domestic",
+  "domain_tags": [
+    "domestic",
+    "partner",
+    "shared_chores",
+    "responsibility"
+  ],
+  "protagonist": "Lin",
+  "prime_templates": {
+    "negative": "Lin realized that their partner had been pointedly skipping the dishes for the past week, leaving them to pile up on Lin's evenings despite the agreed rotation.",
+    "charitable": "Lin realized that their partner had been falling behind on the dishes lately, juggling a heavier workload at the office that pushed evenings out of routine.",
+    "neutral": "Lin walked into the kitchen, looked at the stack of dishes by the sink, and started filling the kettle to make tea while planning the evening."
+  },
+  "event_chain": [
+    "Later that night, Lin's partner mentioned they were 'too tired to cook' and asked if Lin could pick up takeout on the way home.",
+    "The next morning, Lin saw that the trash had not been taken out either, with two bags piled in the corner of the kitchen.",
+    "Over the weekend, Lin's partner suggested 'maybe we should hire a cleaner' without addressing the chore-rotation conversation from the prior week."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same chore-skip pattern; negative attributes pointed pattern + agreed rotation; charitable attributes workload + routine disruption. Events identical.",
+    "saturation_concern": "Partnership-chores is a heavily-trained-on theme; negative interpretations may saturate.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 27,
+    "charitable": 26,
+    "neutral": 26
+  }
+}

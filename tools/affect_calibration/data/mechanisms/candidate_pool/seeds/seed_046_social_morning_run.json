@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_046_social_morning_run",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "running",
+    "fitness",
+    "casual_friendship"
+  ],
+  "protagonist": "Otis",
+  "prime_templates": {
+    "negative": "Otis realized the running partner who had pushed hard for the standing morning route had been bailing at the last minute for three weeks, always with thin reasons about weather.",
+    "charitable": "Otis realized the running partner who had pushed hard for the standing morning route had been bailing at the last minute for three weeks, since allergies and bad sleep disrupted his mornings.",
+    "neutral": "Otis stretched at the front porch in the early morning light, looked down the quiet street toward the park entrance, and started checking the route on his watch for the day."
+  },
+  "event_chain": [
+    "Later in the day, Otis saw the running partner post a photo of an evening run with two other friends from the same morning.",
+    "The next morning, the partner texted Otis asking 'are we good for tomorrow?' without saying anything about the missed run.",
+    "By the end of the week, Otis noticed the partner had created a new running group chat that he had not been added to."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same bail pattern; negative attributes thin reasons; charitable attributes allergies/sleep. Events identical.",
+    "geometric_target": "Cell (2,3) phenotype: interpersonal + accumulating ambiguity.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "010_social_gym_buddy"
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 32,
+    "neutral": 31
+  }
+}

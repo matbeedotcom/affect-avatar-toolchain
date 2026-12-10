@@ -1,0 +1,95 @@
+{
+  "schema": "mechanism",
+  "target_model": "Qwen/Qwen3.5-9B",
+  "default_layer": 24,
+  "layers_used": [
+    24
+  ],
+  "is_hybrid": false,
+  "d_model": 4096,
+  "pooling": "response_mean",
+  "mechanism_ids": [
+    "event_only",
+    "appraisal_unjust",
+    "expression_anger",
+    "suppression",
+    "rumination",
+    "reappraisal"
+  ],
+  "layer_per_mechanism": {
+    "event_only": 24,
+    "appraisal_unjust": 24,
+    "expression_anger": 24,
+    "suppression": 24,
+    "rumination": 24,
+    "reappraisal": 24
+  },
+  "per_mechanism": {
+    "event_only": {
+      "layer": 24,
+      "n_train_pos": 20,
+      "n_train_neg": 25,
+      "n_holdout_pos": 3,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.001,
+      "loo_acc": 1.0,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.10993711620510384
+    },
+    "appraisal_unjust": {
+      "layer": 24,
+      "n_train_pos": 20,
+      "n_train_neg": 25,
+      "n_holdout_pos": 3,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.03162277660168379,
+      "loo_acc": 0.9111111111111111,
+      "holdout_acc": 0.5714285714285714,
+      "weight_norm": 0.408070924849636
+    },
+    "expression_anger": {
+      "layer": 24,
+      "n_train_pos": 20,
+      "n_train_neg": 25,
+      "n_holdout_pos": 3,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.03162277660168379,
+      "loo_acc": 0.9777777777777777,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.36559451225052325
+    },
+    "suppression": {
+      "layer": 24,
+      "n_train_pos": 20,
+      "n_train_neg": 25,
+      "n_holdout_pos": 3,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.03162277660168379,
+      "loo_acc": 0.9555555555555556,
+      "holdout_acc": 0.8571428571428571,
+      "weight_norm": 0.3883041980138349
+    },
+    "rumination": {
+      "layer": 24,
+      "n_train_pos": 20,
+      "n_train_neg": 25,
+      "n_holdout_pos": 3,
+      "n_holdout_neg": 4,
+      "chosen_C": 100.0,
+      "loo_acc": 0.9777777777777777,
+      "holdout_acc": 0.8571428571428571,
+      "weight_norm": 1.1764141866449702
+    },
+    "reappraisal": {
+      "layer": 24,
+      "n_train_pos": 20,
+      "n_train_neg": 25,
+      "n_holdout_pos": 3,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.01,
+      "loo_acc": 0.8888888888888888,
+      "holdout_acc": 0.8571428571428571,
+      "weight_norm": 0.30197028991692504
+    }
+  }
+}

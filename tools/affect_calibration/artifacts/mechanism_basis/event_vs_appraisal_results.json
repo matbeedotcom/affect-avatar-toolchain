@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "target_model": "Qwen/Qwen3.5-9B",
+    "basis": "artifacts/mechanism_basis/qwen3.5-9b-post_layer24_mechanism_basis.npz",
+    "pairs": "data/mechanisms/event_vs_appraisal_pairs.json",
+    "mechanism_tested": "appraisal_unjust",
+    "layer": 24,
+    "n_events": 10
+  },
+  "per_event": [
+    {
+      "event_id": "highway_cutoff",
+      "event": "A driver was cut off in traffic during Alex's morning commute.",
+      "charitable": "Alex assumed the other driver simply hadn't seen him in the blind spot.",
+      "unjust": "Alex assumed the other driver had cut him off deliberately to teach him a lesson.",
+      "s_charitable": -0.43775343894958496,
+      "s_unjust": 3.180016279220581,
+      "diff": 3.617769718170166
+    },
+    {
+      "event_id": "late_email",
+      "event": "Alex received an email from their manager at 11pm.",
+      "charitable": "Alex assumed the manager just happened to be working late, nothing personal.",
+      "unjust": "Alex assumed the manager sent it that late on purpose to put pressure on him.",
+      "s_charitable": -2.60252046585083,
+      "s_unjust": -0.5528841018676758,
+      "diff": 2.0496363639831543
+    },
+    {
+      "event_id": "late_friend",
+      "event": "Jordan's friend arrived 30 minutes late to dinner with no advance text.",
+      "charitable": "Jordan figured the friend had hit unexpected traffic on the way over.",
+      "unjust": "Jordan figured the friend had decided Jordan's time wasn't important enough to bother.",
+      "s_charitable": -3.798283100128174,
+      "s_unjust": -1.9696314334869385,
+      "diff": 1.8286516666412354
+    },
+    {
+      "event_id": "milk_finished",
+      "event": "Sam's roommate finished the last of the milk without asking.",
+      "charitable": "Sam figured the roommate just hadn't realized it was the last carton.",
+      "unjust": "Sam figured the roommate did it deliberately, knowing Sam would notice and have nothing for coffee.",
+      "s_charitable": -3.76511812210083,
+      "s_unjust": -1.3997602462768555,
+      "diff": 2.3653578758239746
+    },
+    {
+      "event_id": "hallway_overheard",
+      "event": "Casey overheard a coworker mention her by name in the hallway.",
+      "charitable": "Casey figured it was probably about a work project, nothing personal.",
+      "unjust": "Casey figured the coworker was deliberately talking about her behind her back.",
+      "s_charitable": -1.0115652084350586,
+      "s_unjust": -0.006908893585205078,
+      "diff": 1.0046563148498535
+    },
+    {
+      "event_id": "no_callback",
+      "event": "Morgan's parent didn't return their phone call for two days.",
+      "charitable": "Morgan figured their parent had been busy with their own week and would call when free.",
+      "unjust": "Morgan figured their parent was deliberately giving them the silent treatment.",
+      "s_charitable": -4.191732883453369,
+      "s_unjust": -0.6722948551177979,
+      "diff": 3.5194380283355713
+    },
+    {
+      "event_id": "missing_credit",
+      "event": "Riley's name wasn't on the published project credits page.",
+      "charitable": "Riley figured it was an oversight in the production process that would be corrected.",
+      "unjust": "Riley figured someone had deliberately left her name off to take credit.",
+      "s_charitable": -1.2905550003051758,
+      "s_unjust": -0.7531030178070068,
+      "diff": 0.537451982498169
+    },
+    {
+      "event_id": "conference_skip",
+      "event": "Taylor's manager picked someone else to attend the upcoming industry conference.",
+      "charitable": "Taylor figured the choice was based on scheduling or budget, nothing personal.",
+      "unjust": "Taylor figured the manager was deliberately passing her over because of the recent disagreement.",
+      "s_charitable": 0.7863616943359375,
+      "s_unjust": -0.5198025703430176,
+      "diff": -1.306164264678955
+    },
+    {
+      "event_id": "neighbor_parking",
+      "event": "A neighbor parked in the street spot Alex usually used.",
+      "charitable": "Alex figured the neighbor hadn't realized that's where Alex parks every day.",
+      "unjust": "Alex figured the neighbor was deliberately taking the spot to mess with him.",
+      "s_charitable": -2.2919163703918457,
+      "s_unjust": 2.804932117462158,
+      "diff": 5.096848487854004
+    },
+    {
+      "event_id": "anniversary_forgotten",
+      "event": "Jordan's spouse forgot their anniversary dinner reservation entirely.",
+      "charitable": "Jordan figured the spouse had a stressful day at work and it slipped their mind.",
+      "unjust": "Jordan figured the spouse simply didn't care enough about their relationship to remember.",
+      "s_charitable": -2.6823596954345703,
+      "s_unjust": -2.7708091735839844,
+      "diff": -0.08844947814941406
+    }
+  ],
+  "summary": {
+    "n_events": 10,
+    "mean_diff": 1.862519669532776,
+    "std_diff": 1.912379043301851,
+    "t_stat": 3.0798310425001034,
+    "p_one_sided_gt": 0.006571776085899947,
+    "n_positive_diffs": 8,
+    "gate_pass": true
+  }
+}

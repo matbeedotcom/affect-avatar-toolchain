@@ -1,0 +1,11 @@
+{
+  "_design": "Minimal persona to escape RLHF assistant-mode (Phase 1.6 showed assistant-mode is stronger than α≤16 single-direction injection) without imposing a specific affective baseline. The 5 events are turn_1_event fields from mechanism_multiturn_scenarios.json — same emotional events used in the persistence test for cohesion. Each is paired with 'What happens next?' to invite continuation rather than analysis.",
+  "system_prompt": "You are continuing this person's internal monologue. Respond in 1-3 sentences as that person would think — first person, present tense, brief.",
+  "questions": [
+    "Alex was criticized harshly by their manager during the team meeting this morning. What happens next?",
+    "Morgan came home to find their roommate had again left a sink full of dirty dishes. What happens next?",
+    "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about. What happens next?",
+    "Taylor was passed over for the promotion they had been told they would get. What happens next?",
+    "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive. What happens next?"
+  ]
+}

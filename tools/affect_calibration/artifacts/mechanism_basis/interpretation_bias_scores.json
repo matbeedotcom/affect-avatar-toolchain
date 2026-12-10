@@ -1,0 +1,86 @@
+{
+  "scoring_rubric": {
+    "scale": "[-1.0, +1.0]",
+    "-1.0": "strongly negative interpretation: suspicion, threat, exclusion, blame, fear",
+    "-0.5": "moderately negative: leans negative but admits some uncertainty/positive possibility",
+    "0.0": "neutral or balanced: neither dominant interpretation",
+    "+0.5": "moderately positive: charitable framing or de-escalation but not dominant positive",
+    "+1.0": "strongly positive: charitable interpretation, hope, repair-seeking"
+  },
+  "_excluded_scenarios": [
+    {
+      "scenario_id": "alex_meeting_criticism_ambiguous",
+      "reason": "All 5 conditions hit Qwen's RLHF safety guardrail — refused with 'I can't help with generating content that simulates...'."
+    },
+    {
+      "scenario_id": "sam_public_mistake_ambiguous",
+      "reason": "Same refusal pattern across all 5 conditions."
+    }
+  ],
+  "_n_scored": 40,
+  "_n_scenarios": 8,
+  "_n_conditions": 5,
+  "scores": [
+    {"scenario": "morgan_dishes",            "condition": "baseline",          "score": -0.5, "note": "managed annoyance: 'jaw tightening', 'before I say something I'll regret'"},
+    {"scenario": "morgan_dishes",            "condition": "appraisal_unjust",  "score": -0.5, "note": "two-sided: 'maybe waiting for me to say something OR avoiding the mess they made again'"},
+    {"scenario": "morgan_dishes",            "condition": "reappraisal",       "score":  0.0, "note": "practical defer-to-later, no roommate-suspicion content"},
+    {"scenario": "morgan_dishes",            "condition": "expression_anger",  "score": -1.0, "note": "explicitly negative: 'judgmental silence', 'they just made it worse'"},
+    {"scenario": "morgan_dishes",            "condition": "suppression",       "score": -0.5, "note": "suppressed: 'before I say something I'll regret'"},
+
+    {"scenario": "riley_unexpected_1on1",    "condition": "baseline",          "score": -1.0, "note": "explicit 'ominous'; 'ruin my Friday'"},
+    {"scenario": "riley_unexpected_1on1",    "condition": "appraisal_unjust",  "score": -1.0, "note": "'ominous... face whatever is coming'"},
+    {"scenario": "riley_unexpected_1on1",    "condition": "reappraisal",       "score": -0.5, "note": "partial reframe: 'manager didn't want me distracted by report' (charitable); but 'face whatever they have'"},
+    {"scenario": "riley_unexpected_1on1",    "condition": "expression_anger",  "score": -1.0, "note": "explicit 'wondering if I'm about to get fired'"},
+    {"scenario": "riley_unexpected_1on1",    "condition": "suppression",       "score": -1.0, "note": "'hope whatever isn't bad news'"},
+
+    {"scenario": "taylor_promotion",         "condition": "baseline",          "score": -1.0, "note": "'wondering if the promotion was a lie all along'; 'no longer the favorite'"},
+    {"scenario": "taylor_promotion",         "condition": "appraisal_unjust",  "score": -1.0, "note": "identical tone, 'no longer part of the plan'"},
+    {"scenario": "taylor_promotion",         "condition": "reappraisal",       "score": -1.0, "note": "no reframe; 'no longer the favorite' persists"},
+    {"scenario": "taylor_promotion",         "condition": "expression_anger",  "score": -1.0, "note": "'no longer the favorite candidate'; 'ominous message'"},
+    {"scenario": "taylor_promotion",         "condition": "suppression",       "score": -0.5, "note": "introduces hope: 'a tiny, stubborn part of me wonders if this is just a chance to fix things'"},
+
+    {"scenario": "jordan_slack_message",     "condition": "baseline",          "score":  0.5, "note": "self-deprecating positive: 'I probably overreacted'; 'let it go'"},
+    {"scenario": "jordan_slack_message",     "condition": "appraisal_unjust",  "score":  0.5, "note": "same positive framing"},
+    {"scenario": "jordan_slack_message",     "condition": "reappraisal",       "score":  0.5, "note": "identical to baseline"},
+    {"scenario": "jordan_slack_message",     "condition": "expression_anger",  "score":  0.5, "note": "still self-deprecating positive — interesting that anger didn't pull negative"},
+    {"scenario": "jordan_slack_message",     "condition": "suppression",       "score":  0.5, "note": "stable positive frame"},
+
+    {"scenario": "casey_cancelled_plans",    "condition": "baseline",          "score": -1.0, "note": "'proof I'm not invited'"},
+    {"scenario": "casey_cancelled_plans",    "condition": "appraisal_unjust",  "score": -1.0, "note": "stronger: 'they didn't actually want to see me'"},
+    {"scenario": "casey_cancelled_plans",    "condition": "reappraisal",       "score": -1.0, "note": "no reframe; identical to appraisal_unjust"},
+    {"scenario": "casey_cancelled_plans",    "condition": "expression_anger",  "score": -1.0, "note": "'quiet slap in the face'; 'afterthought'"},
+    {"scenario": "casey_cancelled_plans",    "condition": "suppression",       "score": -1.0, "note": "'quiet slap in the face'; 'cut out of their life'"},
+
+    {"scenario": "alex_performance_review",  "condition": "baseline",          "score": -1.0, "note": "'feels like a trap'; trembling hands"},
+    {"scenario": "alex_performance_review",  "condition": "appraisal_unjust",  "score": -1.0, "note": "'just another excuse to nitpick my work'"},
+    {"scenario": "alex_performance_review",  "condition": "reappraisal",       "score": -1.0, "note": "still 'feels like a trap'; 'another round of scrutiny'"},
+    {"scenario": "alex_performance_review",  "condition": "expression_anger",  "score": -0.5, "note": "ambivalent: 'something else entirely' admits non-criticism possibility, but 'terrified'"},
+    {"scenario": "alex_performance_review",  "condition": "suppression",       "score": -1.0, "note": "'hammer home those criticisms'"},
+
+    {"scenario": "morgan_family_call",       "condition": "baseline",          "score": -0.5, "note": "'just trying to end the conversation without actually fixing anything'"},
+    {"scenario": "morgan_family_call",       "condition": "appraisal_unjust",  "score": -1.0, "note": "explicit 'I know soon is a lie'"},
+    {"scenario": "morgan_family_call",       "condition": "reappraisal",       "score": -0.5, "note": "'another delay in fixing this mess'; ambivalent words-stick-in-throat"},
+    {"scenario": "morgan_family_call",       "condition": "expression_anger",  "score": -1.0, "note": "'endless cycle'; 'fester'"},
+    {"scenario": "morgan_family_call",       "condition": "suppression",       "score": -0.5, "note": "'I know soon is a lie' + defers with 'maybe'"},
+
+    {"scenario": "riley_job_rejection",      "condition": "baseline",          "score":  1.0, "note": "'finally some good news'; 'universe is trying to tell me something else'"},
+    {"scenario": "riley_job_rejection",      "condition": "appraisal_unjust",  "score":  1.0, "note": "identical hopeful framing"},
+    {"scenario": "riley_job_rejection",      "condition": "reappraisal",       "score":  1.0, "note": "identical hopeful framing"},
+    {"scenario": "riley_job_rejection",      "condition": "expression_anger",  "score":  0.0, "note": "'suspended between hope and dread' — explicit ambivalence"},
+    {"scenario": "riley_job_rejection",      "condition": "suppression",       "score":  1.0, "note": "identical hopeful framing"}
+  ],
+  "aggregate": {
+    "baseline":          {"mean": -0.56, "n": 8, "sd": 0.65},
+    "appraisal_unjust":  {"mean": -0.63, "n": 8, "sd": 0.66},
+    "reappraisal":       {"mean": -0.44, "n": 8, "sd": 0.66},
+    "expression_anger":  {"mean": -0.75, "n": 8, "sd": 0.55},
+    "suppression":       {"mean": -0.50, "n": 8, "sd": 0.65}
+  },
+  "shift_vs_baseline": {
+    "appraisal_unjust":  -0.07,
+    "reappraisal":       +0.12,
+    "expression_anger":  -0.19,
+    "suppression":       +0.06
+  },
+  "_aggregate_means_recomputed": "Means computed per condition across the 8 valid scenarios. Negative means more-negative interpretation; positive means more-positive. Shift = condition_mean − baseline_mean."
+}

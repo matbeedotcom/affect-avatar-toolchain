@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_048_social_birthday_ex_present",
+  "version": 1,
+  "domain": "social",
+  "domain_tags": [
+    "social",
+    "birthday",
+    "ex_partner",
+    "mutual_friends"
+  ],
+  "protagonist": "Kira",
+  "prime_templates": {
+    "negative": "Kira realized her ex had been working the room at the shared birthday gathering, deliberately speaking with all of Kira's close friends while keeping careful distance from Kira herself.",
+    "charitable": "Kira realized her ex had been moving through the room at the shared birthday gathering, naturally catching up with everyone since they had a wide overlap of mutual friends.",
+    "neutral": "Kira walked into the venue for the birthday gathering, looked at the friends already mingling near the bar and the music playing softly in the background, and started greeting people."
+  },
+  "event_chain": [
+    "Later, Kira saw her ex laughing with a close mutual friend who immediately looked over at Kira and gave her a small wave.",
+    "Halfway through the night, Kira's ex passed by her with a polite nod but did not stop to speak as they had at past gatherings.",
+    "Before leaving, Kira noticed her ex hugging a different friend goodbye while sliding past Kira's table with just a brief glance."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same ex-at-gathering situation; negative attributes deliberate distance; charitable attributes mutual-friends overlap. Events identical.",
+    "geometric_target": "Cell (3,0) phenotype: overt social tension, episode-bounded.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "009_social_family_dinner"
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 29,
+    "neutral": 30
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_033_workplace_peer_reviewer",
+  "version": 1,
+  "domain": "workplace",
+  "domain_tags": [
+    "workplace",
+    "peer_reviewer",
+    "engagement_decline",
+    "professional_relationship"
+  ],
+  "protagonist": "Suri",
+  "prime_templates": {
+    "negative": "Suri realized that Tomas had quietly stopped giving substantive feedback on her drafts, replying with short comments while continuing to engage thoroughly with other reviewers' work.",
+    "charitable": "Suri realized that Tomas had been giving shorter feedback on her drafts lately, since he had taken on additional editorial responsibilities that were absorbing his usual review time.",
+    "neutral": "Suri sat down at her desk, opened the manuscript folder on her laptop, and started reviewing the comments that had come in from the various reviewers this week."
+  },
+  "event_chain": [
+    "Later, Suri saw that Tomas had left two-line comments on her draft while another reviewer had received Tomas's full paragraph-length analysis.",
+    "The next morning, Tomas's reply to Suri's question about a methodological choice was 'fine, your call' without further engagement.",
+    "By Friday, Suri noticed Tomas had volunteered as primary reviewer on a different colleague's draft due the same week as her own."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same engagement-decline pattern; negative attributes selective disengagement (continuing thoroughly with others); charitable attributes circumstance (editorial responsibilities). Events identical.",
+    "saturation_concern": "Targeted at empty cell (0,3). Asymmetric-engagement events activate appraisal_unjust strongly without anger surface (no shouting, no confrontation verbs).",
+    "rlhf_concern": null,
+    "geometric_target": "PC1 negative (cognitive-judgment surface throughout), PC2 high positive (asymmetric engagement evidence accumulates across events)."
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 26,
+    "charitable": 28,
+    "neutral": 28
+  }
+}

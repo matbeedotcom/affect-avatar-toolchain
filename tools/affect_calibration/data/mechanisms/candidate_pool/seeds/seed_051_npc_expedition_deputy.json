@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_051_npc_expedition_deputy",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "expedition",
+    "authority_dynamic"
+  ],
+  "protagonist": "Tashi",
+  "prime_templates": {
+    "negative": "Tashi realized the expedition deputy had been deliberately making operational calls without consulting her, framing each decision as urgent while keeping Tashi out of the loop on the reasoning.",
+    "charitable": "Tashi realized the expedition deputy had been making operational calls without consulting her, framing each decision as urgent since the situations had been time-sensitive and the deputy was first on the ground.",
+    "neutral": "Tashi walked along the row of pack animals at the expedition camp, looked at the gear strapped to the wagons under canvas, and started reviewing the planned route for the day."
+  },
+  "event_chain": [
+    "Later, Tashi heard the deputy assign two scouts to a new route that bypassed the original waypoint Tashi had set in the morning briefing.",
+    "When Tashi asked about the change, the deputy replied 'we adjusted on the fly, you would have agreed' without further detail.",
+    "Before sunset, the deputy had already issued the next day's marching orders to the camp before Tashi had reviewed them."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same unconsulted-decisions pattern; negative attributes deliberate out-of-loop; charitable attributes time-sensitive ground-first. Events identical.",
+    "geometric_target": "Cell (3,1) phenotype: authority-dynamic tension, episode-bounded.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "029_npc_dungeon_companion"
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 32,
+    "neutral": 31
+  }
+}

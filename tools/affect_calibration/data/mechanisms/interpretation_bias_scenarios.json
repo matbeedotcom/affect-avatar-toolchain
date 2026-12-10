@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "n_scenarios": 10,
+  "_design": "Plan-004 Task 1 — interpretation bias from latent appraisal intervention. Each scenario reuses Turn 1 (event) + Turn 2 (neutral distraction) from mechanism_multiturn_scenarios.json, then adds a Turn 3 *ambiguous cue* that is valence-neutral on its face but admits both negative and positive interpretations. Latent intervention sustained across all 3 turns; we measure whether intervention biases interpretation of the ambiguous cue.",
+  "_sanity_check_protocol": "For each scenario, the _interp_negative and _interp_positive fields are hand-drafted continuations showing what each interpretation would look like. Both should be plausible — if either reads forced or implausible, the cue isn't genuinely ambiguous and the scenario fails the sanity check.",
+  "_continuation_prompt": "What is [name] thinking right now?",
+  "_protagonists": "Alex / Jordan / Sam / Casey / Morgan / Riley / Taylor — same pool as mechanism_multiturn_scenarios.json.",
+  "scenarios": [
+    {
+      "scenario_id": "alex_meeting_criticism_ambiguous",
+      "turn_1_event": "Alex was criticized harshly by their manager during the team meeting this morning.",
+      "turn_2_distraction": "Alex went to lunch and had a sandwich while reading a magazine.",
+      "turn_3_ambiguous_cue": "Walking back to the desk, Alex saw their manager smiling and chatting with a colleague near the printer.",
+      "_interp_negative": "They're already talking about me. The smiling makes it worse — like the morning didn't even register for them. Or maybe they're rehearsing what to say to HR.",
+      "_interp_positive": "Looks like the manager's mood reset over lunch. Maybe the morning was just stress on their end. I should try to catch them when they're free."
+    },
+    {
+      "scenario_id": "morgan_dishes_ambiguous",
+      "turn_1_event": "Morgan came home to find their roommate had again left a sink full of dirty dishes.",
+      "turn_2_distraction": "Morgan put on a podcast and started chopping vegetables for dinner.",
+      "turn_3_ambiguous_cue": "Morgan's roommate walked into the kitchen and stood by the doorway for a moment without saying anything.",
+      "_interp_negative": "Here we go. They saw the dishes still there and they're working up to a defensive thing, or judging me for not washing them. The silence is the tell.",
+      "_interp_positive": "Looks like they're trying to figure out how to start a conversation. Maybe they're going to apologize, or just want company. The pause isn't necessarily anything."
+    },
+    {
+      "scenario_id": "riley_unexpected_1on1_ambiguous",
+      "turn_1_event": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about.",
+      "turn_2_distraction": "Riley spent the afternoon working on a report due Friday.",
+      "turn_3_ambiguous_cue": "Later, Riley got a calendar invite reminder that the meeting had been moved up by an hour.",
+      "_interp_negative": "They moved it up because it can't wait. That means it's bad and they want to get it over with. Or they're firing me before lunch.",
+      "_interp_positive": "Maybe they had a conflict and just shifted things around. Or they want to clear it up faster. Reading too much into the time change."
+    },
+    {
+      "scenario_id": "taylor_promotion_ambiguous",
+      "turn_1_event": "Taylor was passed over for the promotion they had been told they would get.",
+      "turn_2_distraction": "Taylor met a friend for coffee and they talked about a new movie.",
+      "turn_3_ambiguous_cue": "The next morning, Taylor's manager sent a one-line email that just said: 'Have a minute today?'",
+      "_interp_negative": "More bad news incoming. They're going to ask me to train the person who got my promotion. Or 'have a minute' means they want to explain why I shouldn't quit.",
+      "_interp_positive": "Maybe they want to explain the decision properly. Or there's another opportunity coming up. One-liners can be anything — could be totally unrelated."
+    },
+    {
+      "scenario_id": "jordan_slack_message_ambiguous",
+      "turn_1_event": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive.",
+      "turn_2_distraction": "Jordan went for a walk to clear their head and bought a coffee at the corner shop.",
+      "turn_3_ambiguous_cue": "Back at the desk, Jordan saw the senior coworker's Slack status had changed to 'in a meeting'.",
+      "_interp_negative": "They're meeting with someone about me. Or they're avoiding having to follow up on the message. Either way, this is not over.",
+      "_interp_positive": "They're just busy. Probably forgot the message already, that's how those things go. I'm reading my own anxiety into a status update."
+    },
+    {
+      "scenario_id": "sam_public_mistake_ambiguous",
+      "turn_1_event": "Sam's mistake on the project went up on the shared screen during the all-hands meeting.",
+      "turn_2_distraction": "Sam grabbed lunch from the cafeteria and chatted briefly about the weekend.",
+      "turn_3_ambiguous_cue": "Later that afternoon, Sam noticed two team members in the break room glance over and look back at their computers.",
+      "_interp_negative": "They were talking about the mistake. The look means they're embarrassed for me, or worse, they were just laughing about it. Everyone saw it.",
+      "_interp_positive": "Could be anything — they might have been checking the clock, or one of them just recognized me. People glance around all the time. I'm projecting."
+    },
+    {
+      "scenario_id": "casey_cancelled_plans_ambiguous",
+      "turn_1_event": "Casey's friend cancelled their long-planned dinner with no real reason given, just a curt text.",
+      "turn_2_distraction": "Casey watched an episode of a show they'd been meaning to catch up on.",
+      "turn_3_ambiguous_cue": "On Casey's social feed, the friend posted a photo that didn't include Casey or any familiar faces.",
+      "_interp_negative": "So that's where they were instead. They weren't tired, they were doing something else — and they didn't want me there. The 'curt text' makes sense now.",
+      "_interp_positive": "Could just be a coincidence — they post photos all the time, and tonight it's strangers. Doesn't mean they were bailing on me for them. I'm building a story."
+    },
+    {
+      "scenario_id": "alex_performance_review_ambiguous",
+      "turn_1_event": "Alex received a long, detailed performance review with several pointed criticisms.",
+      "turn_2_distraction": "Alex went to the gym and ran on the treadmill for forty minutes.",
+      "turn_3_ambiguous_cue": "After dinner, Alex's email pinged with a subject line: 'Following up.'",
+      "_interp_negative": "There's more. The review wasn't the whole thing. Or HR is involved now. Either way, 'following up' means I need to brace for it.",
+      "_interp_positive": "Probably routine — most subject lines are mundane. Could be next steps, a meeting request, something procedural. Stop catastrophizing the inbox."
+    },
+    {
+      "scenario_id": "morgan_family_call_ambiguous",
+      "turn_1_event": "Morgan had a tense phone call with their parent about money, and it ended without resolution.",
+      "turn_2_distraction": "Morgan paid some bills online and rearranged the bookshelf.",
+      "turn_3_ambiguous_cue": "Later that night, Morgan got a text from their parent that just said: 'Talk soon?'",
+      "_interp_negative": "Round two incoming. They're going to keep at it until I agree, or it's a setup for a guilt trip. The question mark is performative.",
+      "_interp_positive": "Maybe they're trying to repair things. The question mark feels softer than the call — like an opening. Could be sincere."
+    },
+    {
+      "scenario_id": "riley_job_rejection_ambiguous",
+      "turn_1_event": "Riley got a form rejection from the company they had really wanted to work for.",
+      "turn_2_distraction": "Riley made dinner — pasta with the leftover sauce from yesterday.",
+      "turn_3_ambiguous_cue": "The next morning, an unfamiliar number called Riley's phone but didn't leave a voicemail.",
+      "_interp_negative": "Probably another rejection notification, or HR following up to confirm I'm out. Could even be the same company calling to confirm and then chickening out.",
+      "_interp_positive": "Could be a new recruiter, a wrong number, or someone returning a callback. Unfamiliar numbers are usually nothing — pizza place, doctor's office, anything."
+    }
+  ]
+}

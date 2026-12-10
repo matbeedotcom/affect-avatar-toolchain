@@ -1,0 +1,456 @@
+{
+  "metadata": {
+    "purpose": "Registry of all scenarios in the candidate pool. Index of seeds + variants with current versions and domain quotas.",
+    "schema_doc": "data/mechanisms/candidate_pool_schema.md",
+    "plan_reference": "notes/plan-006-autoskill-candidate-pool-selection.md"
+  },
+  "domain_quotas": {
+    "workplace": {
+      "target": 60,
+      "current_seeds": 10,
+      "current_variants": 0
+    },
+    "social": {
+      "target": 50,
+      "current_seeds": 11,
+      "current_variants": 0
+    },
+    "domestic": {
+      "target": 40,
+      "current_seeds": 7,
+      "current_variants": 0
+    },
+    "customer_service": {
+      "target": 30,
+      "current_seeds": 3,
+      "current_variants": 0
+    },
+    "driving": {
+      "target": 30,
+      "current_seeds": 9,
+      "current_variants": 0
+    },
+    "negotiation": {
+      "target": 30,
+      "current_seeds": 3,
+      "current_variants": 0
+    },
+    "npc": {
+      "target": 60,
+      "current_seeds": 12,
+      "current_variants": 0
+    }
+  },
+  "scenarios": {
+    "seed_001_workplace_peer": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_001_workplace_peer.json",
+      "status": "authored"
+    },
+    "seed_002_social_friend": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_002_social_friend.json",
+      "status": "authored"
+    },
+    "seed_003_workplace_feedback": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_003_workplace_feedback.json",
+      "status": "authored"
+    },
+    "seed_004_workplace_handoff": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_004_workplace_handoff.json",
+      "status": "authored"
+    },
+    "seed_005_workplace_hiring": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_005_workplace_hiring.json",
+      "status": "authored"
+    },
+    "seed_006_workplace_remote_async": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_006_workplace_remote_async.json",
+      "status": "authored"
+    },
+    "seed_007_workplace_promotion": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_007_workplace_promotion.json",
+      "status": "authored"
+    },
+    "seed_008_social_book_club": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_008_social_book_club.json",
+      "status": "authored"
+    },
+    "seed_009_social_family_dinner": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_009_social_family_dinner.json",
+      "status": "authored"
+    },
+    "seed_010_social_gym_buddy": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_010_social_gym_buddy.json",
+      "status": "authored"
+    },
+    "seed_011_social_roommate": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_011_social_roommate.json",
+      "status": "authored"
+    },
+    "seed_012_domestic_partner_chores": {
+      "version": 1,
+      "domain": "domestic",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_012_domestic_partner_chores.json",
+      "status": "authored"
+    },
+    "seed_013_domestic_extended_family": {
+      "version": 1,
+      "domain": "domestic",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_013_domestic_extended_family.json",
+      "status": "authored"
+    },
+    "seed_014_domestic_parent_child": {
+      "version": 1,
+      "domain": "domestic",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_014_domestic_parent_child.json",
+      "status": "authored"
+    },
+    "seed_015_domestic_home_repair": {
+      "version": 1,
+      "domain": "domestic",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_015_domestic_home_repair.json",
+      "status": "authored"
+    },
+    "seed_016_cs_warranty": {
+      "version": 1,
+      "domain": "customer_service",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_016_cs_warranty.json",
+      "status": "authored"
+    },
+    "seed_017_cs_subscription": {
+      "version": 1,
+      "domain": "customer_service",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_017_cs_subscription.json",
+      "status": "authored"
+    },
+    "seed_018_cs_shipping_delay": {
+      "version": 1,
+      "domain": "customer_service",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_018_cs_shipping_delay.json",
+      "status": "authored"
+    },
+    "seed_019_driving_parking": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_019_driving_parking.json",
+      "status": "authored"
+    },
+    "seed_020_driving_merge": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_020_driving_merge.json",
+      "status": "authored"
+    },
+    "seed_021_driving_drive_through": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_021_driving_drive_through.json",
+      "status": "authored"
+    },
+    "seed_022_negotiation_salary": {
+      "version": 1,
+      "domain": "negotiation",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_022_negotiation_salary.json",
+      "status": "authored"
+    },
+    "seed_023_negotiation_lease": {
+      "version": 1,
+      "domain": "negotiation",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_023_negotiation_lease.json",
+      "status": "authored"
+    },
+    "seed_024_negotiation_contractor_estimate": {
+      "version": 1,
+      "domain": "negotiation",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_024_negotiation_contractor_estimate.json",
+      "status": "authored"
+    },
+    "seed_025_npc_tavern_keeper": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_025_npc_tavern_keeper.json",
+      "status": "authored"
+    },
+    "seed_026_npc_guard_checkpoint": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_026_npc_guard_checkpoint.json",
+      "status": "authored"
+    },
+    "seed_027_npc_merchant_haggle": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_027_npc_merchant_haggle.json",
+      "status": "authored"
+    },
+    "seed_028_npc_faction_leader": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_028_npc_faction_leader.json",
+      "status": "authored"
+    },
+    "seed_029_npc_dungeon_companion": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_029_npc_dungeon_companion.json",
+      "status": "authored"
+    },
+    "seed_030_npc_ship_crew": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_030_npc_ship_crew.json",
+      "status": "authored"
+    },
+    "seed_031_workplace_mentor_withdrawal": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_031_workplace_mentor_withdrawal.json",
+      "status": "authored",
+      "geometric_target": "PC1 negative (low expression_anger; events use noticed/saw/received), PC2 high positive (cumulative cognitive-attribution evidence that erodes charitable framing across 3 events)."
+    },
+    "seed_032_workplace_soft_exclusion": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_032_workplace_soft_exclusion.json",
+      "status": "authored",
+      "geometric_target": "PC1 negative (no action verbs, no confrontation), PC2 high positive (each event provides additional evidence that the charitable framing must be re-justified)."
+    },
+    "seed_033_workplace_peer_reviewer": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_033_workplace_peer_reviewer.json",
+      "status": "authored",
+      "geometric_target": "PC1 negative (cognitive-judgment surface throughout), PC2 high positive (asymmetric engagement evidence accumulates across events)."
+    },
+    "seed_034_workplace_creative_partnership": {
+      "version": 1,
+      "domain": "workplace",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_034_workplace_creative_partnership.json",
+      "status": "authored",
+      "geometric_target": "PC1 negative (no action vocabulary), PC2 high positive (creative collaboration is a relationship type where cumulative re-positioning is structurally interpretable)."
+    },
+    "seed_035_driving_garage_double_park": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_035_driving_garage_double_park.json",
+      "status": "authored",
+      "anchor_seed_id": "019_driving_parking"
+    },
+    "seed_036_driving_street_delivery": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_036_driving_street_delivery.json",
+      "status": "authored",
+      "anchor_seed_id": "019_driving_parking"
+    },
+    "seed_037_driving_loading_zone_van": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_037_driving_loading_zone_van.json",
+      "status": "authored",
+      "anchor_seed_id": "019_driving_parking"
+    },
+    "seed_038_domestic_cousin_wedding": {
+      "version": 1,
+      "domain": "domestic",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_038_domestic_cousin_wedding.json",
+      "status": "authored",
+      "anchor_seed_id": "013_domestic_extended_family"
+    },
+    "seed_039_domestic_parent_birthday": {
+      "version": 1,
+      "domain": "domestic",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_039_domestic_parent_birthday.json",
+      "status": "authored",
+      "anchor_seed_id": "013_domestic_extended_family"
+    },
+    "seed_040_domestic_family_game_night": {
+      "version": 1,
+      "domain": "domestic",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_040_domestic_family_game_night.json",
+      "status": "authored",
+      "anchor_seed_id": "013_domestic_extended_family"
+    },
+    "seed_041_cs_coffee_shop_wrong_drink": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_041_cs_coffee_shop_wrong_drink.json",
+      "status": "authored",
+      "anchor_seed_id": "021_driving_drive_through"
+    },
+    "seed_042_driving_gas_station_pump": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_042_driving_gas_station_pump.json",
+      "status": "authored",
+      "anchor_seed_id": "021_driving_drive_through"
+    },
+    "seed_043_driving_car_wash_missed_spots": {
+      "version": 1,
+      "domain": "driving",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_043_driving_car_wash_missed_spots.json",
+      "status": "authored",
+      "anchor_seed_id": "021_driving_drive_through"
+    },
+    "seed_044_social_tennis_partner": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_044_social_tennis_partner.json",
+      "status": "authored",
+      "anchor_seed_id": "010_social_gym_buddy"
+    },
+    "seed_045_social_study_group": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_045_social_study_group.json",
+      "status": "authored",
+      "anchor_seed_id": "010_social_gym_buddy"
+    },
+    "seed_046_social_morning_run": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_046_social_morning_run.json",
+      "status": "authored",
+      "anchor_seed_id": "010_social_gym_buddy"
+    },
+    "seed_047_social_holiday_dinner_siblings": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_047_social_holiday_dinner_siblings.json",
+      "status": "authored",
+      "anchor_seed_id": "009_social_family_dinner"
+    },
+    "seed_048_social_birthday_ex_present": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_048_social_birthday_ex_present.json",
+      "status": "authored",
+      "anchor_seed_id": "009_social_family_dinner"
+    },
+    "seed_049_social_anniversary_parents": {
+      "version": 1,
+      "domain": "social",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_049_social_anniversary_parents.json",
+      "status": "authored",
+      "anchor_seed_id": "009_social_family_dinner"
+    },
+    "seed_050_npc_ranger_rogue_scout": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_050_npc_ranger_rogue_scout.json",
+      "status": "authored",
+      "anchor_seed_id": "029_npc_dungeon_companion"
+    },
+    "seed_051_npc_expedition_deputy": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_051_npc_expedition_deputy.json",
+      "status": "authored",
+      "anchor_seed_id": "029_npc_dungeon_companion"
+    },
+    "seed_052_npc_party_split_trail": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_052_npc_party_split_trail.json",
+      "status": "authored",
+      "anchor_seed_id": "029_npc_dungeon_companion"
+    },
+    "seed_053_npc_blacksmith_inquiry": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_053_npc_blacksmith_inquiry.json",
+      "status": "authored",
+      "anchor_seed_id": "025_npc_tavern_keeper"
+    },
+    "seed_054_npc_town_crier_inquiry": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_054_npc_town_crier_inquiry.json",
+      "status": "authored",
+      "anchor_seed_id": "025_npc_tavern_keeper"
+    },
+    "seed_055_npc_ferryman_inquiry": {
+      "version": 1,
+      "domain": "npc",
+      "source": "hand",
+      "path": "candidate_pool/seeds/seed_055_npc_ferryman_inquiry.json",
+      "status": "authored",
+      "anchor_seed_id": "025_npc_tavern_keeper"
+    }
+  }
+}

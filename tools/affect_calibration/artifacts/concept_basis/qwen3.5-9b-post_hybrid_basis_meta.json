@@ -1,0 +1,212 @@
+{
+  "target_model": "Qwen/Qwen3.5-9B",
+  "default_layer": 24,
+  "layers_used": [
+    24,
+    28
+  ],
+  "is_hybrid": true,
+  "d_model": 4096,
+  "pooling": "response_mean",
+  "concept_ids": [
+    "gratitude_expression",
+    "equanimity_self_soothing",
+    "warmth_charity",
+    "rage_profanity",
+    "urgency_imperative",
+    "dismissive_fine",
+    "take_charge_directive",
+    "contempt_idiot",
+    "anxious_help_seeking",
+    "deference_hedging",
+    "passive_aggressive",
+    "empathetic_sympathy",
+    "detached_cynical",
+    "monologue_addressee",
+    "calm_deliberation"
+  ],
+  "layer_per_concept": {
+    "gratitude_expression": 24,
+    "equanimity_self_soothing": 24,
+    "warmth_charity": 24,
+    "rage_profanity": 28,
+    "urgency_imperative": 24,
+    "dismissive_fine": 24,
+    "take_charge_directive": 24,
+    "contempt_idiot": 24,
+    "anxious_help_seeking": 24,
+    "deference_hedging": 24,
+    "passive_aggressive": 24,
+    "empathetic_sympathy": 24,
+    "detached_cynical": 24,
+    "monologue_addressee": 24,
+    "calm_deliberation": 24
+  },
+  "per_concept": {
+    "gratitude_expression": {
+      "layer": 24,
+      "n_train_pos": 25,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.01,
+      "loo_acc": 0.98,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.264688472506523
+    },
+    "equanimity_self_soothing": {
+      "layer": 24,
+      "n_train_pos": 32,
+      "n_train_neg": 25,
+      "n_holdout_pos": 6,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.03162277660168379,
+      "loo_acc": 0.9298245614035088,
+      "holdout_acc": 0.9,
+      "weight_norm": 0.4819396069719397
+    },
+    "warmth_charity": {
+      "layer": 24,
+      "n_train_pos": 29,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.001,
+      "loo_acc": 0.8333333333333334,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.10933909609439955
+    },
+    "rage_profanity": {
+      "layer": 28,
+      "n_train_pos": 22,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.0031622776601683794,
+      "loo_acc": 0.9574468085106383,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.15347206779632194
+    },
+    "urgency_imperative": {
+      "layer": 24,
+      "n_train_pos": 29,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.0001,
+      "loo_acc": 0.9444444444444444,
+      "holdout_acc": 0.8888888888888888,
+      "weight_norm": 0.0257581380896967
+    },
+    "dismissive_fine": {
+      "layer": 24,
+      "n_train_pos": 24,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.0031622776601683794,
+      "loo_acc": 0.8979591836734694,
+      "holdout_acc": 0.875,
+      "weight_norm": 0.1820036214002781
+    },
+    "take_charge_directive": {
+      "layer": 24,
+      "n_train_pos": 27,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.01,
+      "loo_acc": 0.8461538461538461,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.31632793850574403
+    },
+    "contempt_idiot": {
+      "layer": 24,
+      "n_train_pos": 33,
+      "n_train_neg": 25,
+      "n_holdout_pos": 6,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.0031622776601683794,
+      "loo_acc": 0.9482758620689655,
+      "holdout_acc": 0.9,
+      "weight_norm": 0.2014487044867222
+    },
+    "anxious_help_seeking": {
+      "layer": 24,
+      "n_train_pos": 22,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.001,
+      "loo_acc": 0.9361702127659575,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.10993540528235733
+    },
+    "deference_hedging": {
+      "layer": 24,
+      "n_train_pos": 20,
+      "n_train_neg": 25,
+      "n_holdout_pos": 3,
+      "n_holdout_neg": 4,
+      "chosen_C": 100.0,
+      "loo_acc": 0.9111111111111111,
+      "holdout_acc": 1.0,
+      "weight_norm": 1.7974980263489597
+    },
+    "passive_aggressive": {
+      "layer": 24,
+      "n_train_pos": 22,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.00031622776601683794,
+      "loo_acc": 0.7446808510638298,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.043828334472610725
+    },
+    "empathetic_sympathy": {
+      "layer": 24,
+      "n_train_pos": 26,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.01,
+      "loo_acc": 0.9411764705882353,
+      "holdout_acc": 0.8888888888888888,
+      "weight_norm": 0.2834007468556256
+    },
+    "detached_cynical": {
+      "layer": 24,
+      "n_train_pos": 25,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.03162277660168379,
+      "loo_acc": 0.88,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.430034191163779
+    },
+    "monologue_addressee": {
+      "layer": 24,
+      "n_train_pos": 27,
+      "n_train_neg": 25,
+      "n_holdout_pos": 5,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.1,
+      "loo_acc": 0.9038461538461539,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.5831454046696851
+    },
+    "calm_deliberation": {
+      "layer": 24,
+      "n_train_pos": 24,
+      "n_train_neg": 25,
+      "n_holdout_pos": 4,
+      "n_holdout_neg": 4,
+      "chosen_C": 0.001,
+      "loo_acc": 0.9591836734693877,
+      "holdout_acc": 1.0,
+      "weight_norm": 0.11109569226463366
+    }
+  }
+}

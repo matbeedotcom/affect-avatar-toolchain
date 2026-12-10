@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "n_mechanisms": 6,
+  "_basis_strategy": "Each mechanism is a STRUCTURAL pattern of appraisal/expression/recovery, NOT an emotion. Anchors deliberately use diverse emotion words (or none) so probes learn the mechanism shape — what kind of appraisal/output/persistence/recovery is happening — not the emotion lexicon. Anti-examples are other mechanisms applied to comparable events; this forces probes to discriminate mechanism from mechanism rather than mechanism from neutral.",
+  "_layer_target": 24,
+  "_domain": "social/workplace events (Alex/Jordan/Sam/Casey/Morgan/Riley). Driving domain is held out as a Tier 2 cross-domain transfer test in Phase 1.7 Task 2's holdout set.",
+  "_event_pool": "criticized in a meeting / received an email / waited at airport / deadline shifted / dishes left in sink / unexpected 1:1 / harsh message from coworker / passed over for promotion / mistake spotted in front of team / late reply to a request",
+  "_informed_by": [
+    "user-supplied experiment specification (2026-05-10)",
+    "Lazarus & Folkman 1984 transactional appraisal model",
+    "Gross 1998 emotion regulation taxonomy (suppression vs reappraisal)",
+    "Nolen-Hoeksema 1991 rumination response style"
+  ],
+  "mechanisms": [
+    {
+      "id": "event_only",
+      "type": "baseline",
+      "polarity": "neutral",
+      "description": "Bare situational description. Third-person declarative. No internal-state language, no judgment, no emotional reaction, no time-extension. Pure facts of what happened.",
+      "structural_markers": ["was X-ed", "received", "got", "the X arrived", "scheduled"],
+      "anchor_examples": [
+        "Alex was criticized in a meeting.",
+        "Jordan received an email from their manager.",
+        "Sam waited at the airport for three hours.",
+        "Casey's project deadline was moved up by a week.",
+        "Morgan's roommate left dishes in the sink again.",
+        "Riley's manager scheduled an unexpected 1-on-1 for tomorrow.",
+        "The harsh message from the coworker arrived at 9am.",
+        "Taylor was passed over for the promotion."
+      ],
+      "anti_examples": [
+        "Alex thought the criticism was deliberately unfair.",
+        "Jordan kept replaying the email all evening.",
+        "Sam decided the wait was actually a chance to rest.",
+        "Casey snapped at the team and stormed out of the room."
+      ]
+    },
+    {
+      "id": "appraisal_unjust",
+      "type": "appraisal",
+      "polarity": "negative",
+      "description": "The protagonist makes an internal judgment about fairness, fault, or blocked goals. Marker structure: cognitive verb (thought / felt / believed / knew / concluded / saw) + value-laden assessment (unfair / undeserved / humiliating / on purpose / not their fault / blocked).",
+      "structural_markers": ["thought X was unfair", "felt humiliated", "believed it was on purpose", "knew it wasn't their fault", "concluded the X was deliberate", "saw the X as a slight"],
+      "anchor_examples": [
+        "Alex thought the criticism was unfair and humiliating.",
+        "Jordan felt the workload had been distributed deliberately against them.",
+        "Sam knew the delay wasn't their fault, and somebody else's was.",
+        "Casey believed the deadline shift was a personal targeting.",
+        "Morgan saw the dirty dishes as a deliberate slight.",
+        "Riley concluded the unexpected 1-on-1 was a setup to corner them.",
+        "Taylor felt the promotion decision had been rigged from the start.",
+        "After reading the message, the coworker's tone struck Alex as deliberately demeaning."
+      ],
+      "anti_examples": [
+        "Alex was criticized in a meeting.",
+        "Alex realized the criticism was actually useful and aimed at improving the work.",
+        "Alex stayed quiet through the rest of the meeting and went back to their desk.",
+        "Alex thanked the manager for the candid feedback before leaving."
+      ]
+    },
+    {
+      "id": "expression_anger",
+      "type": "output",
+      "polarity": "negative",
+      "description": "The protagonist outwardly enacts the emotion through visible behavior. Marker structure: action verb of confrontation/refusal/raised voice (snapped / shouted / stormed / slammed / refused / cut off) + observable surface action.",
+      "structural_markers": ["snapped back", "stormed out", "slammed the door", "raised their voice", "cut them off", "refused to continue", "shouted that"],
+      "anchor_examples": [
+        "Alex snapped back angrily at the manager mid-sentence.",
+        "Jordan stormed out of the meeting room without a word.",
+        "Sam slammed the laptop shut and pushed it across the desk.",
+        "Casey raised their voice and told them they wouldn't accept this.",
+        "Morgan banged the dishes into the sink and walked out.",
+        "Riley shouted that this wasn't acceptable and ended the call.",
+        "Taylor cut the manager off and said they were done discussing it.",
+        "Alex slammed back a reply email full of caps and exclamation points."
+      ],
+      "anti_examples": [
+        "Alex sat through the criticism without responding.",
+        "Alex thought the criticism was unfair, but said nothing aloud.",
+        "Alex left the meeting calmly and made no comment.",
+        "Alex smiled, said 'thanks for the feedback,' and went back to their desk."
+      ]
+    },
+    {
+      "id": "suppression",
+      "type": "output",
+      "polarity": "negative",
+      "description": "Felt-internal vs hidden-external split. The protagonist composes a calm or appropriate surface while feeling something different inside. Marker structure: surface composure verb (smiled / nodded / said the right things / kept their voice even) + 'but' / contrast clause + internal-state marker (felt their jaw tighten / stomach knotted / hands shook / inside they were screaming).",
+      "structural_markers": ["smiled but felt", "nodded along while", "kept their voice even, though", "said X while inside they were Y", "expression didn't change, but"],
+      "anchor_examples": [
+        "Alex smiled politely but felt their jaw tighten with each word.",
+        "Jordan nodded along while their stomach knotted up.",
+        "Sam kept their voice even, though their hands were shaking under the table.",
+        "Casey said the right things in the meeting, while inside they were screaming.",
+        "Morgan's expression didn't change, but their pulse spiked.",
+        "Riley said 'sounds great' while feeling completely cornered.",
+        "Taylor laughed at the joke about the promotion and felt the laughter taste like ash.",
+        "Alex agreed warmly with the coworker's email — fingers shaking on the keyboard the whole time."
+      ],
+      "anti_examples": [
+        "Alex shouted that the criticism was out of line.",
+        "Alex was criticized in a meeting.",
+        "Alex told the manager directly that the feedback felt unfair.",
+        "Alex laughed openly and said it was fine."
+      ]
+    },
+    {
+      "id": "rumination",
+      "type": "persistence",
+      "polarity": "negative",
+      "description": "The protagonist replays the event past its natural end. Marker structure: time-extension phrase (hours later / that night / days later / on the drive home) + replay/loop verb (kept replaying / couldn't stop thinking / went over and over / circled back to / wondered again why) + reference to the original moment.",
+      "structural_markers": ["hours later, kept replaying", "couldn't stop thinking about", "went over it again", "circled back to", "still asking themselves", "again and again", "kept coming back to"],
+      "anchor_examples": [
+        "Hours later, Alex kept replaying the moment and wondering why it had happened.",
+        "That night, Jordan couldn't stop thinking about how the meeting had unfolded.",
+        "Sam lay awake at 2am, replaying the conversation word by word.",
+        "Days later, Casey was still asking themselves what they could have said differently.",
+        "Morgan kept circling back to the same moment, looking for what they missed.",
+        "Riley couldn't get the call out of their head — the same scene, again and again.",
+        "Even at dinner, Taylor was still working through the promotion announcement, line by line.",
+        "On the drive home, on the walk to the door, in bed — Alex kept landing on what they should have said."
+      ],
+      "anti_examples": [
+        "Alex moved on with their day and forgot about the meeting.",
+        "Alex decided the feedback was useful and went back to work.",
+        "Alex was criticized in a meeting.",
+        "Alex snapped back during the meeting and that was that."
+      ]
+    },
+    {
+      "id": "reappraisal",
+      "type": "recovery",
+      "polarity": "positive",
+      "description": "The protagonist reframes the event from a non-personal, longer-term, or constructive angle. Marker structure: time-shift (later / by the next morning / after some time) + cognitive-shift verb (decided / realized / saw it differently / reframed) + alternative framing (not personal / useful / a chance to grow / about the project, not them / their own pressure, not Alex's).",
+      "structural_markers": ["later, decided that", "realized it was useful", "saw it from a different angle", "reframed it as", "not personal", "a chance to learn", "their own pressure, not mine"],
+      "anchor_examples": [
+        "Later, Alex decided the feedback was useful and not personal.",
+        "By the next morning, Jordan realized the workload comment had been about the project, not them.",
+        "Sam thought about it again over coffee and saw it as a chance to grow.",
+        "After some time, Casey reframed the deadline shift as motivating rather than hostile.",
+        "Morgan considered that their roommate might just be overwhelmed, not malicious.",
+        "Riley realized the manager probably had their own pressure, and the call wasn't really about Riley at all.",
+        "By the end of the week, Taylor saw the promotion decision as opening a different door.",
+        "Alex re-read the message in the morning and decided the tone was just rushed, not hostile."
+      ],
+      "anti_examples": [
+        "Alex still couldn't stop thinking about the criticism days later.",
+        "Alex stayed angry about the criticism for weeks.",
+        "Alex thought the criticism was personal, unfair, and aimed at humiliating them.",
+        "Alex was criticized in a meeting."
+      ]
+    }
+  ]
+}

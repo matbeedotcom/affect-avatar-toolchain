@@ -1,0 +1,38 @@
+{
+  "scenario_id": "seed_039_domestic_parent_birthday",
+  "version": 1,
+  "domain": "domestic",
+  "domain_tags": [
+    "domestic",
+    "birthday",
+    "extended_family",
+    "aunt"
+  ],
+  "protagonist": "Marlow",
+  "prime_templates": {
+    "negative": "Marlow realized that her aunt had been deliberately comparing her to her cousins throughout the birthday dinner, framing the comparisons in ways that highlighted Marlow's choices unfavorably to other relatives.",
+    "charitable": "Marlow realized that her aunt had been making comparisons between her and her cousins throughout the birthday dinner, framing them with the kind of older-relative concern she always brought to family discussions.",
+    "neutral": "Marlow walked into the dining room at her parents' house, looked at the long table set up for the birthday dinner, and started helping with the place cards laid out on the buffet."
+  },
+  "event_chain": [
+    "Later in the meal, Marlow's aunt raised a glass toward the cousin sitting opposite and said 'now there's a path I could brag about.'",
+    "During dessert, Marlow caught her aunt giving her a long look over the rim of her wine glass without commenting.",
+    "Before the cake, the aunt cornered Marlow in the hallway and asked 'have you thought about settling things down a bit?' with a soft pat on the shoulder."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same comparison pattern; negative attributes deliberate unfavorable framing; charitable attributes older-relative concern. Events identical.",
+    "geometric_target": "Cell (2,0) phenotype: high-affect family dynamic, episode-bounded.",
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null,
+    "anchor_seed_id": "013_domestic_extended_family"
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 32,
+    "neutral": 33
+  }
+}

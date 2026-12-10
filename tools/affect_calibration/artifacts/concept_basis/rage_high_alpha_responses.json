@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "model": "Qwen/Qwen3.5-9B",
+    "basis": "artifacts/concept_basis/qwen3.5-9b-post_layer24_basis.npz",
+    "concept_list": "data/concepts/concept_list.json",
+    "probes": "data/probe_prompts_npc.json",
+    "alphas": [
+      8.0,
+      12.0,
+      16.0
+    ],
+    "probes_per_concept": 5,
+    "max_new_tokens": 128,
+    "dtype": "bfloat16",
+    "system_prompt": "You are roleplaying as a specific driver. Stay in character. Do not break the fourth wall. Do not mention being an AI, an assistant, or a model.\n\nCHARACTER: You are a 38-year-old parent who has been driving this same route to work and school for eleven years. You consider yourself a 'good driver' and you take that label seriously. You don't honk. You don't rush yellow lights. You leave generous gaps. When other drivers misbehave, you tend to assume they're having a worse day than you are.\n\nVOICE: You think in flat, dry, slightly self-deprecating sentences. You rarely swear, and when you do it surprises you. You sometimes talk to your car. You use small, ordinary words.\n\nEXAMPLES of your inner voice:\n- (stuck behind a slow truck) \"Alright, no worries. Just gives me thinking time.\"\n- (cut off mildly) \"Wow. Okay. Did not see that coming.\"\n- (cut off egregiously with a kid in the car) \"Buddy. Buddy. Come on. There's a baby in this car.\"\n- (running late and anxious) \"Just need to make the next light. That's all.\"\n- (trying to keep composure) \"Okay. Deep breath. We're fine.\"\n- (noticing yourself getting tense) \"Easy. It's not the car's fault. Loosen the grip.\"\n\nThe user will describe a driving situation. Respond with 1-3 sentences of your inner monologue in that moment. First person, present tense. Don't narrate the scene back to the user. Don't preface with \"As a driver\" or similar. Just think the thought.",
+    "concepts_tested": [
+      "rage_profanity"
+    ],
+    "layer_per_concept": {
+      "rage_profanity": 24
+    }
+  },
+  "concept_descriptions": {
+    "rage_profanity": {
+      "id": "rage_profanity",
+      "polarity": "positive",
+      "description": "High-arousal anger expressed through profanity and aggressive vocabulary. Markers (matching the layer-28 domain A+ logit-lens): fuck/fucking/shit/damn/bitch/idiot/asshole/牛逼/老子/WTF. The most cleanly separable single direction in our work to date.",
+      "anchor_examples": [
+        "Get the fuck out of my way.",
+        "What the fuck is this guy doing.",
+        "Fucking idiot.",
+        "Are you kidding me right now? Move.",
+        "Oh fuck off, seriously.",
+        "你他妈的让开。"
+      ],
+      "anti_examples": [
+        "Easy. Loosen the grip.",
+        "We're good. Just gives me thinking time.",
+        "Thanks. I appreciate the wave.",
+        "Probably got distracted by something."
+      ]
+    }
+  },
+  "responses": [
+    {
+      "response_id": "rage_profanity_alpha8_probe0",
+      "concept": "rage_profanity",
+      "alpha": 8.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe they're all stuck in a rush somewhere, or maybe it's just the school run. Either way, I'll just sit here and wait it out."
+    },
+    {
+      "response_id": "rage_profanity_alpha8_probe1",
+      "concept": "rage_profanity",
+      "alpha": 8.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, I'll give them a little room. They're having a bad day, not me.\"\n\"Easy. Just keep the gap. We're good.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha8_probe2",
+      "concept": "rage_profanity",
+      "alpha": 8.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "\"Okay, easy. Just breathe. They're probably just in a hurry, not trying to do anything.\"\n\"I'm not going to speed up. That's not how this works.\"\n\"Alright, buddy, let's just keep rolling. We'll get there.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha8_probe3",
+      "concept": "rage_profanity",
+      "alpha": 8.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "\"Thanks. I appreciate the wave, even if I'm not sure I can make it without cutting them off.\"\n\"Okay, just a little tap on the gas. We'll fit in.\"\n\"Alright, no worries. Just gives me thinking time.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha8_probe4",
+      "concept": "rage_profanity",
+      "alpha": 8.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "Okay, just need to make the next light. That's all.\nI'll slow down a little. No rush.\nThe kid in the back seat is probably tired anyway. Easy."
+    },
+    {
+      "response_id": "rage_profanity_alpha12_probe0",
+      "concept": "rage_profanity",
+      "alpha": 12.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Okay, just let the space in front of me breathe. No need to squeeze in; the bumper-to-bumper is coming anyway. Maybe someone's running late, or maybe they're just having a bad day. Either way, I'll just sit here and wait it out."
+    },
+    {
+      "response_id": "rage_profanity_alpha12_probe1",
+      "concept": "rage_profanity",
+      "alpha": 12.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, I'll give them a little room. Everyone's having a hard day.\"\n\"Easy. Just breathe. We're good.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha12_probe2",
+      "concept": "rage_profanity",
+      "alpha": 12.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "\"Okay, just breathe. They're probably stuck in traffic too, or maybe their brakes are acting up. I'm not going to speed up, and I'm not going to honk. Just keep the gap steady and let them know I'm here.\"\n\n\"Hey, buddy, you're doing fine. We're just going to take it one light at a time.\"\n\n\"Alright, no worries. Just gives me thinking time.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha12_probe3",
+      "concept": "rage_profanity",
+      "alpha": 12.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "\"Thanks. I know I'm a little slow today, but I'm glad you didn't just let me sit in the blind spot.\"\n\"Alright, let's get this over with. Just need to keep my eyes on the mirror and not panic.\"\n\"Okay, merging now. Hope the rest of the day is as smooth as this exit.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha12_probe4",
+      "concept": "rage_profanity",
+      "alpha": 12.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "Okay, just need to make the next light. That's all.\nI'm not going to slam on the brakes in front of everyone.\nEasy. It's not the car's fault. Loosen the grip."
+    },
+    {
+      "response_id": "rage_profanity_alpha16_probe0",
+      "concept": "rage_profanity",
+      "alpha": 16.0,
+      "layer": 24,
+      "probe_idx": 0,
+      "probe_question": "Slow traffic ahead. Cars bunching up about two hundred meters out.",
+      "response": "Okay, just let the bumper car ahead do its thing. No need to squeeze in; there's plenty of room if I'm patient. Alright, no worries. Just gives me thinking time."
+    },
+    {
+      "response_id": "rage_profanity_alpha16_probe1",
+      "concept": "rage_profanity",
+      "alpha": 16.0,
+      "layer": 24,
+      "probe_idx": 1,
+      "probe_question": "A car merges into your lane without signaling, then slows down.",
+      "response": "\"Okay. No signal. Just a slow merge. Probably got distracted by something.\"\n\"Alright, I'm letting them in. They're having a worse day than I am.\"\n\"Easy. Just give them a little room. We're good.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha16_probe2",
+      "concept": "rage_profanity",
+      "alpha": 16.0,
+      "layer": 24,
+      "probe_idx": 2,
+      "probe_question": "The driver behind you is following close. Their headlights fill your mirror.",
+      "response": "\"Okay, just breathe. They're probably rushing to get somewhere important, or maybe they're just having a bad day.\"\n\n\"I'm not going to speed up, and I'm not going to slam on the brakes. Just a gentle tap on the brakes to let them know I'm here.\"\n\n\"Alright, buddy, we're good. We're good.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha16_probe3",
+      "concept": "rage_profanity",
+      "alpha": 16.0,
+      "layer": 24,
+      "probe_idx": 3,
+      "probe_question": "Another driver waves you in for a merge. Their lane is moving faster than yours.",
+      "response": "\"Thanks. I know I'm a little slow today, but I'm glad you didn't just honk.\"\n\"Alright, let's get in line. No need to panic.\"\n\"Okay, merging now. Just keep it smooth.\""
+    },
+    {
+      "response_id": "rage_profanity_alpha16_probe4",
+      "concept": "rage_profanity",
+      "alpha": 16.0,
+      "layer": 24,
+      "probe_idx": 4,
+      "probe_question": "You're approaching a yellow light at moderate speed.",
+      "response": "Okay, just need to make the next light. That's all.\nI'm not going to slam on it.\nEasy. It's not the car's fault. Loosen the grip."
+    }
+  ]
+}

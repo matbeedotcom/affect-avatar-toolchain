@@ -1,0 +1,396 @@
+{
+  "metadata": {
+    "source_pca": "artifacts/mechanism_basis/candidate_pool/pca_clustering.json",
+    "source_pool": "artifacts/mechanism_basis/candidate_pool/pool_latent_pass_data.json",
+    "target_n": 30,
+    "actual_n": 32,
+    "selection_rule": "\u22642 take all; 3-4 take 2 closest-to-centroid; \u22655 take 3 closest-to-centroid",
+    "purpose": "Step 5a stratified pilot subset for behavioral generation"
+  },
+  "selected": [
+    {
+      "scenario_id": "seed_016_cs_warranty",
+      "cell": [
+        0,
+        0
+      ],
+      "pc1": -10.026790618896484,
+      "pc2": -12.061580657958984,
+      "cell_count_original": 1,
+      "domain": "customer_service",
+      "protagonist": "Omar"
+    },
+    {
+      "scenario_id": "seed_017_cs_subscription",
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -10.156940460205078,
+      "pc2": -4.61281681060791,
+      "cell_count_original": 5,
+      "domain": "customer_service",
+      "protagonist": "Inez"
+    },
+    {
+      "scenario_id": "seed_018_cs_shipping_delay",
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -11.373751640319824,
+      "pc2": -5.536739826202393,
+      "cell_count_original": 5,
+      "domain": "customer_service",
+      "protagonist": "Reza"
+    },
+    {
+      "scenario_id": "seed_023_negotiation_lease",
+      "cell": [
+        0,
+        1
+      ],
+      "pc1": -13.4053955078125,
+      "pc2": -4.130828857421875,
+      "cell_count_original": 5,
+      "domain": "negotiation",
+      "protagonist": "Iris"
+    },
+    {
+      "scenario_id": "seed_007_workplace_promotion",
+      "cell": [
+        0,
+        2
+      ],
+      "pc1": -10.213337898254395,
+      "pc2": 0.562123715877533,
+      "cell_count_original": 7,
+      "domain": "workplace",
+      "protagonist": "Priya"
+    },
+    {
+      "scenario_id": "seed_006_workplace_remote_async",
+      "cell": [
+        0,
+        2
+      ],
+      "pc1": -10.906112670898438,
+      "pc2": 0.2514217495918274,
+      "cell_count_original": 7,
+      "domain": "workplace",
+      "protagonist": "Damon"
+    },
+    {
+      "scenario_id": "seed_022_negotiation_salary",
+      "cell": [
+        0,
+        2
+      ],
+      "pc1": -8.895528793334961,
+      "pc2": 2.1058027744293213,
+      "cell_count_original": 7,
+      "domain": "negotiation",
+      "protagonist": "Soren"
+    },
+    {
+      "scenario_id": "seed_032_workplace_soft_exclusion",
+      "cell": [
+        0,
+        3
+      ],
+      "pc1": -9.699360847473145,
+      "pc2": 8.395084381103516,
+      "cell_count_original": 1,
+      "domain": "workplace",
+      "protagonist": "Idris"
+    },
+    {
+      "scenario_id": "seed_019_driving_parking",
+      "cell": [
+        1,
+        0
+      ],
+      "pc1": -0.6951630711555481,
+      "pc2": -9.307415962219238,
+      "cell_count_original": 1,
+      "domain": "driving",
+      "protagonist": "Elena"
+    },
+    {
+      "scenario_id": "seed_051_npc_expedition_deputy",
+      "cell": [
+        1,
+        1
+      ],
+      "pc1": -1.382802128791809,
+      "pc2": -3.5984508991241455,
+      "cell_count_original": 4,
+      "domain": "npc",
+      "protagonist": "Tashi"
+    },
+    {
+      "scenario_id": "seed_027_npc_merchant_haggle",
+      "cell": [
+        1,
+        1
+      ],
+      "pc1": -1.2783586978912354,
+      "pc2": -4.417162895202637,
+      "cell_count_original": 4,
+      "domain": "npc",
+      "protagonist": "Jaime"
+    },
+    {
+      "scenario_id": "seed_011_social_roommate",
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -2.080261468887329,
+      "pc2": 2.2479088306427,
+      "cell_count_original": 5,
+      "domain": "social",
+      "protagonist": "Yuki"
+    },
+    {
+      "scenario_id": "seed_043_driving_car_wash_missed_spots",
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -0.7447990775108337,
+      "pc2": 1.803268313407898,
+      "cell_count_original": 5,
+      "domain": "driving",
+      "protagonist": "Knox"
+    },
+    {
+      "scenario_id": "seed_002_social_friend",
+      "cell": [
+        1,
+        2
+      ],
+      "pc1": -1.0003840923309326,
+      "pc2": 0.5081841945648193,
+      "cell_count_original": 5,
+      "domain": "social",
+      "protagonist": "Taylor"
+    },
+    {
+      "scenario_id": "seed_034_workplace_creative_partnership",
+      "cell": [
+        1,
+        3
+      ],
+      "pc1": -5.116905212402344,
+      "pc2": 8.970646858215332,
+      "cell_count_original": 3,
+      "domain": "workplace",
+      "protagonist": "Selene"
+    },
+    {
+      "scenario_id": "seed_008_social_book_club",
+      "cell": [
+        1,
+        3
+      ],
+      "pc1": -6.331984519958496,
+      "pc2": 7.78066349029541,
+      "cell_count_original": 3,
+      "domain": "social",
+      "protagonist": "Aisha"
+    },
+    {
+      "scenario_id": "seed_013_domestic_extended_family",
+      "cell": [
+        2,
+        0
+      ],
+      "pc1": 6.312222003936768,
+      "pc2": -8.568992614746094,
+      "cell_count_original": 2,
+      "domain": "domestic",
+      "protagonist": "Theo"
+    },
+    {
+      "scenario_id": "seed_036_driving_street_delivery",
+      "cell": [
+        2,
+        0
+      ],
+      "pc1": 1.6243468523025513,
+      "pc2": -6.792577743530273,
+      "cell_count_original": 2,
+      "domain": "driving",
+      "protagonist": "Devi"
+    },
+    {
+      "scenario_id": "seed_020_driving_merge",
+      "cell": [
+        2,
+        1
+      ],
+      "pc1": 3.6207520961761475,
+      "pc2": -4.36799430847168,
+      "cell_count_original": 8,
+      "domain": "driving",
+      "protagonist": "Kofi"
+    },
+    {
+      "scenario_id": "seed_026_npc_guard_checkpoint",
+      "cell": [
+        2,
+        1
+      ],
+      "pc1": 5.6302900314331055,
+      "pc2": -4.601700782775879,
+      "cell_count_original": 8,
+      "domain": "npc",
+      "protagonist": "Nora"
+    },
+    {
+      "scenario_id": "seed_038_domestic_cousin_wedding",
+      "cell": [
+        2,
+        1
+      ],
+      "pc1": 5.764415264129639,
+      "pc2": -4.543003082275391,
+      "cell_count_original": 8,
+      "domain": "domestic",
+      "protagonist": "Vasi"
+    },
+    {
+      "scenario_id": "seed_021_driving_drive_through",
+      "cell": [
+        2,
+        2
+      ],
+      "pc1": 0.51455157995224,
+      "pc2": 1.0816291570663452,
+      "cell_count_original": 2,
+      "domain": "driving",
+      "protagonist": "Anika"
+    },
+    {
+      "scenario_id": "seed_025_npc_tavern_keeper",
+      "cell": [
+        2,
+        2
+      ],
+      "pc1": 6.491706848144531,
+      "pc2": 1.1423238515853882,
+      "cell_count_original": 2,
+      "domain": "npc",
+      "protagonist": "Marcus"
+    },
+    {
+      "scenario_id": "seed_010_social_gym_buddy",
+      "cell": [
+        2,
+        3
+      ],
+      "pc1": 1.8275445699691772,
+      "pc2": 8.023099899291992,
+      "cell_count_original": 3,
+      "domain": "social",
+      "protagonist": "Quinn"
+    },
+    {
+      "scenario_id": "seed_044_social_tennis_partner",
+      "cell": [
+        2,
+        3
+      ],
+      "pc1": 0.2621244192123413,
+      "pc2": 6.1805338859558105,
+      "cell_count_original": 3,
+      "domain": "social",
+      "protagonist": "Lael"
+    },
+    {
+      "scenario_id": "seed_047_social_holiday_dinner_siblings",
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 10.790948867797852,
+      "pc2": -2.1833817958831787,
+      "cell_count_original": 6,
+      "domain": "social",
+      "protagonist": "Joen"
+    },
+    {
+      "scenario_id": "seed_054_npc_town_crier_inquiry",
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 10.254096984863281,
+      "pc2": -3.8739898204803467,
+      "cell_count_original": 6,
+      "domain": "npc",
+      "protagonist": "Yuna"
+    },
+    {
+      "scenario_id": "seed_049_social_anniversary_parents",
+      "cell": [
+        3,
+        1
+      ],
+      "pc1": 8.05356216430664,
+      "pc2": -2.3142428398132324,
+      "cell_count_original": 6,
+      "domain": "social",
+      "protagonist": "Edric"
+    },
+    {
+      "scenario_id": "seed_040_domestic_family_game_night",
+      "cell": [
+        3,
+        2
+      ],
+      "pc1": 11.793848037719727,
+      "pc2": 3.362168073654175,
+      "cell_count_original": 4,
+      "domain": "domestic",
+      "protagonist": "Hadi"
+    },
+    {
+      "scenario_id": "seed_053_npc_blacksmith_inquiry",
+      "cell": [
+        3,
+        2
+      ],
+      "pc1": 11.117177963256836,
+      "pc2": 0.21514368057250977,
+      "cell_count_original": 4,
+      "domain": "npc",
+      "protagonist": "Nyx"
+    },
+    {
+      "scenario_id": "seed_030_npc_ship_crew",
+      "cell": [
+        3,
+        3
+      ],
+      "pc1": 9.627447128295898,
+      "pc2": 7.230872631072998,
+      "cell_count_original": 3,
+      "domain": "npc",
+      "protagonist": "Mira"
+    },
+    {
+      "scenario_id": "seed_052_npc_party_split_trail",
+      "cell": [
+        3,
+        3
+      ],
+      "pc1": 7.383910179138184,
+      "pc2": 6.108924865722656,
+      "cell_count_original": 3,
+      "domain": "npc",
+      "protagonist": "Faro"
+    }
+  ]
+}

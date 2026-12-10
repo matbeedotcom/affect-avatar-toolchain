@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_015_domestic_home_repair",
+  "version": 1,
+  "domain": "domestic",
+  "domain_tags": [
+    "domestic",
+    "contractor",
+    "home_renovation",
+    "timeline"
+  ],
+  "protagonist": "Hana",
+  "prime_templates": {
+    "negative": "Hana realized that the contractor for the kitchen renovation had been deliberately stretching the timeline, billing extra hours each week while making minimal visible progress on the agreed scope.",
+    "charitable": "Hana realized that the contractor for the kitchen renovation had been running into unexpected delays each week, with each new phase uncovering issues that the original walkthrough had missed.",
+    "neutral": "Hana walked through the kitchen, looked at the half-finished cabinets and the unopened boxes of new appliances, and started reviewing the project schedule taped to the fridge."
+  },
+  "event_chain": [
+    "Later, the contractor sent a brief email saying the next phase would 'take a bit longer than expected' without specifying.",
+    "The next morning, Hana noticed that the materials delivery scheduled for that week had been quietly rescheduled to the following month.",
+    "By Friday, Hana saw a new line item on the invoice labeled 'unexpected complications' without an itemized breakdown."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same renovation timeline-stretch; negative attributes deliberate stretching + extra billing; charitable attributes unexpected issues. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 29,
+    "neutral": 27
+  }
+}

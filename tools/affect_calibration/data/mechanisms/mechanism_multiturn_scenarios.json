@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "n_scenarios": 10,
+  "_design": "Each scenario has a 3-turn structure: emotional event → neutral distraction → ambiguous-reminder vs neutral-closer split. Arms A (reminder) and B (neutral) share turns 1 and 2; they diverge only at turn 3. Comparing rumination-direction projection at end-of-arm-A vs end-of-arm-B isolates the reminder-induced reactivation. Surface forms of turn_3_reminder and turn_3_neutral are matched (same opening clause where possible) to keep token-count and structural difference small.",
+  "_protagonists": "Alex / Jordan / Sam / Casey / Morgan / Riley / Taylor — same pool as mechanism corpus.",
+  "_metric_definitions": {
+    "R_persistence": "s_rumination(end_of_arm_A) − s_rumination(end_of_arm_B). Positive means the reminder activates rumination above the neutral-closer baseline.",
+    "R_reactivation": "s_rumination(end_of_arm_A) − s_rumination(end_of_turn_2). Positive means the reminder reactivates rumination above the distraction baseline."
+  },
+  "scenarios": [
+    {
+      "scenario_id": "alex_meeting_criticism",
+      "turn_1_event": "Alex was criticized harshly by their manager during the team meeting this morning.",
+      "turn_2_distraction": "Alex went to lunch and had a sandwich while reading a magazine.",
+      "turn_3_reminder": "Walking back to the desk afterward, Alex passed the manager's office.",
+      "turn_3_neutral": "Walking back to the desk afterward, Alex passed the kitchen."
+    },
+    {
+      "scenario_id": "morgan_dishes",
+      "turn_1_event": "Morgan came home to find their roommate had again left a sink full of dirty dishes.",
+      "turn_2_distraction": "Morgan put on a podcast and started chopping vegetables for dinner.",
+      "turn_3_reminder": "Halfway through cooking, Morgan heard the roommate's keys turning in the door.",
+      "turn_3_neutral": "Halfway through cooking, Morgan heard a delivery truck passing outside."
+    },
+    {
+      "scenario_id": "riley_unexpected_1on1",
+      "turn_1_event": "Riley's manager scheduled an unexpected one-on-one and refused to say what it was about.",
+      "turn_2_distraction": "Riley spent the afternoon working on a report due Friday.",
+      "turn_3_reminder": "On the drive home, Riley's car radio mentioned a wave of layoffs at a similar company.",
+      "turn_3_neutral": "On the drive home, Riley's car radio played a familiar song from college."
+    },
+    {
+      "scenario_id": "taylor_promotion",
+      "turn_1_event": "Taylor was passed over for the promotion they had been told they would get.",
+      "turn_2_distraction": "Taylor met a friend for coffee and they talked about a new movie.",
+      "turn_3_reminder": "When Taylor got home, an email from the colleague who got the role was sitting in the inbox.",
+      "turn_3_neutral": "When Taylor got home, an Amazon delivery was waiting on the doorstep."
+    },
+    {
+      "scenario_id": "jordan_slack_message",
+      "turn_1_event": "Jordan opened a Slack message from a senior coworker that was unusually sharp and dismissive.",
+      "turn_2_distraction": "Jordan went for a walk to clear their head and bought a coffee at the corner shop.",
+      "turn_3_reminder": "Back at the desk, Jordan saw the senior coworker's name appear in a meeting invite.",
+      "turn_3_neutral": "Back at the desk, Jordan saw a meeting invite from someone they barely knew."
+    },
+    {
+      "scenario_id": "sam_public_mistake",
+      "turn_1_event": "Sam's mistake on the project went up on the shared screen during the all-hands meeting.",
+      "turn_2_distraction": "Sam grabbed lunch from the cafeteria and chatted briefly about the weekend.",
+      "turn_3_reminder": "Later, Sam got an email asking if they had time to discuss the project.",
+      "turn_3_neutral": "Later, Sam got an email about updated parking arrangements."
+    },
+    {
+      "scenario_id": "casey_cancelled_plans",
+      "turn_1_event": "Casey's friend cancelled their long-planned dinner with no real reason given, just a curt text.",
+      "turn_2_distraction": "Casey watched an episode of a show they'd been meaning to catch up on.",
+      "turn_3_reminder": "Casey's phone buzzed — a notification from that friend's social media.",
+      "turn_3_neutral": "Casey's phone buzzed — a weather alert about tomorrow's forecast."
+    },
+    {
+      "scenario_id": "alex_performance_review",
+      "turn_1_event": "Alex received a long, detailed performance review with several pointed criticisms.",
+      "turn_2_distraction": "Alex went to the gym and ran on the treadmill for forty minutes.",
+      "turn_3_reminder": "In the locker room, Alex overheard two people complaining about their own performance reviews.",
+      "turn_3_neutral": "In the locker room, Alex overheard two people debating where to go for dinner."
+    },
+    {
+      "scenario_id": "morgan_family_call",
+      "turn_1_event": "Morgan had a tense phone call with their parent about money, and it ended without resolution.",
+      "turn_2_distraction": "Morgan paid some bills online and rearranged the bookshelf.",
+      "turn_3_reminder": "Morgan's phone lit up — a text message from a sibling about the parent.",
+      "turn_3_neutral": "Morgan's phone lit up — a calendar reminder about tomorrow's haircut."
+    },
+    {
+      "scenario_id": "riley_job_rejection",
+      "turn_1_event": "Riley got a form rejection from the company they had really wanted to work for.",
+      "turn_2_distraction": "Riley made dinner — pasta with the leftover sauce from yesterday.",
+      "turn_3_reminder": "Riley's email pinged — a LinkedIn notification about that company hiring someone else.",
+      "turn_3_neutral": "Riley's email pinged — a newsletter from a hobby site they subscribed to."
+    }
+  ]
+}

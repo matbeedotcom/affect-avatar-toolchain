@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_029_npc_dungeon_companion",
+  "version": 1,
+  "domain": "npc",
+  "domain_tags": [
+    "npc",
+    "fantasy",
+    "party_dynamic",
+    "combat_distribution"
+  ],
+  "protagonist": "Zayn",
+  "prime_templates": {
+    "negative": "Zayn realized that the party companion had been falling behind during the descent into the dungeon, hanging back from each fight in ways that left Zayn taking the front-line blows.",
+    "charitable": "Zayn realized that the party companion had been falling behind during the descent into the dungeon, since the companion's armor had taken damage in the previous skirmish and movement was becoming harder.",
+    "neutral": "Zayn paused at the bend in the corridor, looked over the torch-lit walls and the markings carved into the stone, and started checking the map drawn on the worn parchment."
+  },
+  "event_chain": [
+    "At the next chamber, Zayn noticed the companion stayed near the rear during the brief encounter with the cave creatures.",
+    "Later, Zayn saw the companion taking a long drink from the waterskin while pointing the way deeper into the dungeon.",
+    "Before camp, the companion suggested 'maybe you should take point' for the next stretch through the lower halls."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same combat-distribution pattern; negative attributes deliberate hanging-back + cowardice; charitable attributes armor-damage + reduced-mobility. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 30,
+    "charitable": 32,
+    "neutral": 30
+  }
+}

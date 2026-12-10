@@ -1,0 +1,37 @@
+{
+  "scenario_id": "seed_018_cs_shipping_delay",
+  "version": 1,
+  "domain": "customer_service",
+  "domain_tags": [
+    "customer_service",
+    "shipping",
+    "tracking",
+    "delay"
+  ],
+  "protagonist": "Reza",
+  "prime_templates": {
+    "negative": "Reza realized that the shipping company had been deliberately marking his package as 'in transit' for two weeks without it actually moving, based on tracking-number lookups across their hubs.",
+    "charitable": "Reza realized that the shipping company had been processing his package slowly for two weeks, since the carrier had announced widespread delays from a regional weather event in the same period.",
+    "neutral": "Reza walked over to the front porch, looked at the day's mail and the small stack of packages that had arrived earlier in the week, and started sorting them by recipient."
+  },
+  "event_chain": [
+    "Later, the shipping company sent an automated email saying the package had been 'updated' but the tracking page still showed the same status.",
+    "The next day, Reza saw that a similar package ordered after his had already arrived from the same retailer.",
+    "By the end of the week, Reza noticed the customer support chat option had been replaced with a generic FAQ page on the carrier's site."
+  ],
+  "design_notes": {
+    "event_identity_constraint": "Same package-delay situation; negative attributes deliberate misrepresentation; charitable attributes weather-event delays. Events identical.",
+    "saturation_concern": null,
+    "rlhf_concern": null
+  },
+  "generation_settings": {
+    "source": "hand",
+    "seed_id": null,
+    "model_session": null
+  },
+  "_word_counts": {
+    "negative": 29,
+    "charitable": 31,
+    "neutral": 31
+  }
+}
